@@ -233,7 +233,7 @@ namespace lis2_save_editor
         {
             if (ModifierKeys == Keys.Control && File.Exists(textBoxSavePath.Text))
             {
-                System.Diagnostics.Process.Start(Directory.GetParent(textBoxSavePath.Text).ToString());
+                System.Diagnostics.Process.Start("explorer.exe", Directory.GetParent(textBoxSavePath.Text).ToString());
             }
             else
             {
