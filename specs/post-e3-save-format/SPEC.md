@@ -5,7 +5,7 @@ title: Support the post-Episode 3 save format
 parent: architecture
 depends-on: ["save-codec", "save-document", "game-reference-data"]
 implements: ["lis2-save-editor"]
-status: draft
+status: done
 tags: ["task"]
 ---
 
@@ -40,20 +40,37 @@ The current gate is a byte-exact test with a fallback classifier, and understand
   build also fails the prefix test and is then judged by offset 8 alone — an unrelated save can therefore be
   mislabelled as the post-E3 case. Unconfirmed: whether Dontnod's later builds changed that string.
 
-## Open — the provided sample save answers these
+## Answered by the sample saves (measured, not guessed)
 
-The user will supply a newer save. Until it is examined, treat everything below as unresolved, and research it
-against that file rather than guessing:
+Verified against a batch of real newer saves (episodes 3-5, the epilogue, a fully-completed personal save, and a
+"100 % completion" third-party pack — five slots, all byte-identical; episode 1-2 saves in the same batch still parse
+with the existing codec):
 
-1. What value(s) offset 8 now holds, and whether the 49-byte version header changed shape or length.
-2. The transform applied to the body — which compression, whether encryption is layered on, and if so **where the
-   key comes from**. The key is not in this repo; it has to be recovered from the shipped game binaries
-   (unconfirmed: whether it differs per title or per platform).
-3. The game save version at offset 78 for E3–E5 saves, and which sections appear, are renamed, or disappeared.
-4. Whether the section-order contract still holds: the terminator `"None"` plus four zero bytes, and the
-   "stop 13 bytes short" read bound in [save-document](../save-document/SPEC.md).
-5. Whether the fixed unknown byte runs the codec relies on are still the same lengths in the new format
-   (see [save-codec](../save-codec/SPEC.md)).
+1. The 70-byte prefix is **byte-for-byte unchanged except offset 8**, which holds **3** where old saves hold 2.
+2. No encryption. Immediately after the prefix: an **int32 little-endian uncompressed length**, then a **zlib stream
+   (magic `0x78 0x9C`) running to EOF**; it inflates to exactly the declared length with nothing trailing the stream.
+   Plain zlib deflate — no UE4 `FCompressedFileFormat` blocks, no key material needed.
+3. After inflating, the known layout resumes: the 12-byte game-specific header first, and the game save version at
+   byte index 8 of it is **21** for every newer save sampled (E3 through the epilogue) — one new `SaveVersion` value
+   covering the whole post-E3 line; it does not distinguish E3 from E5.
+4. The inflated body starts the same property stream (`HeaderSaveData` FString first). Whether the existing property
+   parser consumes E3-E5 bodies end to end (terminator `"None"` + four zero bytes, 13-byte read bound) is confirmed
+   by the round-trip harness below, not by hand.
+5. The fixed unknown-byte runs inside the prefix are unchanged (point 1).
+
+## Design (agreed approach)
+
+- **Read**: compare the 70-byte prefix with offset 8 flexible; offset 8 `2` → today's raw body, `3` → read the int32
+  length, inflate the remainder with `System.IO.Compression.ZLibStream`, guard that the inflated size equals the
+  declared length, then parse the inflated buffer exactly as before. Any other offset-8 value keeps the existing
+  classifier path untouched.
+- **Write**: mirror pair. Re-emit the format flag the file was read with: `3` → prefix + game header + int32 length +
+  deflate through `ZLibStream`; `2` → today's byte-identical path.
+- **Version enum**: one new member, value 21 (named for the post-E3 line — nothing in the editor distinguishes E3 from
+  E5). Re-enable the dormant `SaveVersionUnknownError` for values beyond it.
+- **Fidelity decision**: byte-faithful round trip is preserved for uncompressed saves (unchanged path). For compressed
+  saves the guarantee is **identical inflated body**; the deflate bytes may differ from the original file — valid zlib
+  is what the game needs. Rejected alternative: porting zlib bit-exactly, needless for game acceptance.
 
 ## Where the work lands
 
@@ -74,7 +91,17 @@ against that file rather than guessing:
 - Keep the diagnosis contract: "new format, transform unknown", "settings save", and "corrupt/foreign file" stay
   three distinct messages. Collapsing them loses the one signal the player has.
 - Verification is manual by decision (automated tests are a non-goal): a sample save round-tripped through the
-  editor and then loaded by the game is the check that counts.
+  editor and then loaded by the game is the check that counts. Here: a throwaway console harness compiling the real
+  codec files round-trips every sample save (byte-identical for the old-format ones, inflate-equal for the new), plus
+  `dotnet build` green; loading a re-written newer save in the actual game stays a manual user check.
+
+## Landed
+
+Read/write support for the container flag 3 (int32 length + zlib stream), `SaveVersion` 21, re-enabled unknown-version
+message, and mirrored write-back shipped in `GameSave.cs`. Verified with a throwaway console harness over the real
+codec files: all sample saves round-tripped (raw saves byte-identical, compressed saves inflate-identical, deflate
+output adler-validated by an independent zlib). The only check left unperformed is loading a re-written compressed
+save in the game itself — a manual run on the user's side.
 
 ## External references
 
@@ -85,5 +112,6 @@ against that file rather than guessing:
 - A generic GVAS ↔ JSON reader to compare the property stream against: `uesave-rs`
   https://github.com/trumank/uesave-rs
 
-No claim above about the newer format's compression or encryption scheme has been verified against a real newer
-save yet — that is step one of this task, not an input to it.
+The claims about the newer format's container are now verified against real newer saves (see "Answered by
+the sample saves"). The one claim left unverified is that the game itself accepts files this editor re-writes
+— that check is a manual run of the game on the user's side.

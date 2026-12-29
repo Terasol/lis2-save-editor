@@ -5,6 +5,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.IO;
+using System.IO.Compression;
 using System.Windows.Forms;
 using lis2_save_editor.Properties;
 using Newtonsoft.Json;
@@ -15,7 +16,9 @@ namespace lis2_save_editor
     {
         CaptainSpirit = 8,
         LIS_E1 = 11,
-        LIS_E2 = 13
+        LIS_E2 = 13,
+        // Episode 3, 4, 5 and the epilogue all report 21; the editor treats them as one post-E2 line.
+        LIS_E3plus = 21
     }
 
     public class SaveValidity
@@ -30,6 +33,7 @@ namespace lis2_save_editor
         public bool SaveChangesSaved { get; set; } = true;
 
         readonly byte[] saveFileHeader = new byte[70] { 0x47, 0x45, 0x56, 0x41, 0x53, 0x45, 0x4E, 0x44, 0x02, 0x00, 0x00, 0x00, 0x01, 0x02, 0x00, 0x00, 0x04, 0x00, 0x10, 0x00, 0x03, 0x00, 0x00, 0x00, 0x00, 0x00, 0x13, 0x00, 0x00, 0x00, 0x2B, 0x2B, 0x55, 0x45, 0x34, 0x2B, 0x52, 0x65, 0x6C, 0x65, 0x61, 0x73, 0x65, 0x2D, 0x34, 0x2E, 0x31, 0x36, 0x00, 0x11, 0x00, 0x00, 0x00, 0x4C, 0x49, 0x53, 0x32, 0x47, 0x61, 0x6D, 0x65, 0x53, 0x61, 0x76, 0x65, 0x44, 0x61, 0x74, 0x61, 0x00 };
+        bool compressedFormat = false; // container flag 3 (since Episode 3): zlib body; mirrored on write
         byte[] gameSpecificHeader;
         public SaveVersion saveVersion;
         public SaveValidity SaveIsValid { get; set; }
@@ -42,10 +46,13 @@ namespace lis2_save_editor
 
             SaveIsValid = new SaveValidity() { Status = true };
 
-            //check if file starts with header
+            //check if file starts with header; the byte at offset 8 is the container flag, compared separately
+            byte[] fileHeader = reader.ReadBytes(saveFileHeader.Length);
             for (int i = 0; i < saveFileHeader.Length; i++)
             {
-                if (reader.ReadByte() != saveFileHeader[i])
+                if (i == 8)
+                    continue;
+                if (fileHeader[i] != saveFileHeader[i])
                 {
                     SaveIsValid.Status = false;
                     reader.BaseStream.Position = 8;
@@ -74,22 +81,54 @@ namespace lis2_save_editor
                 }
             }
 
-            gameSpecificHeader = reader.ReadBytes(12);
+            //unwind the container: flag 2 is the raw body, flag 3 (since Episode 3) is an int32 length + zlib stream
+            MemoryStream bodyStream;
+            switch (fileHeader[8])
+            {
+                case 2:
+                    compressedFormat = false;
+                    bodyStream = new MemoryStream(fileContent, saveFileHeader.Length, fileContent.Length - saveFileHeader.Length);
+                    break;
+                case 3:
+                {
+                    compressedFormat = true;
+                    int declaredLength = reader.ReadInt32();
+                    bodyStream = new MemoryStream();
+                    using (ZLibStream inflater = new ZLibStream(reader.BaseStream, CompressionMode.Decompress, true))
+                        inflater.CopyTo(bodyStream);
+                    if (bodyStream.Length != declaredLength)
+                    {
+                        SaveIsValid.Status = false;
+                        SaveIsValid.ErrorMessage = Resources.SaveHeaderMismatchError;
+                        return;
+                    }
+                    bodyStream.Position = 0;
+                    break;
+                }
+                default:
+                    SaveIsValid.Status = false;
+                    SaveIsValid.ErrorMessage = Resources.SaveFileCompressedError;
+                    return;
+            }
+
+            BinaryReader bodyReader = new BinaryReader(bodyStream);
+            gameSpecificHeader = bodyReader.ReadBytes(12);
 
             if (!Enum.IsDefined(typeof(SaveVersion), gameSpecificHeader[8]))
             {
-                //SaveIsValid.Status = false;
-                //SaveIsValid.ErrorMessage = Resources.SaveVersionUnknownError;
+                SaveIsValid.Status = false;
+                SaveIsValid.ErrorMessage = Resources.SaveVersionUnknownError;
+                return;
             }
             saveVersion = (SaveVersion)gameSpecificHeader[8];
 
             Data = new Dictionary<string, dynamic>();
-            
+
             try
             {
-                while (reader.BaseStream.Position < reader.BaseStream.Length - 13) //Final None string and 4 empty bytes shouldn't be part of the data
+                while (bodyReader.BaseStream.Position < bodyReader.BaseStream.Length - 13) //Final None string and 4 empty bytes shouldn't be part of the data
                 {
-                    dynamic prop = reader.ParseProperty();
+                    dynamic prop = bodyReader.ParseProperty();
                     Data.Add(prop.Name, prop);
                 }
             }
@@ -1103,9 +1142,8 @@ namespace lis2_save_editor
 
         public void WriteSaveToFile(string savePath)
         {
-            var new_file = new MemoryStream();
-            BinaryWriter writer = new BinaryWriter(new_file);
-            writer.Write(saveFileHeader);
+            var body = new MemoryStream();
+            BinaryWriter writer = new BinaryWriter(body);
             writer.Write(gameSpecificHeader);
 
             foreach (var pr in Data.Values)
@@ -1115,6 +1153,26 @@ namespace lis2_save_editor
 
             writer.WriteUE4String("None");
             writer.Write(new byte[4] { 0, 0, 0, 0 }); //4 bytes at the end
+
+            //re-emit the container the file was read with: flag 2 raw body, flag 3 int32 length + zlib stream
+            var new_file = new MemoryStream();
+            BinaryWriter fileWriter = new BinaryWriter(new_file);
+            byte[] header = new byte[saveFileHeader.Length];
+            Array.Copy(saveFileHeader, header, saveFileHeader.Length);
+            header[8] = compressedFormat ? (byte)3 : (byte)2;
+            fileWriter.Write(header);
+
+            var bodyBytes = body.ToArray();
+            if (compressedFormat)
+            {
+                fileWriter.Write(bodyBytes.Length);
+                using (ZLibStream deflater = new ZLibStream(new_file, CompressionMode.Compress, true))
+                    deflater.Write(bodyBytes, 0, bodyBytes.Length);
+            }
+            else
+            {
+                fileWriter.Write(bodyBytes);
+            }
 
             var fileContent = new_file.ToArray();
 

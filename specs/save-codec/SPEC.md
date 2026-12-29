@@ -38,5 +38,7 @@ outside [save-document](../save-document/SPEC.md) may call it directly.
 
 ## Relevance to the newer save format
 
-Body expansion of the post-Episode 3 variant belongs to this seam, ahead of the property switch — see the working
-doc [post-e3-save-format](../post-e3-save-format/SPEC.md) for what is settled and what still has to be researched.
+The post-Episode-3 container (flag 3: int32 length + zlib stream) is **not** this codec's concern — the decision
+from [post-e3-save-format](../post-e3-save-format/SPEC.md) is that [save-document](../save-document/SPEC.md)
+unwrinds the body before any bytes reach the property switch, and the codec is byte-identical for both generations
+(only `UnkBytes` runs and sizes apply, unchanged by the container).

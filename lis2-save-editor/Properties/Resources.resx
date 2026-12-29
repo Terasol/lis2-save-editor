@@ -166,6 +166,6 @@ Version: {0}</value>
     <value>No updates were found!</value>
   </data>
   <data name="SaveFileCompressedError" xml:space="preserve">
-    <value>Life is Strange 2 save files generated after the release of Episode 3 are not yet supported.</value>
+    <value>This save file is packaged in a format unknown to the program - maybe a newer game build wrapped the save differently.</value>
   </data>
 </root>

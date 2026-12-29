@@ -98,7 +98,8 @@ sit in the `.resx` with the rest.
   Windows-only — shell-outs to `explorer.exe` and `cmd /c start` assume it.
 - **Update checking points at the abandoned upstream repo.** A fork's own releases are invisible to the running
   app. The user marked this a later concern, not relevant while upstream is dead.
-- **Doc drift to expect:** the README still announces post-May-2019 (Episode 3+) compressed saves as unsupported
-  because the original author stopped work. Adding that format is precisely this fork's purpose — requirement
-  **R2** in [lis2-save-editor](goal-and-requirements.md), worked on in
-  [post-e3-save-format](specs/post-e3-save-format/SPEC.md); the README has not been updated to reflect that intent.
+- **Doc drift to expect:** the README's "not supported" caveat predates this fork's work — the post-Episode-3
+  container (flag 3: int32 length + zlib stream, save version 21) is now read and re-written (requirement **R2** in
+  [lis2-save-editor](goal-and-requirements.md), completed in
+  [post-e3-save-format](specs/post-e3-save-format/SPEC.md)); the README itself still carries the old upstream
+  warning.
