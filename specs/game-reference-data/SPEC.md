@@ -30,16 +30,19 @@ or UI controls. Nothing in the project writes into these collections; every cons
 ## How it must be changed
 
 Confirmed with the user: this is a **generated dump** — regenerate or extend it through the extraction pipeline,
-never by hand-editing rows. The pipeline itself is not in the repo: **how the data is extracted from the game still
-has to be researched**, from the shipped game files or from a fully completed save (the user will supply one).
-`Generate*SQL` in [save-document](../save-document/SPEC.md) is the trace of what that pipeline emitted, with its
-output shaped to match the tables here. Regenerating for the post-Episode 3 saves in
-[post-e3-save-format](../post-e3-save-format/SPEC.md) is the same problem with a newer source file.
+never by hand-editting rows. The pipeline is now in the repo: **`tools/refgen`** compiles the real codec files,
+loads completed save files, unions their shipped content, and splices the missing rows into the tables here
+idempotently (exact-case level dedup, case-insensitive GUID dedup, `//generated-from-saves by refgen` provenance
+markers); `refgen verify <savesdir>` asserts every content reference in those saves resolves. Run order:
+`generate`, rebuild, `verify`. What refgen **cannot** emit: the fact assets and enum-fact choices of post-Episode-3
+saves (newer saves carry no fact debug data — `FactsSaveData` is empty in every post-E3 save) and human-readable
+names for GUID-only families — both exist only in cooked game content (`.uexp`), tracked as requirement R5.
 
-## Known limitation (confirmed)
+## Known limitation (confirmed, narrowed by the save-generated pass)
 
-The tables are incomplete for later episodes and for subcontexts that were never dumped. Consequences are
-user-visible: a level or fact asset that misses the lookup resolves to its `.Empty` sentinel, so the detail editors
-offer fewer options or none, and `Edit*` lookups in [save-document](../save-document/SPEC.md) that index by name
-(`GameInfo.LIS2_CollectibleNames[name]`, `LIS2_SMSNames[name]`, …) throw instead of editing. Closing the gap is
-reference-data work, not code work.
+The tables were extended from a completed-save batch: E3-E5/epilogue levels, outfits, inventory, seen pictures,
+drawings, cinematics, and GUID-collected collectibles/objectives/SMS/journal pages now resolve instead of hitting
+`.Empty` sentinels or throwing in `Edit*` name lookups. Two gaps remain, both R5 work: names of GUID-placeholder rows
+(collectibles, objectives, SMS, journal pages, new outfits/cinematics show GUID strings), and the E3-E5 fact assets
+the fact editor needs to offer choices. Closing the real-name gap is cooked-game-file extraction, not more save
+parsing.
