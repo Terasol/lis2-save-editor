@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
@@ -369,7 +369,128 @@ namespace lis2_save_editor
             new InventoryObject { ID = "E2_7A_Gift04", Type = "BackPack", Owner = "Player" },
             new InventoryObject { ID = "E2_8A_BroGift", Type = "BackPack", Owner = "Player" },
 
-        };
+        
+            //generated-from-saves by refgen
+            new InventoryObject { ID = "E5_1A_WalkieTalkie", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E5_1A_CanteenDaniel", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E5_1A_Lighter", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E5_1A_ColorPencils", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E5_1A_SeanJacket", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E5_1A_Flashlight", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E5_1A_AstronomyBook", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E5_1A_SleepingBagSean", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E5_1A_Blanket", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E5_2A_HomeKeys", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E5_2A_IDCard", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E5_1A_CassidyLetter", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E5_1A_GrandparentsLetter", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E5_2A_PencilCase", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E5_2A_BrodyLetter", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E5_2A_BroGift", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E5_2A_USBKey", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E5_2A_WholeMap", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E5_4A_JacobLetter", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E5_4A_JoanGift", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E5_4A_CassidyLetter", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E5_2A_Wallet", Type = "Pockets", Owner = "Player" },
+            new InventoryObject { ID = "E5_1A_SleepingBagDaniel", Type = "BackPack", Owner = "BrotherAI" },
+            new InventoryObject { ID = "E5_1A_ChrisLetter", Type = "BackPack", Owner = "BrotherAI" },
+            new InventoryObject { ID = "E5_2A_HDMComics", Type = "BackPack", Owner = "BrotherAI" },
+            new InventoryObject { ID = "E5_2A_Baseball", Type = "BackPack", Owner = "BrotherAI" },
+            new InventoryObject { ID = "E5_2A_Yoyo", Type = "BackPack", Owner = "BrotherAI" },
+            new InventoryObject { ID = "E5_2A_ChrisCape", Type = "BackPack", Owner = "BrotherAI" },
+            new InventoryObject { ID = "E5_2A_MagicScrollBroken", Type = "BackPack", Owner = "BrotherAI" },
+            new InventoryObject { ID = "E5_4A_SarahLetter", Type = "BackPack", Owner = "BrotherAI" },
+            new InventoryObject { ID = "E1_1A_Chips", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E2_1A_WeedPipe", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E2_1A_Condoms", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E2_5C_ChrisCape", Type = "BackPack", Owner = "BrotherAI" },
+            new InventoryObject { ID = "E3_1A_HomeKeys", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E3_1A_WaterBottle", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E3_1A_SkateTool", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E3_1A_Headphones", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E3_1A_Lighter", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E3_1A_FantasyBook", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E3_1A_USBKey", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E3_1A_Drawing", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E3_1A_Wallet", Type = "Pockets", Owner = "Player" },
+            new InventoryObject { ID = "E3_1A_IDCard", Type = "Pockets", Owner = "Player" },
+            new InventoryObject { ID = "E3_1A_DadPic", Type = "Pockets", Owner = "Player" },
+            new InventoryObject { ID = "E3_2A_BrodySouvenir", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E3_2A_USBKey", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E3_2A_HomeKeys", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E3_2A_Lighter", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E3_2A_OldBook", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E3_2A_BrodyLetter", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E3_2A_PencilCase", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E3_2A_ColorPencils", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E3_2A_CanteenSean", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E3_2A_BroGift", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E3_2A_Blanket", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E3_2A_WeedPipe", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E3_2A_Condoms", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E3_2A_IDCard", Type = "Pockets", Owner = "Player" },
+            new InventoryObject { ID = "E3_2A_Wallet", Type = "Pockets", Owner = "Player" },
+            new InventoryObject { ID = "E3_2A_DadPicture", Type = "Pockets", Owner = "Player" },
+            new InventoryObject { ID = "E3_2A_HDMComics", Type = "BackPack", Owner = "BrotherAI" },
+            new InventoryObject { ID = "E3_2A_CanteenDaniel", Type = "BackPack", Owner = "BrotherAI" },
+            new InventoryObject { ID = "E3_2A_MechaRobot", Type = "BackPack", Owner = "BrotherAI" },
+            new InventoryObject { ID = "E3_2A_MagicScroll", Type = "BackPack", Owner = "BrotherAI" },
+            new InventoryObject { ID = "E3_2A_InterstellarTraveller", Type = "BackPack", Owner = "BrotherAI" },
+            new InventoryObject { ID = "E3_2A_DemonBlondeDoll", Type = "BackPack", Owner = "BrotherAI" },
+            new InventoryObject { ID = "E3_2A_SpaceScuba", Type = "BackPack", Owner = "BrotherAI" },
+            new InventoryObject { ID = "E3_2A_Crocodisk", Type = "BackPack", Owner = "BrotherAI" },
+            new InventoryObject { ID = "E3_2A_Yoyo", Type = "BackPack", Owner = "BrotherAI" },
+            new InventoryObject { ID = "E4_1A_CassidyLetter", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E4_1A_ChrisLetter", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E4_1A_GrandparentsLetter", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E4_1A_USBKey", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E4_1A_HomeKeys", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E4_1A_IDCard", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E4_1A_PencilCase", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E4_1A_ColorPencils", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E4_1A_BrodyLetter", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E4_1A_BroGift", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E4_1A_SeanJacket", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E4_1A_Medicine", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E4_1A_Lighter", Type = "Pockets", Owner = "Player" },
+            new InventoryObject { ID = "E4_1A_Wallet", Type = "Pockets", Owner = "Player" },
+            new InventoryObject { ID = "E4_1A_CanteenDaniel", Type = "BackPack", Owner = "BrotherAI" },
+            new InventoryObject { ID = "E4_1A_HDMComics", Type = "BackPack", Owner = "BrotherAI" },
+            new InventoryObject { ID = "E4_1A_Yoyo", Type = "BackPack", Owner = "BrotherAI" },
+            new InventoryObject { ID = "E4_1A_ChrisCape", Type = "BackPack", Owner = "BrotherAI" },
+            new InventoryObject { ID = "E4_1A_MagicScroll", Type = "BackPack", Owner = "BrotherAI" },
+            new InventoryObject { ID = "E4_8A_PharmaMedicine", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E4_8A_WalkieTalkie", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E4_8A_Cigarettes", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E5_1A_Telescope", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E5_1A_FoodContainers", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E5_1A_SodaCans", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E5_1A_SleepingBagDaniel", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E5_2A_WholeMap", Type = "Pockets", Owner = "Player" },
+            new InventoryObject { ID = "E5_2A_WoodenBeaver", Type = "BackPack", Owner = "BrotherAI" },
+            new InventoryObject { ID = "E5_2A_InterstellarTraveller", Type = "BackPack", Owner = "BrotherAI" },
+            new InventoryObject { ID = "E5_2A_OldSweater", Type = "BackPack", Owner = "BrotherAI" },
+            new InventoryObject { ID = "E2_5B_ClaireDrawing", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E2_7A_DeputyFlyer", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E2_7A_Gift02", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E2_7A_ChristmasCrown", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E2_7A_Gift02", Type = "BackPack", Owner = "BrotherAI" },
+            new InventoryObject { ID = "E3_2A_ClaireDrawing", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E3_2A_WoodenBeaver", Type = "BackPack", Owner = "BrotherAI" },
+            new InventoryObject { ID = "E4_1A_WoodenBeaver", Type = "BackPack", Owner = "BrotherAI" },
+            new InventoryObject { ID = "E4_1A_InterstellarTraveller", Type = "BackPack", Owner = "BrotherAI" },
+            new InventoryObject { ID = "E4_9A_Blanket", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E4_9A_OldSweater", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E5_4A_DrifterLetter", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E5_2A_WashingtonShirt", Type = "BackPack", Owner = "BrotherAI" },
+            new InventoryObject { ID = "E1_5A_TShirt", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E2_1A_TShirt", Type = "BackPack", Owner = "BrotherAI" },
+            new InventoryObject { ID = "E2_1A_SleepingBag", Type = "BackPack", Owner = "Player" },
+            new InventoryObject { ID = "E3_2A_WashingtonShirt", Type = "BackPack", Owner = "BrotherAI" },
+            new InventoryObject { ID = "E4_1A_WashingtonShirt", Type = "BackPack", Owner = "BrotherAI" },
+            new InventoryObject { ID = "E4_3A_MagicScrollBroken", Type = "BackPack", Owner = "Player" },
+};
 
         //source: ..\Cooked\Gameplay\GameNotification
         public static string[] LIS2_SeenNotifsNames = new string[]
@@ -711,7 +832,128 @@ namespace lis2_save_editor
             { "SP_Slate", new Guid ("22220609-5b72-49e8-91ec-9875c3db720e") },
             { "SP_SwimPicture", new Guid ("758d2693-4230-49b2-9a1a-c3ece8ccdfcc") },
             { "SP_WorkTag", new Guid ("48044b29-3389-4154-b178-8ed1dc026b3d") },
-        };
+        
+            //generated-from-saves by refgen
+            {"SP_E2_2A_FamilyPicture01", new Guid("5311725b-2f70-40d9-acae-27206e1c1cb1")},
+            {"SP_E2_6A_Study_Laptop_News1", new Guid("b1043649-5a8e-4ab8-bd02-1dcb9c1b65bd")},
+            {"SP_E2_6A_Study_Laptop_News2", new Guid("5ffa20df-4862-4aa7-986f-754ca23311a3")},
+            {"SP_E2_6A_Study_Laptop_Conspiracy", new Guid("da137e20-f65a-44b0-b71d-6da42523e238")},
+            {"SP_E2_6A_Study_Laptop_SiteJRNL_Edge1", new Guid("8603b46b-4d38-4e74-9cf5-3fcc398cb41d")},
+            {"SP_E2_6A_Study_Laptop_SiteJRNL_Edge2", new Guid("23889a39-e23d-41d9-92c0-17f2b221bc53")},
+            {"SP_E2_6A_Study_Laptop_SiteJRNL_NudeAge1", new Guid("fd39d4dc-08a5-446f-a2b2-a6bb65638d50")},
+            {"SP_E2_6A_Study_Laptop_SiteJRNL_NudeAge2", new Guid("3496f2c1-18aa-43d4-bf0e-a7685e5b9a23")},
+            {"SP_E2_6A_Study_Laptop_ProfileSean_Support", new Guid("2de3a2c4-c788-4ef0-ac74-1c836a1a8e94")},
+            {"SP_E2_6A_Study_Laptop_ProfileFRND", new Guid("e4483200-c5e9-4c5c-b35e-8ea2fb96c430")},
+            {"SP_E2_5C_KRoom_BusTicket", new Guid("f4f74aa7-4d4c-404a-a22b-d3fba6828a44")},
+            {"SP_E3_1A_SeanRoom_Drawings", new Guid("d16e28c2-035b-4842-a014-8de38dbd6809")},
+            {"SP_E3_1A_SeanRoom_ConcertTicket", new Guid("74cc8572-effc-4f0b-bd3a-fbbc30360dbf")},
+            {"SP_E3_1A_SeanRoom_MotivationLetter", new Guid("588bb5ba-54cb-4902-9dd1-5281cc6363f1")},
+            {"SP_E3_1A_DanielRoom_LylaLetter", new Guid("262f1207-664e-4582-a961-38d59e5ebd59")},
+            {"SP_E3_1A_DanielRoom_KarenPic", new Guid("b0f3b6af-96e7-47cd-8c33-2576638a5d89")},
+            {"SP_E3_2A_DriftCamp_Drawings", new Guid("f26d3cd0-3d9c-487a-ab03-f7b5c13ab5bd")},
+            {"SP_E3_2A_SeanTent_Letter", new Guid("0fb57f29-90df-4400-99ec-3c530aed8cfb")},
+            {"SP_E3_2A_Driftcamp_Picture", new Guid("bf2087f8-dc5b-4d88-9da7-bc42a267934c")},
+            {"SP_E3_2A_DriftCamp_Tasklist", new Guid("964bc3a0-20c0-4b52-9aa0-e0893aac5099")},
+            {"SP_E3_5A_Driftcamp_SisterLetterAlexander", new Guid("0c561ef8-f550-4265-8a1a-931305161ca4")},
+            {"E4_1A_FailedDrawing_01", new Guid("a7886287-0b80-4761-a236-aa9f12590484")},
+            {"E4_1A_FailedDrawing_02", new Guid("309d58ec-011c-4444-bbbe-770e8c4ca5ac")},
+            {"E4_1A_FailedDrawing_03", new Guid("a38e289d-1bd7-47c2-ad2f-2bf3b53c1006")},
+            {"E4_1A_FailedDrawing_04", new Guid("ce3a5312-57e4-4186-9d06-76e8b186ca68")},
+            {"E4_1A_FailedDrawing_06", new Guid("19b156f1-262c-4d50-b8e4-bcf361f82823")},
+            {"E4_1A_FailedDrawing_08", new Guid("5ec81818-f8d4-421f-8d4c-e9ac200ffca2")},
+            {"E4_1A_CassLetter_01", new Guid("ea52c05b-e0af-470e-8b09-c698699b9e1f")},
+            {"E4_1A_FloresCard", new Guid("624e35a7-0867-4da2-ad4d-4d2670d0cfb7")},
+            {"E4_1A_FinnMugshot", new Guid("b8f1c0c5-1df2-493a-8532-741ed996b6d8")},
+            {"E4_1A_CassMugshotInjured", new Guid("d66fa4cb-936a-4e53-bf21-4a6ea92e20de")},
+            {"E4_1A_MerrilMugshot", new Guid("806ba46b-722e-4688-af5c-68f1097d53fd")},
+            {"E4_1A_HannahMugshot", new Guid("50dd10f8-621a-4133-9423-54990d1cdad3")},
+            {"E4_1A_PennyMugshot", new Guid("857e1e6d-6068-496d-ba90-0ead97575bc2")},
+            {"E4_1A_EvacuationPlan", new Guid("6a5a4702-9614-4e27-9cd3-8c6bad0763b3")},
+            {"E4_3A_OwnerPicture", new Guid("a1b2d687-9d9e-462b-b87e-fc8c6acdf1fa")},
+            {"E4_3A_OwnerSchedule", new Guid("8e3b29d8-ea3b-4749-b541-d8b7035d0135")},
+            {"E4_3A_Map", new Guid("6a6bbb59-661f-4dec-9fff-9688da151ef7")},
+            {"SP_E4_5A_Church_PicnicLeaflet", new Guid("e4e61207-baf0-46ae-a887-6e72cab3d8dd")},
+            {"SP_E4_7A_Motel_Receipts_01", new Guid("96f922f9-7c7d-41ac-924e-6b5e00a95e60")},
+            {"SP_E4_7A_Motel_Receipts_02", new Guid("f980c2aa-28aa-4266-a214-cd577793bb5b")},
+            {"SP_E4_7A_Motel_Notebook", new Guid("e4c62cc6-ea9a-4919-8566-0e8b80de7eb0")},
+            {"SP_E4_7A_Motel_PicnicLeaflet", new Guid("9fc19b79-1067-4f68-bb4c-ddda32294fb3")},
+            {"SP_E4_7A_Motel_Note", new Guid("63cff3b0-7090-4d87-9cc1-ae7a3ab83776")},
+            {"SP_E4_7A_Motel_Letter", new Guid("313c4b5c-c94e-449a-981e-131f71950e30")},
+            {"SP_E4_7A_Motel_BrowserTabs_01", new Guid("4b95ddf7-599c-4e22-bc53-8864daa62bca")},
+            {"SP_E4_7A_Motel_BrowserTabs_02", new Guid("c1176042-1e2e-4fcc-8ce5-e148e0efa3b8")},
+            {"SP_E4_7A_Motel_BrowserTabs_03", new Guid("b73c6e32-9950-4b11-b988-0ef9da9fb098")},
+            {"SP_E4_9A_LisbethHouse_ChoresList", new Guid("477ed6b6-1778-4d33-943b-ea9d0e42981d")},
+            {"SP_E4_9A_LisbethHouse_DoctorLetter", new Guid("2ab9c4f1-98da-4c8f-9eb6-76492de33b5f")},
+            {"SP_E4_9A_LisbethHouse_DanielDrawing", new Guid("ed32dab0-1326-444a-847a-b06d900cf1a2")},
+            {"SP_E4_9A_LisbethHouse_HavenPointArticles", new Guid("6a517171-8169-4244-9d7e-bc6d03945865")},
+            {"E5_2A_WholeMap", new Guid("b0817704-ef48-4247-9552-c1bbbe0985f2")},
+            {"E5_2A_KarenNote", new Guid("ca57783c-fc5a-441f-84a4-5d2a4d6e372c")},
+            {"E5_4A_NameTag", new Guid("703da533-e7af-43ce-abb6-84fffac20091")},
+            {"E5_4A_ShoppingList", new Guid("ec6bbb1b-ee1c-469a-a0a3-17d41df02d09")},
+            {"E5_4A_ParentLetter", new Guid("d79af1cd-be7f-40b6-b565-bab2c7965423")},
+            {"E5_4A_Poem02", new Guid("d7da476f-9b5a-4914-b8df-a3f708acf68d")},
+            {"E5_4A_Poem03", new Guid("da1772fa-3721-45f7-ae5f-655bea046f01")},
+            {"E5_4A_Poem01", new Guid("1b4e5c5d-836d-4926-92cf-504076144e13")},
+            {"E3_4A_MagPicture02", new Guid("5bdb10e0-1e67-4e9d-9c3c-1ccf86ff6852")},
+            {"E5_2A_MagPicture02", new Guid("202e1f49-9a46-4bfa-a1e0-f97c5fc28508")},
+            {"E5_4A_GroupPicture", new Guid("44ed4012-626e-490e-a372-9d7a89fb9fbf")},
+            {"E5_2A_JacobLetter01", new Guid("1076e1e9-3049-47dc-a92d-7979daf07102")},
+            {"E5_2A_SarahLetter01", new Guid("31a1c8b3-5b20-489a-abdf-4b296d4b7b41")},
+            {"E5_2A_PirateSite", new Guid("f059e801-8e08-42ce-80f7-dbae842242c3")},
+            {"E5_2A_Mailbox", new Guid("79a0a9a6-6330-4973-9a66-b90eb7e1a169")},
+            {"E5_2A_Brody_01", new Guid("d43daafb-4557-4d03-9217-ad8e38143356")},
+            {"E5_2A_Brody_02", new Guid("bf7edf11-c1b4-4a8c-97a2-be35092845bc")},
+            {"E5_2A_Lyla_02", new Guid("ba28fb77-0f32-4ebb-91c4-325ebda7262a")},
+            {"E5_2A_Interface", new Guid("a5559d59-25a2-417c-bb97-639b834e028b")},
+            {"E5_2A_FamilyPicture", new Guid("f956ecba-49d7-4582-b6f4-a60cffe956c2")},
+            {"E5_2A_FRNDPicture", new Guid("0575f074-f9f3-40c5-a671-33cfebd7c65a")},
+            {"E5_4A_Note01", new Guid("b15f247b-cca4-425b-95af-4959af2c3136")},
+            {"E5_4A_WantedArticle01", new Guid("5b8772e2-921a-4b7b-9a32-96654f15eb3d")},
+            {"E5_4A_Mailbox", new Guid("8276bb81-792c-4b38-8f82-992f70cdaf1f")},
+            {"E5_4A_Brody02", new Guid("f527c1f9-0b01-461a-86e5-c55371b256b8")},
+            {"E5_4A_LetterToJoyce", new Guid("eef8d80a-096e-42f4-b594-95f37fe0cd6b")},
+            {"E5_4A_JoycePicture", new Guid("47b0920e-489b-476f-9a27-a46a273a9599")},
+            {"E5_4A_AAPicture", new Guid("79194138-29fa-4b87-9a8a-12d5891f966b")},
+            {"E5_4A_NathanMugShot", new Guid("737b7ffe-6f6c-4962-8e71-71f1ace6a104")},
+            {"E5_7A_PreventionPoster", new Guid("013feed2-5032-4a45-b162-b0ae0ac755ec")},
+            {"SP_E2_2A_Newspaper_Hank_NotHit_NoSteal", new Guid("f7ea12b1-4f9e-41d5-bd69-0e6dc6bfdd59")},
+            {"SP_E3_1A_SeanRoom_GiftCoupon", new Guid("ed104933-2220-43df-ad30-05fc951620cb")},
+            {"SP_E3_1A_SeanRoom_Laptop01", new Guid("8b070057-7293-4610-9dcf-ad2027d2b81b")},
+            {"SP_E3_1A_SeanRoom_Laptop02", new Guid("b8884f1f-f4ce-46dd-888e-b1ac20295e02")},
+            {"SP_E3_1A_LivingRoom_DadLetter", new Guid("0c9d3299-426c-4939-a009-62134217f478")},
+            {"SP_E3_1A_LivingRoom_WhaleTickets", new Guid("31137841-a239-46a9-a290-a86140b4a7f5")},
+            {"SP_E3_1A_DanielRoom_BadReport", new Guid("d5348e32-9f81-4b5a-964e-76341444fa32")},
+            {"SP_E3_1A_DanielRoom_LazerTag", new Guid("1049d72c-84e9-4e55-9db9-17ecc898f881")},
+            {"SP_E3_1A_DanielRoom_ChildrenBook", new Guid("55f66eab-2e15-43bb-83d7-27715387cbca")},
+            {"SP_E3_5A_Driftcamp_Poster", new Guid("3b916b8a-db7b-42fb-8c6e-5e7f52395b77")},
+            {"SP_E3_5A_Driftcamp_IDCard", new Guid("9495a016-a747-4012-8116-cee8a871fe73")},
+            {"SP_E3_5A_Driftcamp_GroupPicture", new Guid("8ad3086d-90ad-4389-bfab-0cba0180efe5")},
+            {"E4_1A_GPLetter_01", new Guid("1ce7e531-6690-448a-bc95-0a114e4ce24e")},
+            {"E4_1A_ChrisNote_01", new Guid("7d3c3dbb-d9ce-4617-8453-bce196882ad7")},
+            {"SP_E4_5A_Church_GuestBook", new Guid("97b0927a-7c68-41ca-84ca-0fdd3226af0c")},
+            {"SP_E4_5A_Church_DanielPoster", new Guid("b728a280-4523-471a-a97b-97c25cba41a6")},
+            {"SP_E4_5A_Church_ReverendPicture", new Guid("78f90356-197e-4215-bbaa-421316d0a76b")},
+            {"SP_E4_5A_Church_RapturePoster", new Guid("7618f58d-8f87-471e-8170-ffe61e853b29")},
+            {"SP_E4_9A_LisbethHouse_MiraclesBook", new Guid("83ff0edb-46f5-4970-81d1-e372915c9892")},
+            {"SP_E4_9A_LisbethHouse_KarenLetter", new Guid("b8c5cb67-e7af-4d91-8f6f-c82f9798f525")},
+            {"SP_E4_9A_LisbethHouse_RejectionLetter", new Guid("fddc1498-9e04-4376-9fa9-5c675d4256df")},
+            {"SP_E4_9A_LisbethHouse_Punition", new Guid("351da476-ff57-496d-bab3-226465642dc7")},
+            {"SP_E4_9A_LisbethHouse_BirthdayPicture", new Guid("7ae22e92-acd0-4a68-9b96-ffcdcfb88f98")},
+            {"SP_E4_9A_LisbethHouse_FanMail", new Guid("b4fae48d-8a7d-41a7-ab82-9d51a1ef4dfc")},
+            {"SP_E4_9A_LisbethHouse_RailMuseumTickets", new Guid("7365b029-015c-4164-bf20-f48cfcdc4643")},
+            {"SP_E4_9A_LisbethHouse_DanielBible", new Guid("43663351-f724-41ac-b9bc-51d537d1f005")},
+            {"SP_E4_9A_LisbethHouse_SarahPicture", new Guid("3c70159c-1659-450a-b4b9-290b805c7a4d")},
+            {"E3_4A_MagPicture01", new Guid("eaddec4d-2e2c-4bb0-b44c-57cb8e5f5deb")},
+            {"E5_4A_EmmaLetter", new Guid("40f1b0e8-5197-48d9-b582-54817d2d7923")},
+            {"E5_4A_EditorLetter", new Guid("014a7edd-4d53-41bc-ac2e-8c7c48372175")},
+            {"E5_4A_MaxChloePicture", new Guid("a25406ad-4b76-4c82-aac7-d01862327ab3")},
+            {"E5_4A_Polaroids", new Guid("a9f98b21-50d4-4dda-b5f3-20c0cce2eab1")},
+            {"SP_E3_1A_DanielRoom_SeanDrawing", new Guid("3e6b58b1-fade-42ca-b470-041af4adb538")},
+            {"E4_1A_CassLetter_03_A", new Guid("240fb4b6-ee84-463e-9f84-29670c6dd7e0")},
+            {"E4_1A_CassMugshotSafe", new Guid("37fae2f1-444c-40ee-a7fb-307cf4a48be3")},
+            {"SP_E4_9A_LisbethHouse_TrainingNotes", new Guid("b4848cde-049f-4abe-a741-ad65f16baa81")},
+            {"E5_2A_AwaySign", new Guid("95828285-59d1-4c17-ae9d-1a38b1274415")},
+};
 
         //source ..\Cooked\Gameplay\Collectibles
         public static Dictionary<string, Guid> LIS2_CollectibleNames = new Dictionary<string, Guid>()
@@ -737,7 +979,48 @@ namespace lis2_save_editor
             {"Ticket", new Guid("{872F08A5-DE4F-449C-A950-8EC580FF228E}")},
             {"Toy", new Guid("{2869D38B-341D-44E3-8E94-1808554CE8F5}")},
             {"Train", new Guid("{E4946B01-6BF4-4938-BA0C-E95D4350ED6F}")},
-        };
+        
+            //generated-from-saves by refgen
+            {"64fc7b16-6678-4f9b-94d8-9f3501c97938", new Guid("64fc7b16-6678-4f9b-94d8-9f3501c97938")},
+            {"33a1ed27-ca00-41e5-b5de-461c7463d1e7", new Guid("33a1ed27-ca00-41e5-b5de-461c7463d1e7")},
+            {"ab6671c1-418f-412e-a7fd-bd0cfb27c3b5", new Guid("ab6671c1-418f-412e-a7fd-bd0cfb27c3b5")},
+            {"d4cbbc18-575e-4388-80bb-c6d2f308673b", new Guid("d4cbbc18-575e-4388-80bb-c6d2f308673b")},
+            {"6f9636a7-a081-4b06-b48f-f1e30d40da55", new Guid("6f9636a7-a081-4b06-b48f-f1e30d40da55")},
+            {"d9f85836-5020-4ae7-af10-c3c9d59b7fa5", new Guid("d9f85836-5020-4ae7-af10-c3c9d59b7fa5")},
+            {"71abe91c-84d4-4639-b9d8-4e8e695b6da8", new Guid("71abe91c-84d4-4639-b9d8-4e8e695b6da8")},
+            {"0021be0d-733c-48d9-9858-7979d284bfcb", new Guid("0021be0d-733c-48d9-9858-7979d284bfcb")},
+            {"f36d74f5-52fd-4d18-b8d2-dc308f1163f0", new Guid("f36d74f5-52fd-4d18-b8d2-dc308f1163f0")},
+            {"7f3dfa70-d0ae-47bf-97c8-c803b5efbcb4", new Guid("7f3dfa70-d0ae-47bf-97c8-c803b5efbcb4")},
+            {"e4946b01-6bf4-4938-ba0c-e95d4350ed6f", new Guid("e4946b01-6bf4-4938-ba0c-e95d4350ed6f")},
+            {"8036b917-5e59-4350-b3f5-c38cab0f8707", new Guid("8036b917-5e59-4350-b3f5-c38cab0f8707")},
+            {"2869d38b-341d-44e3-8e94-1808554ce8f5", new Guid("2869d38b-341d-44e3-8e94-1808554ce8f5")},
+            {"872f08a5-de4f-449c-a950-8ec580ff228e", new Guid("872f08a5-de4f-449c-a950-8ec580ff228e")},
+            {"fc940d97-974c-434d-b675-46eb6e8525db", new Guid("fc940d97-974c-434d-b675-46eb6e8525db")},
+            {"b1f944f8-de34-483d-b104-5c78b988c3f7", new Guid("b1f944f8-de34-483d-b104-5c78b988c3f7")},
+            {"4f4f1033-c5a2-4370-9fba-7c5a6fea456d", new Guid("4f4f1033-c5a2-4370-9fba-7c5a6fea456d")},
+            {"2bc08f41-3f6c-4a68-a37e-1039dd8222b3", new Guid("2bc08f41-3f6c-4a68-a37e-1039dd8222b3")},
+            {"cafa7f8d-47f3-4c18-8fed-b509163c71ab", new Guid("cafa7f8d-47f3-4c18-8fed-b509163c71ab")},
+            {"ef196d2c-6b22-4695-a9b9-b5a6ea137446", new Guid("ef196d2c-6b22-4695-a9b9-b5a6ea137446")},
+            {"4e8f38bb-450b-4511-bc33-e5d7733434bb", new Guid("4e8f38bb-450b-4511-bc33-e5d7733434bb")},
+            {"c7c7219b-08e6-401d-832d-a6c11a529ae7", new Guid("c7c7219b-08e6-401d-832d-a6c11a529ae7")},
+            {"26f6988c-afcd-4db6-acb6-7b3b0964968c", new Guid("26f6988c-afcd-4db6-acb6-7b3b0964968c")},
+            {"cad3cb52-fe0b-473b-b2c6-d0a999c88725", new Guid("cad3cb52-fe0b-473b-b2c6-d0a999c88725")},
+            {"15bc3045-c362-4a0c-8c2e-f214c5b1d13e", new Guid("15bc3045-c362-4a0c-8c2e-f214c5b1d13e")},
+            {"566be5d7-ba5f-43b3-a2ca-5e225b6803b4", new Guid("566be5d7-ba5f-43b3-a2ca-5e225b6803b4")},
+            {"3bdb87ab-e4cf-48ed-8ba8-dfcbf63e3ea7", new Guid("3bdb87ab-e4cf-48ed-8ba8-dfcbf63e3ea7")},
+            {"e93da2bd-ed20-4bf6-9ca9-88662cfc07e2", new Guid("e93da2bd-ed20-4bf6-9ca9-88662cfc07e2")},
+            {"29777241-08e6-4a7f-8a1e-a9cf7b214096", new Guid("29777241-08e6-4a7f-8a1e-a9cf7b214096")},
+            {"ecbe9ac8-9283-491f-bd8b-005bb84cc931", new Guid("ecbe9ac8-9283-491f-bd8b-005bb84cc931")},
+            {"167bf5da-5092-4343-9c2b-8ca824add402", new Guid("167bf5da-5092-4343-9c2b-8ca824add402")},
+            {"b228baf5-07ed-4778-aa12-0826a9835411", new Guid("b228baf5-07ed-4778-aa12-0826a9835411")},
+            {"d96f0c47-8e65-4434-b4bf-50fd2328498d", new Guid("d96f0c47-8e65-4434-b4bf-50fd2328498d")},
+            {"c9375fb7-5451-45a7-b0b7-50803d121303", new Guid("c9375fb7-5451-45a7-b0b7-50803d121303")},
+            {"cb41dfda-cedc-479b-adf5-99d2cbe6693e", new Guid("cb41dfda-cedc-479b-adf5-99d2cbe6693e")},
+            {"f49914c0-b9be-473e-a1d1-4b88d557a7da", new Guid("f49914c0-b9be-473e-a1d1-4b88d557a7da")},
+            {"665b92b2-6aff-495a-944f-afc29d163a6e", new Guid("665b92b2-6aff-495a-944f-afc29d163a6e")},
+            {"7e759688-208d-40c8-9221-a9164d52310b", new Guid("7e759688-208d-40c8-9221-a9164d52310b")},
+            {"92dc69f9-21e3-4b7b-bc49-d4034718b82c", new Guid("92dc69f9-21e3-4b7b-bc49-d4034718b82c")},
+};
 
         //source ..\E1-Cooked\Gameplay\Objective\..... uexp
         public static Dictionary<string, Guid> LIS2_ObjectiveNames = new Dictionary<string, Guid>()
@@ -795,7 +1078,85 @@ namespace lis2_save_editor
             {"Find a Christmas' present for Claire and Stephen.", new Guid("{821FDB36-7AF1-4932-B644-2CE8701D2F54}")},
             {"Find Charles to leave the market.", new Guid("{CB68C179-0206-4873-B52C-51BCFE96C095}")},
             {"Wait for your escape route.", new Guid("{DCAD6951-421A-40C1-BC67-BDFA460E27F6}")},
-        };
+        
+            //generated-from-saves by refgen
+            {"2b8c63b7-39da-499c-84a6-bd067a8fc78e", new Guid("2b8c63b7-39da-499c-84a6-bd067a8fc78e")},
+            {"adadd142-727a-4c96-85a5-f8e855096d24", new Guid("adadd142-727a-4c96-85a5-f8e855096d24")},
+            {"af664abe-f80d-47f8-afa3-d16ce3f80672", new Guid("af664abe-f80d-47f8-afa3-d16ce3f80672")},
+            {"24af69de-32a8-4254-ac51-9124a02a6ab0", new Guid("24af69de-32a8-4254-ac51-9124a02a6ab0")},
+            {"ec4aa6db-33c3-4af3-b2a0-1386c00f423d", new Guid("ec4aa6db-33c3-4af3-b2a0-1386c00f423d")},
+            {"8c5771a3-90e3-44fb-96fc-e094887856e1", new Guid("8c5771a3-90e3-44fb-96fc-e094887856e1")},
+            {"4a3023e6-491a-4423-a5a1-a23f2d182761", new Guid("4a3023e6-491a-4423-a5a1-a23f2d182761")},
+            {"017264e4-8882-49c8-b974-02e56e0d7d11", new Guid("017264e4-8882-49c8-b974-02e56e0d7d11")},
+            {"a8d8bb62-233d-49ca-b3c2-ccde131bdf98", new Guid("a8d8bb62-233d-49ca-b3c2-ccde131bdf98")},
+            {"88041d93-aaf7-49b5-8754-e00cdd5974e6", new Guid("88041d93-aaf7-49b5-8754-e00cdd5974e6")},
+            {"17812887-197e-4777-b741-8c6804326f1d", new Guid("17812887-197e-4777-b741-8c6804326f1d")},
+            {"4e42b513-b95f-4f58-b797-731b4e92de1c", new Guid("4e42b513-b95f-4f58-b797-731b4e92de1c")},
+            {"91133983-6258-4340-88bf-2ec8ee856f5c", new Guid("91133983-6258-4340-88bf-2ec8ee856f5c")},
+            {"7da848b6-c36a-4c0b-9855-1771bf937e77", new Guid("7da848b6-c36a-4c0b-9855-1771bf937e77")},
+            {"03d31cb9-cbff-46d7-be50-acc8b7dbb8c4", new Guid("03d31cb9-cbff-46d7-be50-acc8b7dbb8c4")},
+            {"d6054c25-ff98-4cd7-ba31-7218bf370436", new Guid("d6054c25-ff98-4cd7-ba31-7218bf370436")},
+            {"7e1009cf-62a9-47ba-a583-a720b67af9af", new Guid("7e1009cf-62a9-47ba-a583-a720b67af9af")},
+            {"a7e6fb89-4802-47ce-bfda-4b6ee58b99a3", new Guid("a7e6fb89-4802-47ce-bfda-4b6ee58b99a3")},
+            {"b3d67376-4570-4cff-913d-9aa992e69837", new Guid("b3d67376-4570-4cff-913d-9aa992e69837")},
+            {"1adde824-6a13-49bb-a596-23aae0684851", new Guid("1adde824-6a13-49bb-a596-23aae0684851")},
+            {"8fd88bc2-73b3-4b34-8e57-9872fe80c826", new Guid("8fd88bc2-73b3-4b34-8e57-9872fe80c826")},
+            {"bb96460d-5657-4c56-84a2-7a2e8d6e2e2a", new Guid("bb96460d-5657-4c56-84a2-7a2e8d6e2e2a")},
+            {"034d41e4-3708-4578-ae24-bc8484f7d940", new Guid("034d41e4-3708-4578-ae24-bc8484f7d940")},
+            {"ac0df391-1f7a-4c30-af25-01604e64e5d9", new Guid("ac0df391-1f7a-4c30-af25-01604e64e5d9")},
+            {"984a29b5-d592-47fa-a46f-08412a83ffe6", new Guid("984a29b5-d592-47fa-a46f-08412a83ffe6")},
+            {"13b96c85-cfc9-4bca-a2b3-080e26768c61", new Guid("13b96c85-cfc9-4bca-a2b3-080e26768c61")},
+            {"fb0d962e-df29-4837-a720-957abb3c5aa0", new Guid("fb0d962e-df29-4837-a720-957abb3c5aa0")},
+            {"48a1bd86-9dba-4149-907e-fd7898d07d8d", new Guid("48a1bd86-9dba-4149-907e-fd7898d07d8d")},
+            {"ce50fa43-421c-4fd7-b465-08277a08f1b7", new Guid("ce50fa43-421c-4fd7-b465-08277a08f1b7")},
+            {"dcad6951-421a-40c1-bc67-bdfa460e27f6", new Guid("dcad6951-421a-40c1-bc67-bdfa460e27f6")},
+            {"cb68c179-0206-4873-b52c-51bcfe96c095", new Guid("cb68c179-0206-4873-b52c-51bcfe96c095")},
+            {"416edd8b-34b8-4f45-aee9-e22eb14ad787", new Guid("416edd8b-34b8-4f45-aee9-e22eb14ad787")},
+            {"910b6da8-79ad-48e4-9d81-0ef00b0e6a83", new Guid("910b6da8-79ad-48e4-9d81-0ef00b0e6a83")},
+            {"f097ca04-c6ae-424d-96de-2983b0ddcb9a", new Guid("f097ca04-c6ae-424d-96de-2983b0ddcb9a")},
+            {"45939335-9ffc-40fe-bee7-e704463299f9", new Guid("45939335-9ffc-40fe-bee7-e704463299f9")},
+            {"6fc78182-eb88-4d2e-aae7-3ee6ff5cc98e", new Guid("6fc78182-eb88-4d2e-aae7-3ee6ff5cc98e")},
+            {"075f2828-f371-47d6-9a54-6942bd9bc80c", new Guid("075f2828-f371-47d6-9a54-6942bd9bc80c")},
+            {"65f8e05e-ea47-49f0-babd-48a7748d9439", new Guid("65f8e05e-ea47-49f0-babd-48a7748d9439")},
+            {"db9c3b23-9f09-4d59-8785-4ede7d89d28c", new Guid("db9c3b23-9f09-4d59-8785-4ede7d89d28c")},
+            {"9dc0bb52-3f1c-4433-86eb-0f0679a1b1dc", new Guid("9dc0bb52-3f1c-4433-86eb-0f0679a1b1dc")},
+            {"153fc7c9-3abf-49aa-b710-ace39eff9bf1", new Guid("153fc7c9-3abf-49aa-b710-ace39eff9bf1")},
+            {"b94fdf85-e912-42b6-ae90-b5110930dcb3", new Guid("b94fdf85-e912-42b6-ae90-b5110930dcb3")},
+            {"1f524f16-0350-4692-a4b4-5575ee0c9432", new Guid("1f524f16-0350-4692-a4b4-5575ee0c9432")},
+            {"2491a32b-142e-4326-8f44-ed1273890362", new Guid("2491a32b-142e-4326-8f44-ed1273890362")},
+            {"c9133dd2-7026-46e3-bd7c-cb411bae142c", new Guid("c9133dd2-7026-46e3-bd7c-cb411bae142c")},
+            {"0828dbfb-d772-43c5-bdb2-31aa5d44aa96", new Guid("0828dbfb-d772-43c5-bdb2-31aa5d44aa96")},
+            {"f45036c6-5d53-43db-90ab-92135a7037a1", new Guid("f45036c6-5d53-43db-90ab-92135a7037a1")},
+            {"b2043a7f-0528-4dd7-af8e-0909b19c041b", new Guid("b2043a7f-0528-4dd7-af8e-0909b19c041b")},
+            {"68acf1f2-b6b4-4d27-a132-562b894b1d21", new Guid("68acf1f2-b6b4-4d27-a132-562b894b1d21")},
+            {"d201675d-f353-4f26-a8d9-bc3b2ddd8a75", new Guid("d201675d-f353-4f26-a8d9-bc3b2ddd8a75")},
+            {"14699644-8820-435a-8e0c-9343dafb3596", new Guid("14699644-8820-435a-8e0c-9343dafb3596")},
+            {"89470650-e24c-49b7-8fa3-7f07a9b346de", new Guid("89470650-e24c-49b7-8fa3-7f07a9b346de")},
+            {"6369ea12-605b-4cfc-b9a4-c624aa375048", new Guid("6369ea12-605b-4cfc-b9a4-c624aa375048")},
+            {"c20b2a67-3f43-45b1-a597-a75c300bb5e1", new Guid("c20b2a67-3f43-45b1-a597-a75c300bb5e1")},
+            {"b9eb73ca-78d7-484f-9b92-2f4be2ead80b", new Guid("b9eb73ca-78d7-484f-9b92-2f4be2ead80b")},
+            {"f0e5e490-3c18-4b6d-a75e-24df258e5c98", new Guid("f0e5e490-3c18-4b6d-a75e-24df258e5c98")},
+            {"d2c21363-4219-47de-a684-705372cd79ab", new Guid("d2c21363-4219-47de-a684-705372cd79ab")},
+            {"3dff3413-72ef-48ee-a7d3-aa4cabebb706", new Guid("3dff3413-72ef-48ee-a7d3-aa4cabebb706")},
+            {"b9159cc0-b261-4b48-98b0-bdcf8532c342", new Guid("b9159cc0-b261-4b48-98b0-bdcf8532c342")},
+            {"2ffd77f5-9f77-4cf6-92a5-be3a0340c8d8", new Guid("2ffd77f5-9f77-4cf6-92a5-be3a0340c8d8")},
+            {"de38513a-4c82-4443-9c59-91b39b17f9d5", new Guid("de38513a-4c82-4443-9c59-91b39b17f9d5")},
+            {"b8ca76a6-8856-4be5-be73-5a7c10984cac", new Guid("b8ca76a6-8856-4be5-be73-5a7c10984cac")},
+            {"ff2d2b26-c9ad-47d1-9dfe-0baaaacce6b1", new Guid("ff2d2b26-c9ad-47d1-9dfe-0baaaacce6b1")},
+            {"becb455a-c33d-4607-b865-ff5d81df274d", new Guid("becb455a-c33d-4607-b865-ff5d81df274d")},
+            {"cea7cfd9-4141-488c-952a-7ad3a6bec814", new Guid("cea7cfd9-4141-488c-952a-7ad3a6bec814")},
+            {"b49d838c-251c-4e1c-96d4-ed9c08428c39", new Guid("b49d838c-251c-4e1c-96d4-ed9c08428c39")},
+            {"4f879467-c628-4d23-a2f0-8f73787f3149", new Guid("4f879467-c628-4d23-a2f0-8f73787f3149")},
+            {"f7f38124-edc3-4ccb-bfe6-1f3bce218200", new Guid("f7f38124-edc3-4ccb-bfe6-1f3bce218200")},
+            {"28f4b947-d162-4f8f-a683-874c57b647fd", new Guid("28f4b947-d162-4f8f-a683-874c57b647fd")},
+            {"a595c8c0-ca30-4157-af0e-cc3cae2470f0", new Guid("a595c8c0-ca30-4157-af0e-cc3cae2470f0")},
+            {"c147b3e4-5661-4ce0-8589-8120932cd420", new Guid("c147b3e4-5661-4ce0-8589-8120932cd420")},
+            {"fde54fc7-cac5-4e6d-9a22-da19f59db70a", new Guid("fde54fc7-cac5-4e6d-9a22-da19f59db70a")},
+            {"3eaebff8-7bb3-4bf2-beba-921b2280132e", new Guid("3eaebff8-7bb3-4bf2-beba-921b2280132e")},
+            {"28bcac5b-67f7-47c0-b7e2-6b01bfff4d57", new Guid("28bcac5b-67f7-47c0-b7e2-6b01bfff4d57")},
+            {"5e6fa721-b5cc-42f7-8696-94906353a537", new Guid("5e6fa721-b5cc-42f7-8696-94906353a537")},
+            {"79e0f03d-650a-4b24-b635-1a6ed358acd3", new Guid("79e0f03d-650a-4b24-b635-1a6ed358acd3")},
+};
 
         //autogenerated
         public static string[] LIS2_ActiveObjectiveCueGroups = new string[]
@@ -859,7 +1220,40 @@ namespace lis2_save_editor
             new DrawingObject { GUID = new Guid("86a327b8-2450-4d6e-b96a-39f62101d753"), Name = "E2_2A_DrawSequence", ZoneCount = 3 },
             new DrawingObject { GUID = new Guid("b89bc3ef-f4e9-47f5-9a99-b477925c0e9d"), Name = "E2_5B_DrawSequence", ZoneCount = 3 },
             new DrawingObject { GUID = new Guid("d5ebc4fc-ebb3-46be-a646-a73ff76ed6c1"), Name = "E2_7A_DrawSequence", ZoneCount = 4 },
-        };
+        
+            //generated-from-saves by refgen
+            new DrawingObject { GUID = new Guid("37a724f8-c9a4-41e4-8733-83a1c398e9fa"), Name = "E2_2A_DrawSequence", ZoneCount = 3 },
+            new DrawingObject { GUID = new Guid("e940c8d9-1bd9-4488-9304-8c84be1b9a48"), Name = "E2_5B_DrawSequence", ZoneCount = 3 },
+            new DrawingObject { GUID = new Guid("534d5773-e15e-40b4-8ed1-1713cbf907fa"), Name = "E3_2A_DrawSequence", ZoneCount = 3 },
+            new DrawingObject { GUID = new Guid("1a616998-ef18-449a-a877-388b28b70fd3"), Name = "E3_5A_Camp_DrawSequence", ZoneCount = 1 },
+            new DrawingObject { GUID = new Guid("a7777d3a-40f1-423b-88a7-2c3f9605ac69"), Name = "E3_5B_Camp_DrawSequence", ZoneCount = 2 },
+            new DrawingObject { GUID = new Guid("d8833142-9560-4ab4-bf96-0b06b5b4385b"), Name = "E4_1A_DrawSequence", ZoneCount = 3 },
+            new DrawingObject { GUID = new Guid("4187fe65-4778-4959-8cb8-09148851d0a4"), Name = "E4_4A_DrawSequence", ZoneCount = 4 },
+            new DrawingObject { GUID = new Guid("8ece0459-f0b8-4fdc-b203-e32543852c75"), Name = "E4_7A_DrawSequence", ZoneCount = 3 },
+            new DrawingObject { GUID = new Guid("023991f1-9fed-42d0-bdaf-b3a59d11aff5"), Name = "E5_1A_DrawSequence", ZoneCount = 3 },
+            new DrawingObject { GUID = new Guid("a1095dc7-7c8b-45ee-ac8a-b058c7d60268"), Name = "E1_1A_DrawSequence", ZoneCount = 1 },
+            new DrawingObject { GUID = new Guid("894a8dd5-fc1a-4858-96d6-a780e015d19f"), Name = "E1_2A_DrawSequence", ZoneCount = 2 },
+            new DrawingObject { GUID = new Guid("930cff2a-24e4-4f38-9504-3a00c4c6ed03"), Name = "E1_7A_DrawSequence", ZoneCount = 2 },
+            new DrawingObject { GUID = new Guid("8a9e28db-3523-4ea6-b1be-dd1d47268cea"), Name = "E2_2A_DrawSequence", ZoneCount = 3 },
+            new DrawingObject { GUID = new Guid("5bd9ce8c-2e35-42b8-b603-fc5b3b9c5ef5"), Name = "E2_5B_DrawSequence", ZoneCount = 3 },
+            new DrawingObject { GUID = new Guid("c53c74b0-0d64-46fb-a30f-0597a896a310"), Name = "E2_7A_DrawSequence", ZoneCount = 4 },
+            new DrawingObject { GUID = new Guid("9948a0d7-1a99-4d10-af57-6c8c72cadff6"), Name = "E3_5A_Camp_DrawSequence", ZoneCount = 1 },
+            new DrawingObject { GUID = new Guid("0dd0f8f3-7c13-45e8-bd04-9b571b8c7693"), Name = "E3_5B_Camp_DrawSequence", ZoneCount = 2 },
+            new DrawingObject { GUID = new Guid("3a4463bf-1b76-4d57-b0ef-9dd04b4242f8"), Name = "E4_1A_DrawSequence", ZoneCount = 3 },
+            new DrawingObject { GUID = new Guid("e8d0c2ec-aee8-4e2f-8e78-851212bc2ac1"), Name = "E4_4A_DrawSequence", ZoneCount = 4 },
+            new DrawingObject { GUID = new Guid("de5e31f6-4178-4ebb-bb26-1d39a1db5070"), Name = "E4_7A_DrawSequence", ZoneCount = 3 },
+            new DrawingObject { GUID = new Guid("00df865f-7cf6-4672-91a6-15f850d9bf0e"), Name = "E5_1A_DrawSequence", ZoneCount = 3 },
+            new DrawingObject { GUID = new Guid("401edbd3-105a-4486-a185-69bbc3eb22b3"), Name = "E1_1A_DrawSequence", ZoneCount = 1 },
+            new DrawingObject { GUID = new Guid("2c32f985-6539-4581-953a-54a9465c47b0"), Name = "E1_2A_DrawSequence", ZoneCount = 2 },
+            new DrawingObject { GUID = new Guid("ef271044-850d-44f1-8723-2173c8b62fdc"), Name = "E2_5B_DrawSequence", ZoneCount = 3 },
+            new DrawingObject { GUID = new Guid("d64cfa8b-7fe2-4e32-a201-a645652f9345"), Name = "E2_7A_DrawSequence", ZoneCount = 4 },
+            new DrawingObject { GUID = new Guid("d6847741-1171-4865-ab96-30831dfeacae"), Name = "E3_5A_Camp_DrawSequence", ZoneCount = 1 },
+            new DrawingObject { GUID = new Guid("0cb2fef9-40c7-4ae7-8ebd-bc53f769f37f"), Name = "E3_5B_Camp_DrawSequence", ZoneCount = 2 },
+            new DrawingObject { GUID = new Guid("5ef7a285-0dd4-4334-88cb-4f0620cb1c08"), Name = "E4_1A_DrawSequence", ZoneCount = 3 },
+            new DrawingObject { GUID = new Guid("986ad700-908b-4117-8e86-2a6e8408edd3"), Name = "E4_4A_DrawSequence", ZoneCount = 4 },
+            new DrawingObject { GUID = new Guid("af5d0e8a-e181-45be-82ef-f33c9669d103"), Name = "E4_7A_DrawSequence", ZoneCount = 3 },
+            new DrawingObject { GUID = new Guid("4004762a-c1fe-49b8-9f3b-b593f251fc88"), Name = "E5_1A_DrawSequence", ZoneCount = 3 },
+};
 
         //autogenerated, name source: ..\E1-Cooked\Gameplay\Phone
         public static Dictionary<string, Guid> LIS2_SMSNames = new Dictionary<string, Guid>()
@@ -1383,7 +1777,71 @@ namespace lis2_save_editor
             {"329daf04-e2e6-4615-a58a-05075b892ce5", new Guid("329daf04-e2e6-4615-a58a-05075b892ce5")},
             {"ed26b074-3431-4540-9577-a67b52fb6395", new Guid("ed26b074-3431-4540-9577-a67b52fb6395")},
             {"090265c5-928b-4d2f-bb11-94c0ead66be5", new Guid("090265c5-928b-4d2f-bb11-94c0ead66be5")},
-        };
+        
+            //generated-from-saves by refgen
+            {"41029aa4-e608-494e-8799-0f7f26f18fed", new Guid("41029aa4-e608-494e-8799-0f7f26f18fed")},
+            {"51a679b0-ed06-475e-93f8-6e9ca70fcdc9", new Guid("51a679b0-ed06-475e-93f8-6e9ca70fcdc9")},
+            {"2407c2b0-f819-4b7b-adbf-39dbf46e7298", new Guid("2407c2b0-f819-4b7b-adbf-39dbf46e7298")},
+            {"01f54e66-e3f5-4cd5-b007-aef310ed8272", new Guid("01f54e66-e3f5-4cd5-b007-aef310ed8272")},
+            {"3f16dfce-4824-4c92-b4c6-fa32502d7d22", new Guid("3f16dfce-4824-4c92-b4c6-fa32502d7d22")},
+            {"57f308be-ea11-42c5-aed4-6c8c9c8e3413", new Guid("57f308be-ea11-42c5-aed4-6c8c9c8e3413")},
+            {"216e662b-9e8d-4702-975b-7be1938e9bc4", new Guid("216e662b-9e8d-4702-975b-7be1938e9bc4")},
+            {"395a1b15-24d2-4041-8a29-bbc21bea9c49", new Guid("395a1b15-24d2-4041-8a29-bbc21bea9c49")},
+            {"bb0996b9-56d0-4fed-9c8d-59ef8e85e30d", new Guid("bb0996b9-56d0-4fed-9c8d-59ef8e85e30d")},
+            {"fea2520c-0687-4ff9-91f2-962682db2f6c", new Guid("fea2520c-0687-4ff9-91f2-962682db2f6c")},
+            {"706fdff7-8155-4428-a5c3-ddb780ec94a3", new Guid("706fdff7-8155-4428-a5c3-ddb780ec94a3")},
+            {"15a8220d-d48f-401b-8f9d-fd62b881dc7d", new Guid("15a8220d-d48f-401b-8f9d-fd62b881dc7d")},
+            {"0cb0bbd0-1edd-4290-a7b9-0b6ec01ebadd", new Guid("0cb0bbd0-1edd-4290-a7b9-0b6ec01ebadd")},
+            {"ed95ab70-1719-4d88-8197-5df3fadea6d3", new Guid("ed95ab70-1719-4d88-8197-5df3fadea6d3")},
+            {"a05616dd-5847-47e0-b9d9-182bd0ce628f", new Guid("a05616dd-5847-47e0-b9d9-182bd0ce628f")},
+            {"e529644f-5faa-4e8a-87d3-769e91a56fbe", new Guid("e529644f-5faa-4e8a-87d3-769e91a56fbe")},
+            {"bba12d49-2cc0-4f86-985d-6c04596cc796", new Guid("bba12d49-2cc0-4f86-985d-6c04596cc796")},
+            {"8422608d-328d-4323-92a7-85b7437faa6f", new Guid("8422608d-328d-4323-92a7-85b7437faa6f")},
+            {"e04585b2-e345-4756-834e-a7ef8296835b", new Guid("e04585b2-e345-4756-834e-a7ef8296835b")},
+            {"672cbf20-3b40-406e-9f9c-3b6a2606dc53", new Guid("672cbf20-3b40-406e-9f9c-3b6a2606dc53")},
+            {"ae82b2e9-7a95-4e1a-b703-ec9c75ea1fe7", new Guid("ae82b2e9-7a95-4e1a-b703-ec9c75ea1fe7")},
+            {"bee327c0-4d72-461b-b463-c1927b93f655", new Guid("bee327c0-4d72-461b-b463-c1927b93f655")},
+            {"8d7f388a-c7f3-43b2-b8da-b74bdd91e6cc", new Guid("8d7f388a-c7f3-43b2-b8da-b74bdd91e6cc")},
+            {"a396498d-5e32-422e-91b3-1a2cf53e2ca5", new Guid("a396498d-5e32-422e-91b3-1a2cf53e2ca5")},
+            {"eeec03a1-c40b-4dde-b15a-dffff1d9a27b", new Guid("eeec03a1-c40b-4dde-b15a-dffff1d9a27b")},
+            {"c09b8125-5753-466e-9158-a297a4b8cf18", new Guid("c09b8125-5753-466e-9158-a297a4b8cf18")},
+            {"ac749b5c-c747-4ab8-ba6e-ba8d2072acfa", new Guid("ac749b5c-c747-4ab8-ba6e-ba8d2072acfa")},
+            {"db6737fa-a826-473c-8ad1-19a1518fb8d2", new Guid("db6737fa-a826-473c-8ad1-19a1518fb8d2")},
+            {"ca10b79a-331d-4d43-920c-d7c36232653a", new Guid("ca10b79a-331d-4d43-920c-d7c36232653a")},
+            {"92131863-d8cb-4094-b030-7ff00d53e8f7", new Guid("92131863-d8cb-4094-b030-7ff00d53e8f7")},
+            {"730c9a74-e9b9-416c-9e36-58f3d6e18cf2", new Guid("730c9a74-e9b9-416c-9e36-58f3d6e18cf2")},
+            {"471c7b42-3914-4db0-b016-a342bfe58b55", new Guid("471c7b42-3914-4db0-b016-a342bfe58b55")},
+            {"2dd84bd9-73a8-4653-be02-314b5251ead7", new Guid("2dd84bd9-73a8-4653-be02-314b5251ead7")},
+            {"1c0e5a58-3b2b-47f5-bcee-21aee023def9", new Guid("1c0e5a58-3b2b-47f5-bcee-21aee023def9")},
+            {"85ce4c48-f2c0-477a-9720-1f48848e842e", new Guid("85ce4c48-f2c0-477a-9720-1f48848e842e")},
+            {"7ce99e1f-f168-4278-9afe-46abb996ca92", new Guid("7ce99e1f-f168-4278-9afe-46abb996ca92")},
+            {"dea4998f-d714-4e9a-8e49-1e2f640f6f90", new Guid("dea4998f-d714-4e9a-8e49-1e2f640f6f90")},
+            {"df600bed-d1cd-4ab1-8472-f5213780dd21", new Guid("df600bed-d1cd-4ab1-8472-f5213780dd21")},
+            {"767376c5-ea4e-466e-80f7-5a1581dbf9c9", new Guid("767376c5-ea4e-466e-80f7-5a1581dbf9c9")},
+            {"390e55dc-947a-4ec2-9d50-58c86a26594b", new Guid("390e55dc-947a-4ec2-9d50-58c86a26594b")},
+            {"06d27ea3-8b0c-439f-ae7d-f73285f5a208", new Guid("06d27ea3-8b0c-439f-ae7d-f73285f5a208")},
+            {"a9fb9b59-70d9-4ff9-aa90-6e3174afa5f2", new Guid("a9fb9b59-70d9-4ff9-aa90-6e3174afa5f2")},
+            {"0a8e75b6-e30a-4c83-b238-486001a3b4a9", new Guid("0a8e75b6-e30a-4c83-b238-486001a3b4a9")},
+            {"66c72444-3076-4a59-bbf6-05fca7708239", new Guid("66c72444-3076-4a59-bbf6-05fca7708239")},
+            {"31e1f11c-1b97-40cb-95e7-fe0b4cbbddd5", new Guid("31e1f11c-1b97-40cb-95e7-fe0b4cbbddd5")},
+            {"06910a57-5350-4a4e-8635-25b71c749756", new Guid("06910a57-5350-4a4e-8635-25b71c749756")},
+            {"5e160632-3936-45cc-98a5-08cd75391a9e", new Guid("5e160632-3936-45cc-98a5-08cd75391a9e")},
+            {"1e24540e-0cea-44d7-b58b-8f7fb8c67ca9", new Guid("1e24540e-0cea-44d7-b58b-8f7fb8c67ca9")},
+            {"44c46934-de4c-4ff8-9818-cbe11968d6dd", new Guid("44c46934-de4c-4ff8-9818-cbe11968d6dd")},
+            {"bc3f2b80-2b3b-4d02-bebb-7bf46dfd9a4b", new Guid("bc3f2b80-2b3b-4d02-bebb-7bf46dfd9a4b")},
+            {"c99a251b-2912-4f80-9b3a-579387d032f7", new Guid("c99a251b-2912-4f80-9b3a-579387d032f7")},
+            {"bf244c46-b622-44a1-884f-77bb9c351248", new Guid("bf244c46-b622-44a1-884f-77bb9c351248")},
+            {"8ad6712d-3856-4858-a00f-81192014fc3c", new Guid("8ad6712d-3856-4858-a00f-81192014fc3c")},
+            {"c6ecf0a1-9dc5-47d9-a96c-c886acf843e3", new Guid("c6ecf0a1-9dc5-47d9-a96c-c886acf843e3")},
+            {"2dbe5144-5fed-4b7c-a8b2-de6e18830efa", new Guid("2dbe5144-5fed-4b7c-a8b2-de6e18830efa")},
+            {"e7a56f77-3e74-4840-8c99-d83617989bd5", new Guid("e7a56f77-3e74-4840-8c99-d83617989bd5")},
+            {"2411b446-7f31-4fed-91a6-d3f2e6f8e99e", new Guid("2411b446-7f31-4fed-91a6-d3f2e6f8e99e")},
+            {"77b4e214-4b4e-461f-9f48-ebd75d264a7c", new Guid("77b4e214-4b4e-461f-9f48-ebd75d264a7c")},
+            {"2733ee95-b60f-4692-b6ac-626694a25d7e", new Guid("2733ee95-b60f-4692-b6ac-626694a25d7e")},
+            {"c37e7281-418e-4f34-b9f9-1359b73007a3", new Guid("c37e7281-418e-4f34-b9f9-1359b73007a3")},
+            {"b4b55507-fe1a-42b9-a3fa-bfce9b32a1f5", new Guid("b4b55507-fe1a-42b9-a3fa-bfce9b32a1f5")},
+            {"0c6ee9ba-8588-4cbf-8896-6a6362c2dd01", new Guid("0c6ee9ba-8588-4cbf-8896-6a6362c2dd01")},
+};
 
         public static List<LevelObject> CS_Levels = new List<LevelObject>()
         {
@@ -20259,7 +20717,13342 @@ namespace lis2_save_editor
                     },
                 }
             },
-        };
+        
+            //generated-from-saves by refgen
+            {
+                new LevelObject()
+                {
+                    Name = "E5_9A1",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_9A1_Ending01_LD",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_9A_Prison_GR",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_9A_Prison_SD",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_9A_Day_AMB",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_9A_Prison_FX",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_9A_PictureBoard_GR",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_9A_Credits_LD",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "", SlotName = "NoSlot_6", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_2A",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_2A_DriftCamp_LD",
+                    Interactions = new List<InteractionActor>()
+                    {
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_FinnLetter",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_finnTent",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Firecamp",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_FrogSkull",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                                { new Guid("0a4b1aea-834a-4269-9388-56dff452e7cd"), "" },
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Garbages",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Generator",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Grinder",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Hannahtent",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_InterstellarToy",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Jacob",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                                { new Guid("3ad0defe-a644-47e5-82d5-b87e6c8ab0b3"), "" },
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_JacobTent",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_KarenLetter",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Oatmeal",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Drawings",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Dog",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_DanielWatch",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Danielgift",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Condoms",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_CoffeeMaker",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                                { new Guid("e5aff8ea-dda0-4159-8df3-e3e839566fa0"), "" },
+                                { new Guid("8e545649-8ec4-4851-a577-99380665e1a4"), "" },
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_ChrisCape",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_CassLitter",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_CassidyTent",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_CashEnvelope",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Cardboard",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_BroPicture",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Books",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_BigTree",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_PennyTent",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Razor",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_SeanBag",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_SeanDanTent",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Showers",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_SitAndDraw",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_SprayPaint",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_SwedishTent",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Tarp",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Taskboard",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Tent",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Toilets",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_TrainMap",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_TreePosters",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Water",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_WaterCollector",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_WaterJerrycans",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_WoodSign",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_XX_DriftCamp_BG01",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_XX_Parking_GR01",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_XX_DriftCamp_GR01",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_XX_DriftCamp_GR02",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_2A_DriftCamp_Spe_GR",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_XX_Clearing_GR01",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_XX_Clearing_GR02",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_XX_Lake_GR01",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_2A_NAV",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_2A_Clearing_FX",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_2A_Lake_FX",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_2A_SD",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                        "GAT_ClearingToMain",
+                        "GAT_MainToClearing",
+                        "GAT_MainToLake",
+                        "GAT_MainToRoad",
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_XX_DriftCamp_FX",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_2A_AMB",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_2A_Clearing_LD",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                        "BP_PointOfInterest_GoToTruck",
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_XX_Lake_GR02",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_4A",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_4A_GEN_LD",
+                    Interactions = new List<InteractionActor>()
+                    {
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_EP3_DRFT08",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_3A_TruckRide_LD",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_4A_Plant_LD",
+                    Interactions = new List<InteractionActor>()
+                    {
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_EP3_Glass",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_EP3_Kitchen_WeedPile",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_EP3_Kitchen_WeedTag",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "", SlotName = "NoSlot_15", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                        "BP_PointOfInterest_58",
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_XX_TruckRide_GR01",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_4A_AMB",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_4A_NPCs_GroupB_LD",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_4A_SD",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                        "GAT_GreenHouse_Back",
+                        "GAT_GreenHouse_Front",
+                        "GAT_KitchenToExt",
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_3A_SD",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_4A_Plant_FX",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_3A_TruckRide_FX",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_XX_GreenHouse_GR01",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_XX_GreenHouse_GR02",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_XX_MerrillHouse_GR01",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_XX_MerrillHouse_GR02",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_XX_Plantation_BG",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_XX_Plantation_GR01",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_4A_Plantation_Spe_GR",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_4A_MerrillLiving_Spe_GR",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_4A_MerrillKitchen_Spe_GR",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_5A",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_5AB_GEN_LD",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "", SlotName = "NoSlot_17", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "", SlotName = "NoSlot_18", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_5A_DriftCamp_LD",
+                    Interactions = new List<InteractionActor>()
+                    {
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_1stWaterJerryCan",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_2ndWaterJerryCan",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Bench",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                                { new Guid("1c2d0e4b-019b-4a30-a810-eecc0c3d22a5"), "" },
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_BigTree",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_CarryBothWaterwithDaniel",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Cassidy",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                                { new Guid("6bc5f6d2-cb1c-42a4-9b90-e758293c0646"), "" },
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Daniel",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Dishes",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_DogToy",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Drawing",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Finn",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                                { new Guid("6bc5f6d2-cb1c-42a4-9b90-e758293c0646"), "" },
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Garbages",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Generator",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_GroupPicture",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_HannahBench",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                                { new Guid("799269c4-5f31-4a42-8bed-ac882f983df4"), "" },
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_JacobBooks",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_JacobFamilyPortrait",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_JacobLetter",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_JacobTent",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_KitchenWaterTankPosition",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                                { new Guid("d5a6718f-2dad-44db-9d4b-eaf90f8845ed"), "" },
+                                { new Guid("8e4e4016-0b6f-4c8e-af1b-99678f670633"), "" },
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_MissingPersonPoster",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_OldCamera",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_OldDoll",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_PennyBong",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_PennyID_Card",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_PennyTent",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Potatoes",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_SeanDanTent",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_ShowerWaterTankPosition",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                                { new Guid("70f317f9-131b-4036-a091-e518e49e6a93"), "" },
+                                { new Guid("e2d57aa9-3cad-4df8-a69a-a7dd8453f2ef"), "" },
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Tarp",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Tie",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Toilets",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_WoodSculpture",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                                { new Guid("f980a488-3369-4f07-9880-2b0267b1d987"), "" },
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                        "BP_PointOfInterest_WaitForSeanBarrilWater",
+                        "BP_PointOfInterest_WaitLake",
+                        "BP_PointOfInterestForUser_FinnSculpt",
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_5A_LateAfternoon_AMB",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_5A_Copy_Of_E3_XX_DriftCamp_GR01",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_5A_Copy_Of_E3_XX_DriftCamp_GR02",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_5A_Copy_Of_E3_XX_DriftCamp_BG01",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_5AB_DriftCamp_Spe_GR",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_5A_DriftCamp_Spe_GR",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_5A_Copy_Of_E3_XX_Parking_GR01",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_5A_Copy_Of_E3_XX_Parking_GR02",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_5A_Copy_Of_E3_XX_Clearing_GR01",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_5A_Copy_Of_E3_XX_Lake_GR01",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_5A_NAV",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_5A_SD",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                        "GAT_ClearingToMain",
+                        "GAT_MainToClearing",
+                        "GAT_MainToLake",
+                        "GAT_MainToRoad",
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_5A_Lake_FX",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_5A_Copy_Of_E3_XX_DriftCamp_FX",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_5A_Lake_LD",
+                    Interactions = new List<InteractionActor>()
+                    {
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_AnimalTrack",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Camp",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Fossil",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                                { new Guid("a7daa2a4-66d0-405a-9c53-af3cf885c0ad"), "" },
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_PineCone",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                                { new Guid("f91a35dd-cfd5-4cf0-a6e8-ede4ef6487de"), "" },
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Stones",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                                { new Guid("649a5297-af73-45d2-ba99-08ef9399a4f9"), "" },
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Stump",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                                { new Guid("f9465170-23dd-406b-af16-9bb4589fae40"), "" },
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Trunk",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "Trunk", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                        "BP_PointOfInterest_AfterTrunk_Arrival",
+                        "BP_PointOfInterest_AfterTrunk_LookBush",
+                        "BP_PointOfInterest_AfterTrunk_LookLake",
+                        "BP_PointOfInterest_AfterTrunk_LookLake2",
+                        "BP_PointOfInterest_AfterTrunk_LookTrunk",
+                        "BP_PointOfInterest_BeforeTrunk_LookLake",
+                        "BP_PointOfInterest_BeforeTrunk_LookMark",
+                        "BP_PointOfInterest_BeforeTrunk_LookOver",
+                        "BP_PointOfInterest_ThrowPineCone",
+                        "BP_PointOfInterest_TrunkLift",
+                        "BP_PointOfInterest_WaitLake2",
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_5A_Copy_Of_E3_XX_Clearing_GR02",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_5A_Copy_Of_E3_XX_Lake_GR02",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_5B_DriftCamp_LD",
+                    Interactions = new List<InteractionActor>()
+                    {
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Beer",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Bong",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Drawing5B",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_pinecones",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Sky",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_5A_Night_AMB",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_5B_DriftCamp_Spe_GR",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_5A_DriftCamp_FX",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_7A",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_7A_GEN_LD",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_7A_Plant_LD",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_6A_LD",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_7A_AMB",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_7A_SD",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                        "GAT_Int_GreenhouseToExt",
+                        "GAT_Int_KitchentoExt",
+                        "GAT_IntLivingRoomToExt",
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_6A_SD",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_6A_AMB",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_6A_DriftCamp_Spe_GR",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_7A_Copy_Of_E3_XX_Clearing_GR01",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_7A_Copy_Of_E3_XX_DriftCamp_BG01",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_7A_Copy_Of_E3_XX_DriftCamp_GR01",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_7A_Copy_Of_E3_XX_DriftCamp_GR02",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_7A_Copy_Of_E3_XX_Parking_GR01",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_7A_Copy_Of_E3_XX_Parking_GR02",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_7A_Copy_Of_E3_XX_TruckRide_GR01",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_7A_Copy_Of_E3_XX_GreenHouse_GR01",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_7A_Copy_Of_E3_XX_GreenHouse_GR02",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_7A_Copy_Of_E3_XX_MerrillHouse_GR01",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_7A_Copy_Of_E3_XX_MerrillHouse_GR02",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_7A_Copy_Of_E3_XX_Plantation_BG",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_7A_Copy_Of_E3_XX_Plantation_GR01",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_7A_Plantation_Spe_GR",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_7A_MerrillLiving_Spe_GR",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_7A_MerrillKitchen_Spe_GR",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_7A_FX",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_8A",
+                    Interactions = new List<InteractionActor>()
+                    {
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_DRFT02",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_8A_DriftCamp_LD",
+                    Interactions = new List<InteractionActor>()
+                    {
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Anders",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Cassidy",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Daniel",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_EP4_54",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Finn",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Hannah",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_HorseCollectible",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                                { new Guid("6fa7359d-0297-474e-b87d-10584d02bf37"), "" },
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Ingrid",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Jacob",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_PartySupplies",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Penny",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_SeanTent",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Speaker",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_TattooMaterial",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_WoodSculpture",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_ZenChair",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "", SlotName = "NoSlot_21", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                        "BP_PointOfInterest_SitStump",
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_8A_Lake_LD",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "Cassidy", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_8A_Parking_LD",
+                    Interactions = new List<InteractionActor>()
+                    {
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_BackWindow",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_BearSkulls",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_BigJoeHouse",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Boxes",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Car01LeftSide",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Car01RightSide",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_CarHood",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_CarTire01",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_CarTire02",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_CarTire03",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_CarTire04",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_CarWindow",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_DestroyedGate",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_DuctTape",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_GatePadlock",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_GunCartridge",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Hammer",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Junk03",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_LeftBench",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Locker",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_LockerKeys",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_LockerTool01",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_LockerTool02",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_MetalBox",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_MetalPipe",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_RatBait",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_RightBench",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Screwdriver",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Toolbox",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Truck01LeftSide",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Truck01RightSide",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Truck02Door",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Truck02Hood",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Truck02Tire01",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Truck02Tire02",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Truck02Tire03",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Truck02Tire04",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_TruckWindow",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Trunk",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "OnLIS2SequenceStop7455DAD940858852289544AC92DD770F", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                        new LevelFunctionObject { Name = "OnLIS2SequenceStop7455DAD940858852289544AC92DD770F", Type = "OnStop" },
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                        "BP_PointOfInterest_Daniel_CheckHouse",
+                        "BP_PointOfInterest_Daniel_CheckJunk",
+                        "BP_PointOfInterest_Daniel_CheckJunk2",
+                        "BP_PointOfInterest_Daniel_CheckLocker",
+                        "BP_PointOfInterest_Daniel_CheckSide",
+                        "BP_PointOfInterest_Daniel_CheckWorkbench",
+                        "BP_PointOfInterest_Daniel_Door",
+                        "BP_PointOfInterest_Daniel_LookCarTrunk",
+                        "BP_PointOfInterest_Daniel_LookInsideBackTruck",
+                        "BP_PointOfInterest_Daniel_LookInsideCar",
+                        "BP_PointOfInterest_Daniel_LookJunk",
+                        "BP_PointOfInterest_Daniel_LookOut",
+                        "BP_PointOfInterest_Daniel_LookUnder",
+                        "BP_PointOfInterest_Daniel_OpenCarLeftSide",
+                        "BP_PointOfInterest_Daniel_OpenCarRightSide",
+                        "BP_PointOfInterest_Daniel_SearchWorkbench",
+                        "BP_PointOfInterest_Cassidy_LookAroundStealth",
+                        "BP_PointOfInterest_Cassidy_LookInsideBackTruck",
+                        "BP_PointOfInterest_Cassidy_LookInsideCar",
+                        "BP_PointOfInterest_Cassidy_LookInsideTruck02",
+                        "BP_PointOfInterest_Cassidy_LookJunk",
+                        "BP_PointOfInterest_Cassidy_LookLocker",
+                        "BP_PointOfInterest_Cassidy_LookNearHouse",
+                        "BP_PointOfInterest_Cassidy_Lookout",
+                        "BP_PointOfInterest_Cassidy_LookSide",
+                        "BP_PointOfInterest_Cassidy_LookTruck01",
+                        "BP_PointOfInterest_Cassidy_LookUnder",
+                        "BP_PointOfInterest_Cassidy_LookWorkbench",
+                        "BP_PointOfInterest_Cassidy_OpenCarLeftSide",
+                        "BP_PointOfInterest_Cassidy_OpenCarRightSide",
+                        "BP_PointOfInterest_Cassidy_SearchJunk",
+                        "BP_PointOfInterest_Cassidy_SearchWorkbench",
+                        "BP_PointOfInterest_Finn_CheckPadlock",
+                        "BP_PointOfInterest_Finn_CheckTruck02Trunk",
+                        "BP_PointOfInterest_Finn_LookInsideCar",
+                        "BP_PointOfInterest_Finn_LookInsideTruck",
+                        "BP_PointOfInterest_Finn_LookJunk",
+                        "BP_PointOfInterest_Finn_LookLocker",
+                        "BP_PointOfInterest_Finn_Lookout",
+                        "BP_PointOfInterest_Finn_LookUnder01",
+                        "BP_PointOfInterest_Finn_LookWorkbench",
+                        "BP_PointOfInterest_Finn_OpenCarLeftSide",
+                        "BP_PointOfInterest_Finn_OpenCarRightSide",
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_8A_AMB",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_8A_Copy_Of_E3_XX_DriftCamp_GR01",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_8A_Copy_Of_E3_XX_DriftCamp_GR02",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_8A_DriftCamp_Spe_GR",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_8A_Copy_Of_E3_XX_Parking_GR01",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_8A_Copy_Of_E3_XX_Lake_GR01",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_8A_Copy_Of_E3_XX_Clearing_GR01",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_8A_Copy_Of_E3_XX_Clearing_GR02",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_8A_Clearing_FX",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_8A_Lake_FX",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_8A_SD",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                        "GAT_ClearingToMain",
+                        "GAT_MainToClearing",
+                        "GAT_MainToLake",
+                        "GAT_MainToRoad",
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_8A_NAV",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_8A_DriftCamp_FX",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_8A_Copy_Of_E3_XX_Lake_GR02",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_10A",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                        "GAT_Int_GreenhouseToExt",
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_10_GEN_LD",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_10A_Plant_LD",
+                    Interactions = new List<InteractionActor>()
+                    {
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_BackWindow",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_BehindHouseCCTV",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_FrontDoor",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_FrontWindow",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_GreenHouseCCTV",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_GreenHouseCCTVDestroyed",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_KitchenCamera",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_KitchenCamFromWindow1",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_KitchenDoor",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_KitchenToLivingRoomDoor",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_LivingRoomDoor",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_OutsideFrontCCTV",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_OutsideKitchenCCTV",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_OutsideKitchenCCTVLook",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_PorchCCTV",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Safe",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Truck",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                        "BP_PointOfInterest_GreenHouseCCTV",
+                        "BP_PointOfInterest_OutsideKitchenCCTV",
+                        "BP_PointOfInterest_Power_BehindHouse",
+                        "BP_PointOfInterest_Power_BehindHouse2",
+                        "BP_PointOfInterest_Power_FarFrontDoorCCTV",
+                        "BP_PointOfInterest_Power_GreenHouseDoor1",
+                        "BP_PointOfInterest_Power_GreenhouseDoor2",
+                        "BP_PointOfInterest_Power_InsideKitchen",
+                        "BP_PointOfInterest_Power_Porch",
+                        "BP_PointOfInterest_Power_ThroughWindowCCTV",
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_10A_Plantation_Spe_GR",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_10A_Copy_Of_E3_XX_Plantation_GR01",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_10A_Copy_Of_E3_XX_Plantation_BG",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_10A_Copy_Of_E3_XX_GreenHouse_GR01",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_10A_Copy_Of_E3_XX_MerrillHouse_GR01",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_10A_MerrillKitchen_Spe_GR",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_10A_MerrillLiving_Spe_GR",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_10A_SD",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                        "GAT_GreenHouse_Back",
+                        "GAT_GreenHouse_Front",
+                        "GAT_KitchenToExt",
+                        "GAT_LivingToExt",
+                        "GAT_LivingToOffice",
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_10A_FX",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_10A_AMB",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_10A_Copy_Of_E3_XX_GreenHouse_GR02",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_10A_Copy_Of_E3_XX_MerrillHouse_GR02",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E4_1A",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E4_1A_HospitalInt_GR",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E4_1A_HospitalExt_GR",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E4_1A_AMB_Afternoon",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E4_1A_FX",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E4_1A_SD",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                        "GAT_Bathroom_2",
+                        "GAT_HospitalRoom",
+                        "GAT_Window",
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E4_1A_GEN_LD",
+                    Interactions = new List<InteractionActor>()
+                    {
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_ContactCard",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Mirror",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                                { new Guid("bdb6d445-8d51-4810-b56f-5b8d20eb6ff4"), "" },
+                                { new Guid("73e0558f-624c-4c27-addd-aaa95ecda727"), "" },
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Plan",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E4_1A_Afternoon_LD",
+                    Interactions = new List<InteractionActor>()
+                    {
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_AfternoonDoor",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Bin",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_BouncingBall",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Buzzer",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                                { new Guid("7762a93c-8bff-4449-b315-90d2b2327021"), "" },
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_CassLetters",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_FoldedTowel",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                                { new Guid("38de90f7-882d-4a8b-9a03-961a2b8cc2a5"), "" },
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_GPLetter",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_GPLetter2",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_GuardAfternoon",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Leftovers",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Notepad",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Pen",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                                { new Guid("9061984d-4293-4be5-859f-bfe60c538870"), "" },
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Photos",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Sketchbook",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                                { new Guid("5ee64a7a-1670-46a2-b00e-935069e84011"), "" },
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_TV",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Window",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "OnLIS2SequenceStopB092E9134FBA7A1771E4B8ACB1822BA0", OnHasLoopedFunctionName = "", OnEventFunctionName = "OnEventB092E9134FBA7A1771E4B8ACB1822BA0" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "GuardPlaying", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                        new LevelFunctionObject { Name = "OnLIS2SequenceStopB092E9134FBA7A1771E4B8ACB1822BA0", Type = "OnStop" },
+                        new LevelFunctionObject { Name = "OnEventB092E9134FBA7A1771E4B8ACB1822BA0", Type = "OnEvent" },
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E4_1A_AMB_Night",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E4_1A_Night_LD",
+                    Interactions = new List<InteractionActor>()
+                    {
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_BedNight",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                                { new Guid("fc404996-7f93-461f-95cf-4b9e7d8c1b5c"), "" },
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_BuzzerNight",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                                { new Guid("1f63e7ee-5655-4625-a4a6-be057a616225"), "" },
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_CarsInspectorTool",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_ConstructionSite",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Curtain",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_EP4_55",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Guard",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Joey",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_JumpScaffoldings",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Pennight",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_ReceptionInspectorTool",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_RoofCheck",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                                { new Guid("8fc28072-50b0-4657-a736-553147ec17bd"), "" },
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Room",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Scaffoldings",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Sheets",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                                { new Guid("2eedf221-d9d4-45d3-94ad-1f74bdde260d"), "" },
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_ShowerMetalBar",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                                { new Guid("c55b5b3d-1f8a-4269-bb38-9ff06568ebb4"), "" },
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_StaffPanel",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_UnderBed",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                                { new Guid("1ab1198f-63e1-494e-909a-afc0ad9e559e"), "" },
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_WindowDoor",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_WindowNight",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                                { new Guid("d00c7150-4749-448f-8d1a-a5c9478ffaf2"), "" },
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_WindowNightBroken",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_WrongMetalBar",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "GuardSleep", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                        new LevelFunctionObject { Name = "OnComplete665AF5E64AD12D73BBCF34832BA6EC62", Type = "DelayedEvent" },
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                        new DelayedEventObject { ID = -438694219, ActorName = "E4_1A_Night_LD_C_0", FunctionName = "OnComplete665AF5E64AD12D73BBCF34832BA6EC62" },
+                        new DelayedEventObject { ID = 113919628, ActorName = "E4_1A_Night_LD_C_0", FunctionName = "OnComplete665AF5E64AD12D73BBCF34832BA6EC62" },
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E4_3A",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E4_3A_LD",
+                    Interactions = new List<InteractionActor>()
+                    {
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Backpack",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_CeilingLight",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_CigarettePack",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_EP4_63",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_FloresCard",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_FuelGauge",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Map",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_MedicalStuff",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_OwnerPicture",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Wires",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E4_3A_Spe_GR",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E4_XX_RoadNev_GR",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E4_XX_RoadNevBg_GR",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E4_3A_FX",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E4_3A_SD",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E4_3A_AMB_Sunny",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E4_3A_AMB_Night",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E4_4A",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E4_4A_LD",
+                    Interactions = new List<InteractionActor>()
+                    {
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_EP4_Bag",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_EP4_Blood",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_EP4_Collectible",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_EP4_Panel",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_EP4_Rock",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_EP4_Truck",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E4_4A_Spe_GR",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E4_4A_AMB",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E4_4A_FX",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E4_4A_SD",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E4_5A",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E4_5A_GEN_LD",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E4_5A_Church_LD",
+                    Interactions = new List<InteractionActor>()
+                    {
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Sign",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Sink",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_ToiletDoorInside",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_bibleQuote",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_CarSticker",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_ChurchBackDoor",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_ChurchWindowLeft",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_ChurchWindowRight",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_CultRoomDoor",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_DanielPoster",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_DonationBox",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Door",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_EasterBanner",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_ToiletDoorOutside",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_EP4_122",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_EP5_199",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_GuestBook",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Houses",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_LicensePlate",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_LisbethDoor",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Mirror",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_NoPhone",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_NoticeBoard",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Parking",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_PicnicArea",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_PicnicLeaflet",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Pin",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_PinsBowl",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Playground",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Refectory",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E4_XX_ChurchExt_GR",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E4_XX_ChurchInt_GR",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E4_XX_LisHouseExt_GR",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E4_5A_LisHouseInt_SPE",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E4_XX_HPointBg_GR",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E4_XX_HPoint_GR",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E4_5A_FX",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E4_5A_SD",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                        "GAT_ChurchLobbyToChurchNave",
+                        "GAT_ChurchLobbyToChurchToilet",
+                        "GAT_ChurchLobbyToFirstFloor",
+                        "GAT_ChurchLobbyToStairs_01",
+                        "GAT_ChurchLobbyToStairs_02",
+                        "GAT_ChurchSide_01",
+                        "GAT_ChurchSide_02",
+                        "GAT_ChurchToChurchUpstairs",
+                        "GAT_ExtToChurchLobby",
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E4_5A_ChurchInt_SPE",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E4_5A_ChurchExt_SPE",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E4_5A_AMB",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E4_7A",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E4_7A_LD_GEN",
+                    Interactions = new List<InteractionActor>()
+                    {
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_Motel_KarenToiletteries",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_Motel_Mirror",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E4_7A_InsideGR",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E4_7A_FX",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E4_7A_SD",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                        "GAT_MotelRoomToParking",
+                        "GAT_RoomToBedroom",
+                        "GAT_WindowToParking",
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E4_7A_AMB",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E4_7A_LD_Room",
+                    Interactions = new List<InteractionActor>()
+                    {
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_Motel_ChurchProspectus",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_Motel_Condoms",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_Motel_Curtain",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_Motel_EntranceDoor",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_Motel_KarenBag",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_EP4_178",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_Motel_BathDoor",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_Motel_BathDoor2",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_Motel_Bed",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_Motel_Bible",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_Motel_CasinoToken",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_Motel_KarenNote",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_Motel_KarenNotebook",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_Motel_Keychain",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_Motel_MOMPhone",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_Motel_NightstandDrawer",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_Motel_Phone",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_Motel_Receipts",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_Motel_Roadmap",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_Motel_SeanBag",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_Motel_Sweater",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_Motel_Tablet",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E4_8A",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E4_8A_LD",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E4_XX_MeetingPoint_GR",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E4_XX_MeetingPointBg_GR",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E4_8A_AMB",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E4_8A_FX",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E4_8A_SD",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E4_9A",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E4_9A_LD",
+                    Interactions = new List<InteractionActor>()
+                    {
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_BackDoor",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_BathroomPills",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Bibles",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_BirthdayGift",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_BirthdayPicture",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Blanket",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Cars",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Cereal",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_ChoresList",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_ChurchCross",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_ChurchMainDoor",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Couch",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_DanielBible",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_DanielCloset",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_DanielDrawing",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_DanielRoom",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                                { new Guid("efbfe86b-558f-47a5-82b8-538c3a355cce"), "" },
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_DanielSweater",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_DanielWindow",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_DiazArticles",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_DoctorLetter",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Drawings",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_FanMail",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_FinnBracelet",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_FireExtinguisher",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_GambleBoard",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_HavenPointArticles",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Icon",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_KitchenCurtains",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Laptop",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_LisbethBed",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_LisbethCloset",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_LisbethDeskLeftLowDrawer",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_LisbethDeskLeftTopDrawer",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_LisbethDeskRightLowDrawer",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_LisbethDeskRightTopDrawer",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                                { new Guid("62e7f40b-026b-483a-9d3b-4a498a0199f4"), "" },
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_LisbethDrawer",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                                { new Guid("5dcfd20c-34a2-4447-8f1f-f23362e34659"), "" },
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_LisbethMainDoor",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                                { new Guid("5b37438f-c656-45bd-91fe-6753f8f0cf58"), "" },
+                                { new Guid("0228f7c8-9be0-4c95-9904-be0d99ed40b6"), "" },
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_LisbethNightstand",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_LivingRoomBook",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_LivingRoomWindow",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_MiraclesBook",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_OfficeCloset",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_OfficeCupboard",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                                { new Guid("bd170890-6b53-475e-8732-9a29beadd793"), "" },
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_OfficeDesk",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_OfficeDeskLeftLowDrawer",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_OfficeDeskRightLowDrawer",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_OfficeDoor",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                                { new Guid("92006a15-3140-4043-8132-9eb2e9298da5"), "" },
+                                { new Guid("1222c0b4-68a6-4507-8792-7ba51c6be291"), "" },
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_OfficeFileCabinet",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                                { new Guid("cf346e57-b887-4d1c-927a-e878bf4a81cb"), "" },
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_OfficeLockedDoor",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                                { new Guid("c42f93d2-20fc-4ba5-afd4-7dae42884eb2"), "" },
+                                { new Guid("b11596f8-aa7a-4164-b9e3-223e0e83cfff"), "" },
+                                { new Guid("cf4d7c3f-8169-4499-8292-036879fa5cfd"), "" },
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_OfficeWindow",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                                { new Guid("914585d7-d3ad-426f-adae-2b6c8b3f05e5"), "" },
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Painting",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Piano",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Pictures",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Printer",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Punition",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_RailMuseumTickets",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_SarahDanielPicture",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Scissors",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_TrainingTargets",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Window",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "OnLIS2SequenceStopCC006F8346CAA003EED583A79BF98124", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                        new LevelFunctionObject { Name = "OnLIS2SequenceStopCC006F8346CAA003EED583A79BF98124", Type = "OnStop" },
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                        "BP_PointOfInterest_DialFather_Far",
+                        "BP_PointOfInterest_DialFather_Near",
+                        "BP_PointOfInterest_DialSmokeLady",
+                        "BP_PointOfInterest_DRFT06_DanRoom_CheckDanDesk",
+                        "BP_PointOfInterest_DRFT06_DanRoom_CheckDrawings",
+                        "BP_PointOfInterest_DRFT06_DanRoom_CheckNightstand",
+                        "BP_PointOfInterest_DRFT06_DanRoom_CheckWindow",
+                        "BP_PointOfInterest_DRFT06_DanRoom_SearchDanCloset",
+                        "BP_PointOfInterest_DRFT06_LisbethRoom_CheckLisbethDesk",
+                        "BP_PointOfInterest_DRFT06_LisbethRoom_LookDrawer",
+                        "BP_PointOfInterest_DRFT06_LisbethRoom_LookNightstand",
+                        "BP_PointOfInterest_DRFT06_LisbethRoom_LookWindow",
+                        "BP_PointOfInterest_DRFT06_LisbethRoom_Search01",
+                        "BP_PointOfInterest_DRFT06_LisbethRoom_SearchLisbethCloset",
+                        "BP_PointOfInterest_DRFT06_LivingRoom_LookAround01",
+                        "BP_PointOfInterest_DRFT06_LivingRoom_LookWindow",
+                        "BP_PointOfInterest_DRFT06_LivingRoom_Search01",
+                        "BP_PointOfInterest_DRFT06_LivingRoom_Search02",
+                        "BP_PointOfInterest_DRFT06_LivingRoom_Search03",
+                        "BP_PointOfInterest_DRFT06_LivingRoom_Search04",
+                        "BP_PointOfInterest_DRFT06_LivingRoom_Search05",
+                        "BP_PointOfInterest_DRFT06_LivingRoom_Search06",
+                        "BP_PointOfInterest_DRFT06_LivingRoom_Search07",
+                        "BP_PointOfInterest_DRFT06_Office_CheckWindow",
+                        "BP_PointOfInterest_DRFT06_Office_LookAround",
+                        "BP_PointOfInterest_DRFT06_Office_SearchOfficeCloset",
+                        "BP_PointOfInterest_DRFT06_Office_StartPanicking",
+                        "BP_PointOfInterest_DRFT06_Office_StartPanicking2",
+                        "BP_PointOfInterest_HideBehindDoor_Office",
+                        "BP_PointOfInterest_HNCHMN_CheckDesk",
+                        "BP_PointOfInterest_HNCHMN_CheckDesk2",
+                        "BP_PointOfInterest_HNCHMN_CheckMetalCabinet",
+                        "BP_PointOfInterest_HNCHMN_CloseDoor",
+                        "BP_PointOfInterest_HNCHMN_FindDesk",
+                        "BP_PointOfInterest_HNCHMN_FindOfficeCloset",
+                        "BP_PointOfInterest_HNCHMN_OpenCupboard",
+                        "BP_PointOfInterest_HNCHMN_OpenDoorExplosed",
+                        "BP_PointOfInterest_HNCHMN_OpenDoorLocked",
+                        "BP_PointOfInterest_HNCHMN_OpenDoorLockedSuspucious",
+                        "BP_PointOfInterest_HNCHMN_OpenDoorUnlocked",
+                        "BP_PointOfInterest_HNCHMN_SearchOfficeCloset",
+                        "BP_PointOfInterest_HNCHMN_UnlockDoor",
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E4_XX_LisHouseInt_GR",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E4_9A_NAV",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E4_9A_Amb",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E4_9A_FX",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E4_9A_SD",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                        "GAT_Bedroom02ToOffice",
+                        "GAT_ChurchLobbyToChurchNave",
+                        "GAT_ChurchLobbyToChurchToilet",
+                        "GAT_ChurchLobbyToExt",
+                        "GAT_ChurchLobbyToFirstFloor2",
+                        "GAT_HouseToExt",
+                        "GAT_OfficeToLiving",
+                        "GAT_BathroomToLiving",
+                        "GAT_Bedroom01ToBedroom02",
+                        "GAT_Bedroom01ToLiving",
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E4_9A_ChurchInt_SPE",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E4_9A_ChurchExt_SPE",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E4_9A_LisHouseInt_SPE",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E4_9A_FX_BarnFire",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_2A",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_2A_Nothing_GEN_LD",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_2A_Nothing_LD",
+                    Interactions = new List<InteractionActor>()
+                    {
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Barbecue",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_BeaverCreekSign",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Bed",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_BirdHouse",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_BirthdayCandle",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Caravan",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_CaravanRoof",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_CarClueTake",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Card",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_CarvedBears",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_CarWrecks",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Chair",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_ChessTable",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Clothes",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_CoupleTrailer",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Crops",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_DanStuff",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_DVDTrailer",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_EyeMedecine",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Fireworks",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Flags",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_FramedPoem",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Generator",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_GiantAntenna",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_GroupPicture",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_JacobLetter",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Joan",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_JoanCaravan",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Junk",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_KarenBed",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_KarenCaravan",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_KarenNote",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_KarenStuff",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_KidWall",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_LaptopCine",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_LaptopDirect",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Letter",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_MagPicture",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_MapleSyrup",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_MetalArm",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_MetalArm_Placed",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_MetalBelly",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_MetalBellyPlaced",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_MetalHead",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_MetalHeadplaced",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_MetalSheets",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_MiniModel",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_MomCaravanClimbingDown",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_MomCaravanClimbingUp",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_NameTag",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_NewSeanBag",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_NewspaperPile",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_NoSignalSign",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Nothing_Karen",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_OldFans",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_OldGift",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_OutdoorScreen",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Pancake",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_ParentLetter",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Poems",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_RecyleBoxes",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_SandArt",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_SatelliteDish",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_SchoolBus",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Scraps",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_ScrapSculpture",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Sculpture",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Seeds",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_ShoppingList",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_SnakeClamp",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_SolarClue",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_SolarPanels",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Speakers",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_StackLetter",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Stanley",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_SwapBox",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_VHS",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_WaterFilter",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_WaterTank",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_WelcomeAwaySign",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_WindClue",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Works",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                        "BP_PointOfInterest_Front",
+                        "BP_PointOfInterest_Gameboy",
+                        "BP_PointOfInterest_Left",
+                        "BP_PointOfInterest_LookStatue",
+                        "BP_PointOfInterest_Power_EndGroceries",
+                        "BP_PointOfInterest_Right",
+                        "BP_PointOfInterest_SCLPTWait",
+                        "BP_PointOfInterest_ShowKaren",
+                        "BP_PointOfInterest_TakeCoke",
+                        "BP_PointOfInterest_WaitChair",
+                        "BP_PointOfInterestForUser_DanielChair",
+                        "BP_PoI_IkeSculpture",
+                        "BP_PoI_PostSoda",
+                        "BP_PoI_Sculpture_AutoPowerTop",
+                        "BP_PointOfInterest_AutoPower",
+                        "BP_PointOfInterest_Power",
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_XX_Nothing_GR",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_XX_Nothing_BackgroundGR",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_2A_AMB",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_2A_FX",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_2A_SD",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                        "GAT_ExteriorToDavidTrailer",
+                        "GAT_ExteriorToKarensTrailer",
+                        "GAT_ExteriorToKarensTrailerWindow_01",
+                        "GAT_ExteriorToKarensTrailerWindow_02",
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_XX_RV01Ext_GR",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_XX_RV01Int_GR",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_XX_RV02Ext_GR",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_XX_RV02Int_GR",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_2A_NAV",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_2A_Nothing_Spe_GR",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_3A",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_3A_LD",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                        "BP_PointOfInterest_Climb",
+                        "BP_PointOfInterest_VaultRock",
+                        "BP_PointOfInterest_Vista",
+                        "BP_PointOfInterest_Wolf",
+                        "BP_PointOfInterestForUser_Climb",
+                        "BP_PointOfInterestForUser_Vista",
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_3A_AMB",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_3A_FX",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_3A_SD",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_3A_NAV",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_1A_GR",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_1A_BackgroundGR",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_4A",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_4A_LD",
+                    Interactions = new List<InteractionActor>()
+                    {
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_AAPicture",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Antenna",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_ArcadiaCollectible",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_AwaySign",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Barbecue",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_BeaverCreekSign",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_BirdHouse",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_BrokenTV",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_CardGame",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_CarPlates",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_CarvedBear",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_CDsCollection",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Chair",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_ChairZen",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_ChessTable",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Clothes",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_CoupleHouse",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Crops",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_DanielDrawing",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_DavidTablet",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_DavidTrailer",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_DeerPicture",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Fan",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Fireworks",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Flag",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Generator",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_GroupPicture",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Guys",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_InsuranceLetter",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_JoanCaravan",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_JoanNewspapers",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_JoanSculpture",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_JoycePicture",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Junk",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_KarenBed",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_KarenTrailer",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Laptop",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_LetterToJoyce",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_MagPicture",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_MaxChloePicture",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_MetalSheet",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Mom",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_MomCaravanClimbingDown",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_MomCaravanClimbingUp",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_NameTag",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_NathanMugShot",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_NewYorkStuff",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Note",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_NothingLeave_DavidDoor",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_NothingLeave_Radio",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_OldGift",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_OutdoorScreen",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_ParentalAdvisorySign",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_ParentLetter",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_PickUp",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Poem01",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Poem02",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Polaroids",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_RecycleBoxes",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_RoadSign",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_SatelliteDish",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_SchoolBus",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_ScrapSculpture",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_SeanBag",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_SeanSupplies",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Seeds",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_ShoppingList",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_SolarPanels",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Speaker",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_SwapBox",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_TinCansStock",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_TwoWhalesMenu",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_VHSTape",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_WantedPoster",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_WaterFilter",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_WaterTank",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_Works",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_WreckCars01",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_WreckCars02",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_4A_AMB",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_4A_FX",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_4A_SD",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                        "GAT_ExteriorToDavidTrailer",
+                        "GAT_DavidTrailerWindow3",
+                        "GAT_DavidTrailerWindow2",
+                        "GAT_DavidTrailerWindow",
+                        "GAT_ExteriorToKarenTrailer",
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_4A_NAV",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_4A_Nothing_Spe_GR",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_5A",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_5A_Roads_LD",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_5A_Roads_GR",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_5A_BackgroundGR",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_5A_FX",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_5A_SD",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_5A_AMB1",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_6A",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_6A_LD",
+                    Interactions = new List<InteractionActor>()
+                    {
+                        new InteractionActor()
+                        {
+                            Name = "LIS2InteractionActor_Collectible",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "LIS2InteractionActor_Supplies",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "LIS2InteractionActor_Wall",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "LIS2InteractionActor_WaterTank",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                        "BP_PointOfInterest01",
+                        "BP_PointOfInterest02",
+                        "BP_PointOfInterest03",
+                        "BP_PointOfInterest_DanielShot",
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_6A_Background_GR",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_6A_SD",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_6A_FX",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_6A_AMB",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_6A_BorderLine_GR",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_7A",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_8A_GEN_LD",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_7A_LD",
+                    Interactions = new List<InteractionActor>()
+                    {
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_EP5_Cells_BrokenCamera",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_EP5_Cells_Graffiti",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_EP5_Cells_GuardSleeping",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                                { new Guid("0249fb18-a473-4ed5-8ec5-46b32617cbf0"), "" },
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_EP5_Cells_MexDoor",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_EP5_Cells_Mexicans",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                                { new Guid("bfa2ef4e-d466-4d27-8fbc-a672049751fa"), "" },
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_EP5_Cells_PreventionPoster",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_EP5_Cells_StunnedGuard",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_EP5_Cells_Vigilantes",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                                { new Guid("000c1baa-2074-4ea0-ba78-aaa09238fa36"), "" },
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_EP5_Cells_Vigilantes02",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                                { new Guid("e05a51ec-dfa1-442e-ad61-a5d7e43d94f9"), "" },
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_EP5_Cells_Vigilantes03",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_EP5_Corridor_BrokenCamera",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_EP5_Corridor_EvidenceRoom",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                                { new Guid("9c63da0a-5db3-4c85-b6bd-dbade2ec40af"), "" },
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_EP5_Corridor_Extinctor",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                                { new Guid("e209561c-eb90-4850-a59c-071b86bb95fd"), "" },
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_EP5_Corridor_HurtPolice",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_EP5_Corridor_KillPolice",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_EP5_Corridor_LockPolice",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_EP5_Corridor_Powerchair",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                                { new Guid("848f9a63-d8ad-45a4-b553-ce2460843bb9"), "" },
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_EP5_Corridor_PowerMug",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_EP5_EvidenceR_Box",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_EP5_EvidenceR_Collectible",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                                { new Guid("a5ced0dc-c283-4e6d-b48f-96356f8fb42a"), "" },
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_EP5_EvidenceR_LukeBag",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_EP5_EvidenceR_MaddieRifle",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_EP5_EvidenceR_VigTalkie",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_EP5_QR_BrokenCamera",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_EP5_QR_Clock",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_EP5_QR_Coffee",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                                { new Guid("ff8578b4-eee7-442b-9c42-14e5ab9d2c8f"), "" },
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_EP5_QR_Door",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_EP5_QR_Folder",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_EP5_QR_Handcuffs",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                                { new Guid("2a5228ea-f0c7-4464-af22-ec13b1992d1a"), "" },
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_EP5_QR_SecurityCam",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_EP5_StunnedCPBLL_Bad",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                        new InteractionActor()
+                        {
+                            Name = "PROM_BP_LIS2InteractionActor_EP5_StunnedCPBLL_Good",
+                            ClassicInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                            DanielInteractions = new Dictionary<Guid, string>()
+                            {
+                            },
+                        },
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "", SlotName = "COP09_IGE", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "", SlotName = "COP11_IGE", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "", SlotName = "IGE_CPBLL", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "LookAtOfficers", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                        new LevelFunctionObject { Name = "OnCompleteFAE63E434C2E3269DFE11999348995F7", Type = "DelayedEvent" },
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                        new DelayedEventObject { ID = 277916743, ActorName = "E5_7A_LD_C_1", FunctionName = "OnCompleteFAE63E434C2E3269DFE11999348995F7" },
+                        new DelayedEventObject { ID = -530842420, ActorName = "E5_7A_LD_C_0", FunctionName = "OnCompleteFAE63E434C2E3269DFE11999348995F7" },
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                        "BP_PointOfInterest_BorderStation_WaitToLeave",
+                        "BP_PointOfInterest_Cells_Hide",
+                        "BP_PointOfInterest_Cells_LookMexicans",
+                        "BP_PointOfInterest_Cells_LookVigilantes",
+                        "BP_PointOfInterest_Cells_Prisonners_463",
+                        "BP_PointOfInterest_Cells_StunnedOfficer_Evil01",
+                        "BP_PointOfInterest_Cells_StunnedOfficer_Evil02",
+                        "BP_PointOfInterest_Cells_StunnedOfficer_Good01",
+                        "BP_PointOfInterest_Cells_StunnedOfficer_Good02",
+                        "BP_PointOfInterest_Cells_Waiting",
+                        "BP_PointOfInterest_Cells_WipeTears",
+                        "BP_PointOfInterest_EvidenceRoom_LookInside",
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_8A_AMB",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_7A_GR",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_7A_BackgroundGR",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_7A_NAV",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_7A_FX",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_7A_EXT_GR",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_7A_SD",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                        "GAT_CorridorToStoreRoom_01",
+                        "GAT_CorridorToParking",
+                        "GAT_CorridorToCells",
+                        "GAT_CellsToQuestionRoom",
+                        "GAT_CorridorToStoreRoom_02",
+                        "GAT_QuestionRoomToQRoomCorridor",
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_8A_GR",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_8A_BackgroundGR",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_8A_FX",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_8A_LD",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E3_8A_Amb",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_9C",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_9C_Ending03_LD",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                        new LevelSequenceObject { ActorName = "", DebugRequesterName = "None", SlotName = "", OnPlayFunctionName = "", OnStopFunctionName = "", OnHasLoopedFunctionName = "", OnEventFunctionName = "" },
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_9C_AMB",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_9C_FX",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_9C_SD",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_9C_PictureBoard_GR",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_9C_BackgroundGR",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_9C_Dining_GR",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_9C_KitchLiv_GR",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_9C_IntEH_GR",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+            {
+                new LevelObject()
+                {
+                    Name = "E5_9C_ExtEH_GR",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+
+            //generated-from-saves by refgen
+            {
+                new LevelObject()
+                {
+                    Name = "E1_7A_Amb",
+                    Interactions = new List<InteractionActor>()
+                    {
+                    },
+                    LevelSequences = new List<LevelSequenceObject>()
+                    {
+                    },
+                    LevelFunctions = new List<LevelFunctionObject>()
+                    {
+                    },
+                    DelayedEvents = new List<DelayedEventObject>()
+                    {
+                    },
+                    PointsOfInterest = new string[]
+                    {
+                    },
+                    WuiVolumes = new string[]
+                    {
+                    },
+                    CriWareMovies = new string[]
+                    {
+                    },
+                }
+            },
+};
 
         //source: ..\E1-Cooked\LevelDesign\Outfits + autogenerated
         public static List<OutfitObject> LIS2_Outfits = new List<OutfitObject>()
@@ -20339,7 +34132,71 @@ namespace lis2_save_editor
             new OutfitObject { GUID = new Guid("6da15f41-e609-492c-8c40-106ffd718c23"), Name = "E2_Sean_TshirtUnderpants", Slot = "Main", Owner = "Sean" },
             new OutfitObject { GUID = new Guid("d4040e58-2dd0-4d12-8366-cbb83d404340"), Name = "E2_Sean_Tshirt_HawtDogMan", Slot = "Sweat", Owner = "Sean" },
             new OutfitObject { GUID = new Guid("aa7f3e65-db1b-4327-a0b4-9b7c941fa7a0"), Name = "E2_Sean_Underpants_PowerBear", Slot = "Underpants", Owner = "Sean" },
-        };
+        
+            //generated-from-saves by refgen
+            new OutfitObject { GUID = new Guid("eeff4190-ef5f-4e69-94de-93f434c89157"), Name = "eeff4190-ef5f-4e69-94de-93f434c89157", Slot = "Main", Owner = "Daniel" },
+            new OutfitObject { GUID = new Guid("45500fc4-148f-4689-8a29-536b578a537a"), Name = "45500fc4-148f-4689-8a29-536b578a537a", Slot = "Main", Owner = "Sean" },
+            new OutfitObject { GUID = new Guid("146cf53d-96e1-4683-aef7-ded54336e9da"), Name = "146cf53d-96e1-4683-aef7-ded54336e9da", Slot = "Arms_Sunburn", Owner = "Sean" },
+            new OutfitObject { GUID = new Guid("bbcf88fc-c291-4585-9b87-497018428867"), Name = "bbcf88fc-c291-4585-9b87-497018428867", Slot = "Arms_Tattoo", Owner = "Sean" },
+            new OutfitObject { GUID = new Guid("8a8fb641-5678-41a0-8890-6322114df492"), Name = "8a8fb641-5678-41a0-8890-6322114df492", Slot = "Head_Sunburn", Owner = "Sean" },
+            new OutfitObject { GUID = new Guid("ddbb46ef-7add-4c4b-a092-6a4468baaa9e"), Name = "ddbb46ef-7add-4c4b-a092-6a4468baaa9e", Slot = "Arms_Dirt", Owner = "Sean" },
+            new OutfitObject { GUID = new Guid("b6b6a4a2-19fa-4557-94b6-8c181e9a275d"), Name = "b6b6a4a2-19fa-4557-94b6-8c181e9a275d", Slot = "Bag", Owner = "Sean" },
+            new OutfitObject { GUID = new Guid("e2f34f2c-aa05-4b54-9de5-1e6fd13f061d"), Name = "e2f34f2c-aa05-4b54-9de5-1e6fd13f061d", Slot = "Head_BlackEye", Owner = "Sean" },
+            new OutfitObject { GUID = new Guid("2fc63e9a-b005-4940-8ecf-c28eedb4c03b"), Name = "2fc63e9a-b005-4940-8ecf-c28eedb4c03b", Slot = "Collectible_Mesh", Owner = "Sean" },
+            new OutfitObject { GUID = new Guid("6fffa399-0c7a-4e50-9854-b9376d902427"), Name = "6fffa399-0c7a-4e50-9854-b9376d902427", Slot = "Main", Owner = "Penny" },
+            new OutfitObject { GUID = new Guid("78fba34a-40ec-4350-9039-1e9d1bb0755e"), Name = "78fba34a-40ec-4350-9039-1e9d1bb0755e", Slot = "Main", Owner = "Jacob" },
+            new OutfitObject { GUID = new Guid("d803a1d2-5e5c-43c1-b4f6-9917d366e217"), Name = "d803a1d2-5e5c-43c1-b4f6-9917d366e217", Slot = "Main", Owner = "Hannah" },
+            new OutfitObject { GUID = new Guid("801c5264-07da-4b26-a44d-d3a981146421"), Name = "801c5264-07da-4b26-a44d-d3a981146421", Slot = "Arms", Owner = "Hannah" },
+            new OutfitObject { GUID = new Guid("98925bba-d3f1-45d2-8084-1741ccf3ee4a"), Name = "98925bba-d3f1-45d2-8084-1741ccf3ee4a", Slot = "Main", Owner = "BagJRNL" },
+            new OutfitObject { GUID = new Guid("c38509c2-c9e8-40d1-bd74-524b3ea9f7b3"), Name = "c38509c2-c9e8-40d1-bd74-524b3ea9f7b3", Slot = "Bag", Owner = "BagJRNL" },
+            new OutfitObject { GUID = new Guid("0aa00cf3-af5e-497a-a21a-e32b97f15ada"), Name = "0aa00cf3-af5e-497a-a21a-e32b97f15ada", Slot = "Bag", Owner = "BagSean" },
+            new OutfitObject { GUID = new Guid("d1418f3c-2c11-415e-82cc-6b160a8ba3bf"), Name = "d1418f3c-2c11-415e-82cc-6b160a8ba3bf", Slot = "Main", Owner = "BigJoe" },
+            new OutfitObject { GUID = new Guid("a81f677b-759f-469b-ad85-6a13b234c35c"), Name = "a81f677b-759f-469b-ad85-6a13b234c35c", Slot = "Main", Owner = "Cassidy" },
+            new OutfitObject { GUID = new Guid("f21b4356-6bf6-4728-9123-676fcf8c0573"), Name = "f21b4356-6bf6-4728-9123-676fcf8c0573", Slot = "Main", Owner = "MOM" },
+            new OutfitObject { GUID = new Guid("5451a2da-085c-45cf-bc38-3e9362d46c09"), Name = "5451a2da-085c-45cf-bc38-3e9362d46c09", Slot = "Main", Owner = "Daniel" },
+            new OutfitObject { GUID = new Guid("47b9e0b5-1b63-4371-96e8-229252342abe"), Name = "47b9e0b5-1b63-4371-96e8-229252342abe", Slot = "Main", Owner = "Sean" },
+            new OutfitObject { GUID = new Guid("b7d4fe82-54a6-45ee-9547-3949dd0353ef"), Name = "b7d4fe82-54a6-45ee-9547-3949dd0353ef", Slot = "Main", Owner = "BagJRNL" },
+            new OutfitObject { GUID = new Guid("e1584361-3b50-495a-ad13-a509fbe2525e"), Name = "e1584361-3b50-495a-ad13-a509fbe2525e", Slot = "Bag", Owner = "BagJRNL" },
+            new OutfitObject { GUID = new Guid("4a4d5060-7aef-49d8-9965-f33e0ba43129"), Name = "4a4d5060-7aef-49d8-9965-f33e0ba43129", Slot = "Bag", Owner = "BagSean" },
+            new OutfitObject { GUID = new Guid("276f2101-7e84-400d-9397-6b22bca46261"), Name = "276f2101-7e84-400d-9397-6b22bca46261", Slot = "Main", Owner = "Daniel" },
+            new OutfitObject { GUID = new Guid("2097fa02-0944-4cc3-bc1a-599492bd0040"), Name = "2097fa02-0944-4cc3-bc1a-599492bd0040", Slot = "Main", Owner = "Sean" },
+            new OutfitObject { GUID = new Guid("3514e68e-99b7-4811-9053-964eea0638ef"), Name = "3514e68e-99b7-4811-9053-964eea0638ef", Slot = "Main", Owner = "Finn" },
+            new OutfitObject { GUID = new Guid("0738f13c-94a5-469a-a3ce-035043867042"), Name = "0738f13c-94a5-469a-a3ce-035043867042", Slot = "Knife", Owner = "Finn" },
+            new OutfitObject { GUID = new Guid("65f4986f-1275-4914-9cfd-eedd0991db3f"), Name = "65f4986f-1275-4914-9cfd-eedd0991db3f", Slot = "Main", Owner = "Hannah" },
+            new OutfitObject { GUID = new Guid("72952a00-4b9d-4c41-ad29-3e125c7f000a"), Name = "72952a00-4b9d-4c41-ad29-3e125c7f000a", Slot = "None", Owner = "Daniel" },
+            new OutfitObject { GUID = new Guid("1334e9b5-cb5e-4aeb-867f-9475233d46a5"), Name = "1334e9b5-cb5e-4aeb-867f-9475233d46a5", Slot = "None", Owner = "Finn" },
+            new OutfitObject { GUID = new Guid("dad9d6db-f3ee-49b5-aa3e-fb3709bdc87b"), Name = "dad9d6db-f3ee-49b5-aa3e-fb3709bdc87b", Slot = "Main", Owner = "Sean" },
+            new OutfitObject { GUID = new Guid("4272bf48-d9d7-4d58-b0b3-1ebf0feb65d0"), Name = "4272bf48-d9d7-4d58-b0b3-1ebf0feb65d0", Slot = "Main", Owner = "Penny" },
+            new OutfitObject { GUID = new Guid("cec628fb-a789-4aec-84df-17c4976352cb"), Name = "cec628fb-a789-4aec-84df-17c4976352cb", Slot = "Main", Owner = "Jacob" },
+            new OutfitObject { GUID = new Guid("f312c201-5c40-41b8-ad25-8c87166b7097"), Name = "f312c201-5c40-41b8-ad25-8c87166b7097", Slot = "Main", Owner = "Cassidy" },
+            new OutfitObject { GUID = new Guid("6c8222d0-b569-4c5c-9b8e-2d6575b6f0ab"), Name = "6c8222d0-b569-4c5c-9b8e-2d6575b6f0ab", Slot = "Arms_Tattoo", Owner = "Sean" },
+            new OutfitObject { GUID = new Guid("3f21e7d5-5a93-4ed2-85b1-648e940beaa0"), Name = "3f21e7d5-5a93-4ed2-85b1-648e940beaa0", Slot = "Main", Owner = "Sean" },
+            new OutfitObject { GUID = new Guid("f1694926-e77d-4db1-a75d-1146f5f726b9"), Name = "f1694926-e77d-4db1-a75d-1146f5f726b9", Slot = "Arms_Tattoo", Owner = "Sean" },
+            new OutfitObject { GUID = new Guid("1cb2dfc7-4631-4b54-a473-8cbfde9783b3"), Name = "1cb2dfc7-4631-4b54-a473-8cbfde9783b3", Slot = "Main", Owner = "BagJRNL" },
+            new OutfitObject { GUID = new Guid("386c5803-a396-4f6d-a948-2e3ec5d3ad76"), Name = "386c5803-a396-4f6d-a948-2e3ec5d3ad76", Slot = "Main", Owner = "Sean" },
+            new OutfitObject { GUID = new Guid("7c649512-e865-45be-b26c-5542775aaa2a"), Name = "7c649512-e865-45be-b26c-5542775aaa2a", Slot = "Bag", Owner = "Sean" },
+            new OutfitObject { GUID = new Guid("e4158e02-5df4-406a-a321-10cddb5c6122"), Name = "e4158e02-5df4-406a-a321-10cddb5c6122", Slot = "Main", Owner = "Sean" },
+            new OutfitObject { GUID = new Guid("78ab2562-e7b5-445d-9611-8c8ca7311915"), Name = "78ab2562-e7b5-445d-9611-8c8ca7311915", Slot = "Head_Bruise", Owner = "Sean" },
+            new OutfitObject { GUID = new Guid("ada47f25-fe26-4c4c-917d-133ae538388e"), Name = "ada47f25-fe26-4c4c-917d-133ae538388e", Slot = "None", Owner = "Sean" },
+            new OutfitObject { GUID = new Guid("147c6232-e767-4250-bf92-6dda59eddccb"), Name = "147c6232-e767-4250-bf92-6dda59eddccb", Slot = "Main", Owner = "Sean" },
+            new OutfitObject { GUID = new Guid("c07647b7-5d16-44e9-bcca-29d64b7bd9c1"), Name = "c07647b7-5d16-44e9-bcca-29d64b7bd9c1", Slot = "Tshirt_Sweating", Owner = "Sean" },
+            new OutfitObject { GUID = new Guid("5a9856ca-5263-464c-80b3-ba3e95ef3125"), Name = "5a9856ca-5263-464c-80b3-ba3e95ef3125", Slot = "Main", Owner = "BagJRNL" },
+            new OutfitObject { GUID = new Guid("494cd07a-47dc-4a6b-a174-6bbf1fcc4e0a"), Name = "494cd07a-47dc-4a6b-a174-6bbf1fcc4e0a", Slot = "Main", Owner = "Daniel" },
+            new OutfitObject { GUID = new Guid("44ecd37c-ca69-4a55-a259-b772977e3033"), Name = "44ecd37c-ca69-4a55-a259-b772977e3033", Slot = "Main", Owner = "Sean" },
+            new OutfitObject { GUID = new Guid("7ec85448-b3e7-4574-b59d-7662f031c15b"), Name = "7ec85448-b3e7-4574-b59d-7662f031c15b", Slot = "Shoes_FootWounds", Owner = "Sean" },
+            new OutfitObject { GUID = new Guid("e37e753a-4ff1-480e-bbc3-809ff551b42b"), Name = "e37e753a-4ff1-480e-bbc3-809ff551b42b", Slot = "Main", Owner = "Sean" },
+            new OutfitObject { GUID = new Guid("d2759f1e-1bcd-49c8-afec-fe35df7d9292"), Name = "d2759f1e-1bcd-49c8-afec-fe35df7d9292", Slot = "Main", Owner = "Sean" },
+            new OutfitObject { GUID = new Guid("da3e3d1b-de33-488b-9293-ad13c3793a85"), Name = "da3e3d1b-de33-488b-9293-ad13c3793a85", Slot = "Main", Owner = "Sean" },
+            new OutfitObject { GUID = new Guid("a80d6ac5-8677-4d28-b7e2-d2c990e03b8b"), Name = "a80d6ac5-8677-4d28-b7e2-d2c990e03b8b", Slot = "Main", Owner = "MOM" },
+            new OutfitObject { GUID = new Guid("3a3166e9-5141-49a3-8665-b0198875d361"), Name = "3a3166e9-5141-49a3-8665-b0198875d361", Slot = "Main", Owner = "MOM" },
+            new OutfitObject { GUID = new Guid("ead276db-b379-4a55-b12e-bd05ad2ea284"), Name = "ead276db-b379-4a55-b12e-bd05ad2ea284", Slot = "Main", Owner = "Sean" },
+            new OutfitObject { GUID = new Guid("b300ce64-abf3-4f5d-b952-0275f30b9fc0"), Name = "b300ce64-abf3-4f5d-b952-0275f30b9fc0", Slot = "Main", Owner = "Sean" },
+            new OutfitObject { GUID = new Guid("7736b5bf-ffb7-4425-95ac-4eccc24ce320"), Name = "7736b5bf-ffb7-4425-95ac-4eccc24ce320", Slot = "TShirt", Owner = "Daniel" },
+            new OutfitObject { GUID = new Guid("af3df57a-901e-40d8-be0a-bfbfa55fb5ed"), Name = "af3df57a-901e-40d8-be0a-bfbfa55fb5ed", Slot = "TShirt", Owner = "Daniel" },
+            new OutfitObject { GUID = new Guid("9e06a4ea-62cc-47d7-ba15-fe14875532b1"), Name = "9e06a4ea-62cc-47d7-ba15-fe14875532b1", Slot = "Main", Owner = "Sean" },
+            new OutfitObject { GUID = new Guid("6b2d2dac-26db-497b-b0b9-149b006a8571"), Name = "6b2d2dac-26db-497b-b0b9-149b006a8571", Slot = "Head_Sweating", Owner = "Sean" },
+            new OutfitObject { GUID = new Guid("402af0a3-f73a-4834-8d5e-6456907375c8"), Name = "402af0a3-f73a-4834-8d5e-6456907375c8", Slot = "Arms_Sweating", Owner = "Sean" },
+};
 
         public static List<CinematicObject> CS_Cinematics = new List<CinematicObject>()
         {
@@ -40175,7 +54032,1439 @@ namespace lis2_save_editor
                 {
                 }
             },
-        };
+        
+            //generated-from-saves by refgen
+            new CinematicObject { GUID = new Guid("93ef69b8-7a19-4fcf-8ae7-958b07cf7732"), Name = "93ef69b8-7a19-4fcf-8ae7-958b07cf7732", SubcontextID = "E3_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("a89c955d-ced1-42e2-b887-5d555cc102a2"), Name = "a89c955d-ced1-42e2-b887-5d555cc102a2", SubcontextID = "E3_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("cfbeda43-45a0-417f-ab6a-02ddb0ddf2b4"), Name = "cfbeda43-45a0-417f-ab6a-02ddb0ddf2b4", SubcontextID = "E3_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("ec6709d9-dd91-4ef5-88a2-67c00f1be5b5"), Name = "ec6709d9-dd91-4ef5-88a2-67c00f1be5b5", SubcontextID = "E3_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("a1859721-d035-4e53-a596-5e1d9a1f7668"), Name = "a1859721-d035-4e53-a596-5e1d9a1f7668", SubcontextID = "E3_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("086126ee-2d7b-4d5c-bf74-674bb60fe247"), Name = "086126ee-2d7b-4d5c-bf74-674bb60fe247", SubcontextID = "E3_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("a8974995-941e-450e-a822-4528f74e88c5"), Name = "a8974995-941e-450e-a822-4528f74e88c5", SubcontextID = "E3_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("d55ef06c-90e9-4816-be62-ca0a090c07e6"), Name = "d55ef06c-90e9-4816-be62-ca0a090c07e6", SubcontextID = "E3_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("108fd68e-0888-4072-88cb-3ed9f764936e"), Name = "108fd68e-0888-4072-88cb-3ed9f764936e", SubcontextID = "E3_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("b110a38c-3167-43a4-a0e6-44e107821abd"), Name = "b110a38c-3167-43a4-a0e6-44e107821abd", SubcontextID = "E3_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("89e5c6e3-9de0-4871-8b6a-bf69f99942b2"), Name = "89e5c6e3-9de0-4871-8b6a-bf69f99942b2", SubcontextID = "E3_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("ec926160-36cd-4648-8911-937db40b8ff5"), Name = "ec926160-36cd-4648-8911-937db40b8ff5", SubcontextID = "E3_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("b262e0c2-bb5c-4780-b6d7-c0ecf14f5d30"), Name = "b262e0c2-bb5c-4780-b6d7-c0ecf14f5d30", SubcontextID = "E3_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("212511c8-1e97-455e-8bfe-77b95ef3ec88"), Name = "212511c8-1e97-455e-8bfe-77b95ef3ec88", SubcontextID = "E3_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("c94b970f-1658-48a9-ac5f-e20314d230a9"), Name = "c94b970f-1658-48a9-ac5f-e20314d230a9", SubcontextID = "E3_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("32bcec86-72c9-4037-840a-9f8b5ad43977"), Name = "32bcec86-72c9-4037-840a-9f8b5ad43977", SubcontextID = "E3_1A", Conditions = new string[] { "34eb5a3c-eeec-4ba5-a748-47e00c1fcb7a",  } },
+            new CinematicObject { GUID = new Guid("ebc8d4bc-25ba-477f-bd50-2ad0b0f51b98"), Name = "ebc8d4bc-25ba-477f-bd50-2ad0b0f51b98", SubcontextID = "E3_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("9340ef39-cdf6-42ec-bef3-7240d6685d51"), Name = "9340ef39-cdf6-42ec-bef3-7240d6685d51", SubcontextID = "E3_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("595f4058-477b-424f-934c-931335ee38d1"), Name = "595f4058-477b-424f-934c-931335ee38d1", SubcontextID = "E3_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("b6bac4a5-c9a7-473d-a618-5aa4a4762751"), Name = "b6bac4a5-c9a7-473d-a618-5aa4a4762751", SubcontextID = "E3_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("eb885f87-72ac-47b4-9c95-8964a910021c"), Name = "eb885f87-72ac-47b4-9c95-8964a910021c", SubcontextID = "E3_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("2712d6a6-69e1-4bbf-85b9-2af3546d938d"), Name = "2712d6a6-69e1-4bbf-85b9-2af3546d938d", SubcontextID = "E3_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("c59b1373-efa6-4adf-b79a-bdfe515afa73"), Name = "c59b1373-efa6-4adf-b79a-bdfe515afa73", SubcontextID = "E3_1A", Conditions = new string[] { "0093e90b-f196-4588-ac15-34c1a7c4d79b", "31b2771e-b325-48df-a37a-92264680e7d6", "65fc5b62-6e5a-4660-9cf0-4e06093b8ad9", "af6464d0-a229-4c6f-b231-ec3739d3bbf9", "ec7f4674-5039-45ab-a665-5181c72c596a",  } },
+            new CinematicObject { GUID = new Guid("177c43ac-592c-4289-aa50-99446c596081"), Name = "177c43ac-592c-4289-aa50-99446c596081", SubcontextID = "E3_1A", Conditions = new string[] { "26bf5281-872b-48b6-8293-ad15870203ac", "450c3fd1-cef1-43b3-adb0-882b98d7f8fa", "7b65748e-b3bc-4404-9861-a33307cba2a6", "dbd49e78-7e45-42c6-943a-e99d5a68f245",  } },
+            new CinematicObject { GUID = new Guid("1d1d41dd-2264-4e1c-b44f-5a3e9003f0cd"), Name = "1d1d41dd-2264-4e1c-b44f-5a3e9003f0cd", SubcontextID = "E3_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("3f1826b1-1049-4482-83b8-66370d3ed7d1"), Name = "3f1826b1-1049-4482-83b8-66370d3ed7d1", SubcontextID = "E3_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("4fdc4443-127a-4d51-95a1-c5ed40150e1c"), Name = "4fdc4443-127a-4d51-95a1-c5ed40150e1c", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("a3cd11d3-1407-4436-8f73-19b589809f35"), Name = "a3cd11d3-1407-4436-8f73-19b589809f35", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("ba711a0d-42fb-483a-b718-2ef1475dd6de"), Name = "ba711a0d-42fb-483a-b718-2ef1475dd6de", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("a8966f56-f954-4920-af4e-8cbe5426720e"), Name = "a8966f56-f954-4920-af4e-8cbe5426720e", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("cfad97d2-348e-4a7d-b40f-456c414aee81"), Name = "cfad97d2-348e-4a7d-b40f-456c414aee81", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("3ee4a979-a0ed-404d-809d-78ff7a0a62e0"), Name = "3ee4a979-a0ed-404d-809d-78ff7a0a62e0", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("3941258b-e475-4f83-90d1-58212b82444a"), Name = "3941258b-e475-4f83-90d1-58212b82444a", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("a7ba2380-5b02-4f5a-bdb8-7333c19c6446"), Name = "a7ba2380-5b02-4f5a-bdb8-7333c19c6446", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("cac97965-1c3c-4038-a40c-8245df7e24be"), Name = "cac97965-1c3c-4038-a40c-8245df7e24be", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("497da60b-4feb-41ff-aa68-06969d302b03"), Name = "497da60b-4feb-41ff-aa68-06969d302b03", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("09e1d001-be1a-4b57-9c69-fca52722794b"), Name = "09e1d001-be1a-4b57-9c69-fca52722794b", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("4cc7c2e5-00af-4dbf-a260-efe12e5a632b"), Name = "4cc7c2e5-00af-4dbf-a260-efe12e5a632b", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("e01717bd-a592-47f8-972b-5ae1190be50a"), Name = "e01717bd-a592-47f8-972b-5ae1190be50a", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("cf887338-5d1c-4f5b-b2bb-520a426d90ce"), Name = "cf887338-5d1c-4f5b-b2bb-520a426d90ce", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("32ebb5af-543b-4b74-9f75-3b0e5b53522a"), Name = "32ebb5af-543b-4b74-9f75-3b0e5b53522a", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("a4e2e9ba-13bc-47fa-a64f-ece171092217"), Name = "a4e2e9ba-13bc-47fa-a64f-ece171092217", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("b28e45bd-4f95-4f54-bf09-b999d633acc2"), Name = "b28e45bd-4f95-4f54-bf09-b999d633acc2", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("4a3435ce-67e5-4c43-877c-f2203c8ac619"), Name = "4a3435ce-67e5-4c43-877c-f2203c8ac619", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("4a4b1bb1-7e30-4d2b-9cea-7b9ccfa962f2"), Name = "4a4b1bb1-7e30-4d2b-9cea-7b9ccfa962f2", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("b8d46323-47e5-4f6f-aae2-9e93ad8bbded"), Name = "b8d46323-47e5-4f6f-aae2-9e93ad8bbded", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("a8eff652-3785-475c-8c1b-ca43ab3a7532"), Name = "a8eff652-3785-475c-8c1b-ca43ab3a7532", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("bea315a8-7016-4f30-9134-46de49bd171b"), Name = "bea315a8-7016-4f30-9134-46de49bd171b", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("893f0838-6ca0-49cc-907a-b757212f33cc"), Name = "893f0838-6ca0-49cc-907a-b757212f33cc", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("505065ef-f909-4e55-9e14-5f84220a6e26"), Name = "505065ef-f909-4e55-9e14-5f84220a6e26", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("92d85c91-0d48-4f16-bf3c-fe814b5aaa86"), Name = "92d85c91-0d48-4f16-bf3c-fe814b5aaa86", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("b9dbd630-bc7f-4108-b3bf-b1b9ea668d6a"), Name = "b9dbd630-bc7f-4108-b3bf-b1b9ea668d6a", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("d025f145-a572-4e28-9bd7-c84f1a0c5ef7"), Name = "d025f145-a572-4e28-9bd7-c84f1a0c5ef7", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("5f90b4cf-c793-4f9d-a549-dff58d0e7fe8"), Name = "5f90b4cf-c793-4f9d-a549-dff58d0e7fe8", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("30a9d538-1a09-4f4f-a4cb-d6c95c350235"), Name = "30a9d538-1a09-4f4f-a4cb-d6c95c350235", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("33f3fe14-64ce-4b6f-b7c1-ae0dc72c707c"), Name = "33f3fe14-64ce-4b6f-b7c1-ae0dc72c707c", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("f09d6447-9004-4436-bc54-4f3178ead48f"), Name = "f09d6447-9004-4436-bc54-4f3178ead48f", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("0a3b8c22-2ad2-478f-be9d-538780a0f621"), Name = "0a3b8c22-2ad2-478f-be9d-538780a0f621", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("810b7745-0f60-4ee7-8720-fa5a7972926c"), Name = "810b7745-0f60-4ee7-8720-fa5a7972926c", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("a633b484-2955-4736-9899-ec2c0bdec287"), Name = "a633b484-2955-4736-9899-ec2c0bdec287", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("c78f6eee-c3ff-451d-9cd4-eba8bc036c85"), Name = "c78f6eee-c3ff-451d-9cd4-eba8bc036c85", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("13e6e9d7-d526-4b3b-b58b-f4150a905998"), Name = "13e6e9d7-d526-4b3b-b58b-f4150a905998", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("eba6da8c-9c12-4e46-8073-faa0a6cf8011"), Name = "eba6da8c-9c12-4e46-8073-faa0a6cf8011", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("4873e83d-0d66-44d2-8cfb-5cb846e937d6"), Name = "4873e83d-0d66-44d2-8cfb-5cb846e937d6", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("4498b8ef-6ab0-48ec-a172-8475ee0bd380"), Name = "4498b8ef-6ab0-48ec-a172-8475ee0bd380", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("aa9b0284-1421-4b43-8f17-ca9c814ccebf"), Name = "aa9b0284-1421-4b43-8f17-ca9c814ccebf", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("51192a8e-5072-4717-8cfd-9c59ca2c4f9b"), Name = "51192a8e-5072-4717-8cfd-9c59ca2c4f9b", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("a0e87284-8c5d-48d6-aaa5-3b2e36b63da6"), Name = "a0e87284-8c5d-48d6-aaa5-3b2e36b63da6", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("0a394dae-cd6f-424b-8408-f92fa63d7cf5"), Name = "0a394dae-cd6f-424b-8408-f92fa63d7cf5", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("61aae665-2e50-4814-a13d-e1ed194971ab"), Name = "61aae665-2e50-4814-a13d-e1ed194971ab", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("027c852d-5eca-407a-9949-2b807dcbebeb"), Name = "027c852d-5eca-407a-9949-2b807dcbebeb", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("21c356d9-11e2-4f6d-aec7-a56ff8db72bc"), Name = "21c356d9-11e2-4f6d-aec7-a56ff8db72bc", SubcontextID = "E3_2A", Conditions = new string[] { "1d509397-43d1-4326-a6f2-60b76accc9f7", "5e34d1fe-0cb8-46fc-96d4-6babdca19b8f",  } },
+            new CinematicObject { GUID = new Guid("346e28cd-ed9f-4382-bf42-73893985c6ee"), Name = "346e28cd-ed9f-4382-bf42-73893985c6ee", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("a8a40da1-e17e-42b8-a64a-65fc6d482900"), Name = "a8a40da1-e17e-42b8-a64a-65fc6d482900", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("790c40c7-f82f-4ce3-83ad-ede8024c2da8"), Name = "790c40c7-f82f-4ce3-83ad-ede8024c2da8", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("51b644de-a0f1-4854-9d58-1203e956c7be"), Name = "51b644de-a0f1-4854-9d58-1203e956c7be", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("4fbebf82-1dec-42d3-8476-5c766c1fb46d"), Name = "4fbebf82-1dec-42d3-8476-5c766c1fb46d", SubcontextID = "E3_2A", Conditions = new string[] { "0358d03d-7c98-43e1-9126-61de513fbad5", "c31f1ec0-6262-4fe3-92e5-9b4ad264a8cc",  } },
+            new CinematicObject { GUID = new Guid("a430f10f-ca5c-44fd-b7b0-5479b770e2ee"), Name = "a430f10f-ca5c-44fd-b7b0-5479b770e2ee", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("14119599-bc32-4aaa-809a-0a7571233e45"), Name = "14119599-bc32-4aaa-809a-0a7571233e45", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("c9c2e5a1-7747-4d98-b065-b37bbff512f3"), Name = "c9c2e5a1-7747-4d98-b065-b37bbff512f3", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("9bb777cd-8ef0-4d32-878e-33d2415ed6f2"), Name = "9bb777cd-8ef0-4d32-878e-33d2415ed6f2", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("a944c07c-6cd3-474a-b339-e3a5d98f5f87"), Name = "a944c07c-6cd3-474a-b339-e3a5d98f5f87", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("7001a222-8ad4-4f9e-83ce-102efb720fc4"), Name = "7001a222-8ad4-4f9e-83ce-102efb720fc4", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("afe9f10e-b246-450d-b83e-2640e8e280d7"), Name = "afe9f10e-b246-450d-b83e-2640e8e280d7", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("13a945d4-e21e-4ac0-a659-5fe72e40ba1d"), Name = "13a945d4-e21e-4ac0-a659-5fe72e40ba1d", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("680d93d2-7c11-4299-981c-f85b8ef12678"), Name = "680d93d2-7c11-4299-981c-f85b8ef12678", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("d04836e1-8601-47f8-8f4a-ae385152fcad"), Name = "d04836e1-8601-47f8-8f4a-ae385152fcad", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("d61433da-982c-4a9f-b9e8-99b94024a5e4"), Name = "d61433da-982c-4a9f-b9e8-99b94024a5e4", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("bc4ca9e6-0082-4600-9441-fe6cecbabc74"), Name = "bc4ca9e6-0082-4600-9441-fe6cecbabc74", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("78168b04-831e-45c4-9538-09c1023b2f0b"), Name = "78168b04-831e-45c4-9538-09c1023b2f0b", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("11357c63-eae6-47d1-8909-08c70641af21"), Name = "11357c63-eae6-47d1-8909-08c70641af21", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("bf9f8cf8-fbbf-4c16-8491-22074841ca96"), Name = "bf9f8cf8-fbbf-4c16-8491-22074841ca96", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("be57dab4-ea42-4f63-b9e1-603bf905f4eb"), Name = "be57dab4-ea42-4f63-b9e1-603bf905f4eb", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("82995a8e-cc6a-4e52-9bb7-e83c95bcd837"), Name = "82995a8e-cc6a-4e52-9bb7-e83c95bcd837", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("ecd2b195-e5ff-4b64-a474-559c5b10d54a"), Name = "ecd2b195-e5ff-4b64-a474-559c5b10d54a", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("122e8add-8a37-4131-85f6-fc8cc006e225"), Name = "122e8add-8a37-4131-85f6-fc8cc006e225", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("c00e7b1d-d06e-4399-af42-8726489c6627"), Name = "c00e7b1d-d06e-4399-af42-8726489c6627", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("638246bd-425f-47d9-8368-dedc8aeb0f3a"), Name = "638246bd-425f-47d9-8368-dedc8aeb0f3a", SubcontextID = "E3_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("883ed903-da6d-422e-984d-09deb72b9bf7"), Name = "883ed903-da6d-422e-984d-09deb72b9bf7", SubcontextID = "E3_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("7eddc9a4-421e-40c1-bf22-6cebe751f89b"), Name = "7eddc9a4-421e-40c1-bf22-6cebe751f89b", SubcontextID = "E3_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("c7d13bc0-2828-46fe-9ec1-2085358ec2d9"), Name = "c7d13bc0-2828-46fe-9ec1-2085358ec2d9", SubcontextID = "E3_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("134f2f27-89c7-4666-a016-77066b15aed4"), Name = "134f2f27-89c7-4666-a016-77066b15aed4", SubcontextID = "E3_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("96df48f4-fe8e-4e35-92da-dc31781924d7"), Name = "96df48f4-fe8e-4e35-92da-dc31781924d7", SubcontextID = "E3_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("93bca00f-3d50-4379-916c-3a3a5fbf78c4"), Name = "93bca00f-3d50-4379-916c-3a3a5fbf78c4", SubcontextID = "E3_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("0f8fd25c-8121-4169-a901-a9841625d72d"), Name = "0f8fd25c-8121-4169-a901-a9841625d72d", SubcontextID = "E3_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("2ce4eb98-cd29-4b00-b45f-430fdaa3ddb3"), Name = "2ce4eb98-cd29-4b00-b45f-430fdaa3ddb3", SubcontextID = "E3_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("5dc8a20c-20c0-4ef0-9c07-8f0ca77595b6"), Name = "5dc8a20c-20c0-4ef0-9c07-8f0ca77595b6", SubcontextID = "E3_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("8ef1b723-7ad5-4f9b-b611-f1003453696d"), Name = "8ef1b723-7ad5-4f9b-b611-f1003453696d", SubcontextID = "E3_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("f0e44216-e367-477b-9973-faba49c3439d"), Name = "f0e44216-e367-477b-9973-faba49c3439d", SubcontextID = "E3_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("2c8be778-ec06-45f9-abc2-8f33f35217aa"), Name = "2c8be778-ec06-45f9-abc2-8f33f35217aa", SubcontextID = "E3_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("d42bec6f-0e35-48e6-afd2-7832b092f4ee"), Name = "d42bec6f-0e35-48e6-afd2-7832b092f4ee", SubcontextID = "E3_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("f83ffd19-b2a8-469a-a7f7-71fe6a7a8545"), Name = "f83ffd19-b2a8-469a-a7f7-71fe6a7a8545", SubcontextID = "E3_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("094fff11-0316-420d-97b6-f05582825545"), Name = "094fff11-0316-420d-97b6-f05582825545", SubcontextID = "E3_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("16ed42aa-a034-4606-b9a5-a10c5ad1a73e"), Name = "16ed42aa-a034-4606-b9a5-a10c5ad1a73e", SubcontextID = "E3_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("031b5af6-d789-4f8e-a33e-8f224af59f67"), Name = "031b5af6-d789-4f8e-a33e-8f224af59f67", SubcontextID = "E3_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("e4ca1f25-4684-4158-9cbc-30366bf08deb"), Name = "e4ca1f25-4684-4158-9cbc-30366bf08deb", SubcontextID = "E3_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("c38a2705-4142-4c2c-9964-2878e566de83"), Name = "c38a2705-4142-4c2c-9964-2878e566de83", SubcontextID = "E3_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("840cf71c-9daa-4e2b-8770-fcd07c8f7fa2"), Name = "840cf71c-9daa-4e2b-8770-fcd07c8f7fa2", SubcontextID = "E3_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("a50efb8a-505e-4fd9-9093-a545d753f1bd"), Name = "a50efb8a-505e-4fd9-9093-a545d753f1bd", SubcontextID = "E3_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("94104ae0-8749-4bdf-aa7a-0845aeaae388"), Name = "94104ae0-8749-4bdf-aa7a-0845aeaae388", SubcontextID = "E3_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("b358d554-2452-41db-9e48-721b038f50c2"), Name = "b358d554-2452-41db-9e48-721b038f50c2", SubcontextID = "E3_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("293e50a1-7a14-43af-b8a9-0127b33bf5ca"), Name = "293e50a1-7a14-43af-b8a9-0127b33bf5ca", SubcontextID = "E3_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("5e807683-ce35-4ad0-925e-9b737edf4a03"), Name = "5e807683-ce35-4ad0-925e-9b737edf4a03", SubcontextID = "E3_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("a521ce73-555f-4ada-a543-0206b0d5d4cd"), Name = "a521ce73-555f-4ada-a543-0206b0d5d4cd", SubcontextID = "E3_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("2c83a169-12fc-453b-be7e-c49ee3b81344"), Name = "2c83a169-12fc-453b-be7e-c49ee3b81344", SubcontextID = "E3_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("bf4928db-bc5d-4a58-b3bf-d38db7f4e75b"), Name = "bf4928db-bc5d-4a58-b3bf-d38db7f4e75b", SubcontextID = "E3_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("a2fc5580-1f25-49b8-aa94-bffe75655689"), Name = "a2fc5580-1f25-49b8-aa94-bffe75655689", SubcontextID = "E3_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("f6404601-187a-401c-b3e4-557d9ab76f19"), Name = "f6404601-187a-401c-b3e4-557d9ab76f19", SubcontextID = "E3_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("5c216be4-13b7-4e20-a565-7c47f49f6d05"), Name = "5c216be4-13b7-4e20-a565-7c47f49f6d05", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("4059cb02-822e-4081-a8b5-e246e9f4a78c"), Name = "4059cb02-822e-4081-a8b5-e246e9f4a78c", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("2fd2b081-6acf-43fc-aee5-ba593a523aed"), Name = "2fd2b081-6acf-43fc-aee5-ba593a523aed", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("401bfe1b-798c-490d-ae9e-cb7287b07561"), Name = "401bfe1b-798c-490d-ae9e-cb7287b07561", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("29662e46-63ec-43c0-be24-80ed518331f9"), Name = "29662e46-63ec-43c0-be24-80ed518331f9", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("7d5e17a9-06e4-4904-b6b1-473d85d6cc7e"), Name = "7d5e17a9-06e4-4904-b6b1-473d85d6cc7e", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("c0314901-df26-430c-b721-1365061371e3"), Name = "c0314901-df26-430c-b721-1365061371e3", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("ad318f75-0744-4829-9da6-2e87260c0c95"), Name = "ad318f75-0744-4829-9da6-2e87260c0c95", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("066956fa-d07f-42e0-be26-1d2eb58ced64"), Name = "066956fa-d07f-42e0-be26-1d2eb58ced64", SubcontextID = "E3_5A", Conditions = new string[] { "1d61ea5b-a0b5-4ef0-978a-71bb10175a6f", "d0905c69-987e-4685-85cd-45cc695b2114",  } },
+            new CinematicObject { GUID = new Guid("a1f56d72-38d0-4a7c-962e-4e3cec6e28cb"), Name = "a1f56d72-38d0-4a7c-962e-4e3cec6e28cb", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("5f325d23-a4fa-4405-b3c1-face6394099d"), Name = "5f325d23-a4fa-4405-b3c1-face6394099d", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("81f083f3-b7b4-474c-9cfe-a8d2fab57dec"), Name = "81f083f3-b7b4-474c-9cfe-a8d2fab57dec", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("3f11d1bf-4a87-4a3f-8f40-bf7bfce86599"), Name = "3f11d1bf-4a87-4a3f-8f40-bf7bfce86599", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("d7c1ee65-1936-470a-884b-7584f65aefdb"), Name = "d7c1ee65-1936-470a-884b-7584f65aefdb", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("dcc445f9-076d-4e56-a268-dd64ff33b482"), Name = "dcc445f9-076d-4e56-a268-dd64ff33b482", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("09bf9569-c0c0-419d-951e-38e55dcba42f"), Name = "09bf9569-c0c0-419d-951e-38e55dcba42f", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("ce6724b7-fae9-41c7-afb5-ddf6a02df294"), Name = "ce6724b7-fae9-41c7-afb5-ddf6a02df294", SubcontextID = "E3_5A", Conditions = new string[] { "32bea755-9dfa-4507-ba35-d6cf1b676caf", "6eb71d2e-fbf7-4fd4-a39f-26b58940f562", "8f18b3df-36af-4232-a8c2-3d25cd0b5ad1", "cb0d9c3a-b7f6-4aa7-b754-8d0e60194e86",  } },
+            new CinematicObject { GUID = new Guid("061c71d9-5b89-4aa2-9237-333df198d5f3"), Name = "061c71d9-5b89-4aa2-9237-333df198d5f3", SubcontextID = "E3_5A", Conditions = new string[] { "480b1511-3c83-48ca-96dc-649f03586928", "b6c09f63-a0aa-47c2-88fe-ce95738c77db", "d32748b0-9ce5-4eff-8185-50f3b5bbfdfe",  } },
+            new CinematicObject { GUID = new Guid("1215b6ba-7f8b-4ee1-80fe-b4bc60bf2e5d"), Name = "1215b6ba-7f8b-4ee1-80fe-b4bc60bf2e5d", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("d1e690c8-84cb-4e6d-8150-89ca8d09ca6c"), Name = "d1e690c8-84cb-4e6d-8150-89ca8d09ca6c", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("6b7d7113-6172-4e39-8414-bb45425baae8"), Name = "6b7d7113-6172-4e39-8414-bb45425baae8", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("a5a8961d-d8b2-4505-bb08-e56775933b3f"), Name = "a5a8961d-d8b2-4505-bb08-e56775933b3f", SubcontextID = "E3_5A", Conditions = new string[] { "7cbaf136-fb6d-419b-8c5f-197d9cab0cec", "dbfcc244-c5b4-435e-9c45-4efbf0ba2217",  } },
+            new CinematicObject { GUID = new Guid("9f949e21-5a6a-4b5d-97d9-5cebff7b6bab"), Name = "9f949e21-5a6a-4b5d-97d9-5cebff7b6bab", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("52f51bbb-9780-4941-86c0-50edaba50231"), Name = "52f51bbb-9780-4941-86c0-50edaba50231", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("685e821d-a66c-468e-ac04-d9de70dd46c9"), Name = "685e821d-a66c-468e-ac04-d9de70dd46c9", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("84493a9c-584d-40aa-9895-4870b7d8f3d3"), Name = "84493a9c-584d-40aa-9895-4870b7d8f3d3", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("429ed384-7385-4c4d-a6fa-a4de45fb3f03"), Name = "429ed384-7385-4c4d-a6fa-a4de45fb3f03", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("cf202ccf-3b3f-48a3-aa56-ff02738b34f3"), Name = "cf202ccf-3b3f-48a3-aa56-ff02738b34f3", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("33a079e0-4542-4d6e-99e5-9d7c48865fce"), Name = "33a079e0-4542-4d6e-99e5-9d7c48865fce", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("f51003a8-c0e3-4f2d-aeae-c5a690aa9b0a"), Name = "f51003a8-c0e3-4f2d-aeae-c5a690aa9b0a", SubcontextID = "E3_5A", Conditions = new string[] { "b0359c22-8e64-400c-917c-e5014e0bb564", "f415ce25-8de9-4341-88c4-2be812a543ca",  } },
+            new CinematicObject { GUID = new Guid("c9dbb659-fce8-4356-8da9-77da652871bd"), Name = "c9dbb659-fce8-4356-8da9-77da652871bd", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("0e5bc046-9fa8-4935-a03b-1bd9d7165448"), Name = "0e5bc046-9fa8-4935-a03b-1bd9d7165448", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("cb9bfa4a-7986-426f-8d63-e4c9a580263b"), Name = "cb9bfa4a-7986-426f-8d63-e4c9a580263b", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("eb8936fd-44a8-4560-b1cb-b88d0e732954"), Name = "eb8936fd-44a8-4560-b1cb-b88d0e732954", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("578e85e3-8841-4762-a38a-632f9cd2af18"), Name = "578e85e3-8841-4762-a38a-632f9cd2af18", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("53a1c217-94ba-4523-9cfb-c704dc8b8a48"), Name = "53a1c217-94ba-4523-9cfb-c704dc8b8a48", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("07a8e35b-33fb-4eaa-a86a-c4b3396c062e"), Name = "07a8e35b-33fb-4eaa-a86a-c4b3396c062e", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("acc0683b-d678-4d03-90c3-2634225c8237"), Name = "acc0683b-d678-4d03-90c3-2634225c8237", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("33dcd657-6641-4212-b98f-734702963cf6"), Name = "33dcd657-6641-4212-b98f-734702963cf6", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("ea770e7b-cb0c-418b-af9d-dd15ad0e5dfc"), Name = "ea770e7b-cb0c-418b-af9d-dd15ad0e5dfc", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("228d9fdc-8719-4d81-894a-fea9ec78f5ce"), Name = "228d9fdc-8719-4d81-894a-fea9ec78f5ce", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("25ba6ae9-c917-4522-9d4d-8204c33f93bf"), Name = "25ba6ae9-c917-4522-9d4d-8204c33f93bf", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("a3552e5f-a39c-471e-bf8f-28fe901843c9"), Name = "a3552e5f-a39c-471e-bf8f-28fe901843c9", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("4df951f0-4aa3-49da-b5b8-da31d72152b8"), Name = "4df951f0-4aa3-49da-b5b8-da31d72152b8", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("8a51dc29-341c-43a2-a0c7-402e26b6b181"), Name = "8a51dc29-341c-43a2-a0c7-402e26b6b181", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("9dbdc834-69b4-4b86-9704-f5f31c1befcd"), Name = "9dbdc834-69b4-4b86-9704-f5f31c1befcd", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("c50345ce-3921-40b7-a75b-7d6b8ba9545c"), Name = "c50345ce-3921-40b7-a75b-7d6b8ba9545c", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("0af7ba55-e81b-48c7-84f5-22b988fe9fd6"), Name = "0af7ba55-e81b-48c7-84f5-22b988fe9fd6", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("7c899963-cdd6-4bb0-88fb-91d44856190a"), Name = "7c899963-cdd6-4bb0-88fb-91d44856190a", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("b2b393e0-dd0c-40e6-bbe1-a676c353da4e"), Name = "b2b393e0-dd0c-40e6-bbe1-a676c353da4e", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("999c9d1e-5796-42e1-925d-38da1e200668"), Name = "999c9d1e-5796-42e1-925d-38da1e200668", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("47a67875-3a7e-436f-b6f9-137d2b2a8def"), Name = "47a67875-3a7e-436f-b6f9-137d2b2a8def", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("bbf85cb9-7139-423d-a858-55a2a538fa07"), Name = "bbf85cb9-7139-423d-a858-55a2a538fa07", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("87f0f529-f117-4f82-943b-2662dc9c7474"), Name = "87f0f529-f117-4f82-943b-2662dc9c7474", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("58eb1479-8248-4bda-9194-6bb6071bc8f1"), Name = "58eb1479-8248-4bda-9194-6bb6071bc8f1", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("c9eaad21-bf33-4fb6-ad17-e6e7a5e5208e"), Name = "c9eaad21-bf33-4fb6-ad17-e6e7a5e5208e", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("33a911fe-0258-42e2-a248-6bb5b50ff1df"), Name = "33a911fe-0258-42e2-a248-6bb5b50ff1df", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("d5c5b607-f17d-4597-b070-bfb7dcaaa5fd"), Name = "d5c5b607-f17d-4597-b070-bfb7dcaaa5fd", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("d866039e-7579-4064-9922-35078b7ded2c"), Name = "d866039e-7579-4064-9922-35078b7ded2c", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("d8597847-e52b-425f-a933-5590f7f25cca"), Name = "d8597847-e52b-425f-a933-5590f7f25cca", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("2f45063c-bebe-42a6-be10-95f9fb6c0cce"), Name = "2f45063c-bebe-42a6-be10-95f9fb6c0cce", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("705cb556-9587-4a4d-842b-a77a595fda88"), Name = "705cb556-9587-4a4d-842b-a77a595fda88", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("13cca93a-8248-4a9c-960b-32be5acd6ed9"), Name = "13cca93a-8248-4a9c-960b-32be5acd6ed9", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("0fd0cf37-cea6-4486-86e9-83d65a322a3f"), Name = "0fd0cf37-cea6-4486-86e9-83d65a322a3f", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("a45de87d-54a2-4351-88f8-2c9ea3122b83"), Name = "a45de87d-54a2-4351-88f8-2c9ea3122b83", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("77a75635-d303-4ec3-82c3-d75be98238ff"), Name = "77a75635-d303-4ec3-82c3-d75be98238ff", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("435b3737-f6da-4a3d-a15e-19d71b16cc77"), Name = "435b3737-f6da-4a3d-a15e-19d71b16cc77", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("0a19d1b1-ddae-4ce2-82ff-b474fb724acd"), Name = "0a19d1b1-ddae-4ce2-82ff-b474fb724acd", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("8ae995f4-7a11-42d8-adbb-c41dcd3859a0"), Name = "8ae995f4-7a11-42d8-adbb-c41dcd3859a0", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("54b1f50f-d79e-4c51-9d2d-017efc6b7f91"), Name = "54b1f50f-d79e-4c51-9d2d-017efc6b7f91", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("31bc8b15-569d-4c77-915e-202e49602f3b"), Name = "31bc8b15-569d-4c77-915e-202e49602f3b", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("a1766ff2-409f-4043-9136-3a8e0fc314db"), Name = "a1766ff2-409f-4043-9136-3a8e0fc314db", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("6b012566-a7be-4dd5-80a0-d5f2a4cddb97"), Name = "6b012566-a7be-4dd5-80a0-d5f2a4cddb97", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("6b8c2042-0ab5-4586-a3ab-98e8b678d7a0"), Name = "6b8c2042-0ab5-4586-a3ab-98e8b678d7a0", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("31c02cb6-0f1f-4ce5-b57e-88638c4e8133"), Name = "31c02cb6-0f1f-4ce5-b57e-88638c4e8133", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("5d84d139-09f5-456d-a57a-3409ef9be763"), Name = "5d84d139-09f5-456d-a57a-3409ef9be763", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("d8d5c2ca-534e-40a7-b622-9112bc9fac71"), Name = "d8d5c2ca-534e-40a7-b622-9112bc9fac71", SubcontextID = "E3_5A", Conditions = new string[] { "6a5346a8-93ee-4fef-a338-29062c6bd788", "79b0d9d6-01fa-4344-b3f7-4121e11ebc0a", "87654262-17a4-4327-b098-2ec5bf063086", "aca9000a-d256-44c4-923c-c6fd171b044f",  } },
+            new CinematicObject { GUID = new Guid("ac433344-7dd3-4d4a-9203-7ba24cb27661"), Name = "ac433344-7dd3-4d4a-9203-7ba24cb27661", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("e322f4bd-0470-49c5-8159-f3e18441d036"), Name = "e322f4bd-0470-49c5-8159-f3e18441d036", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("a6c7c298-2388-408a-9932-e94a3bb2fc9b"), Name = "a6c7c298-2388-408a-9932-e94a3bb2fc9b", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("14de6b47-5c95-43d1-ae4f-c5f9440ed1b0"), Name = "14de6b47-5c95-43d1-ae4f-c5f9440ed1b0", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("6fea144d-1cb6-41e1-a802-de654b4153f6"), Name = "6fea144d-1cb6-41e1-a802-de654b4153f6", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("6ec6c92e-7028-43d3-a50d-6f64b12b2b34"), Name = "6ec6c92e-7028-43d3-a50d-6f64b12b2b34", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("1b910503-f8f9-4770-bae6-b46651e9b023"), Name = "1b910503-f8f9-4770-bae6-b46651e9b023", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("01c168a8-765f-4a3f-8ce7-2d3927d033ce"), Name = "01c168a8-765f-4a3f-8ce7-2d3927d033ce", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("67eae6a2-bdf3-4983-ba7c-835635b730ed"), Name = "67eae6a2-bdf3-4983-ba7c-835635b730ed", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("5d18c51c-5992-4a67-8477-d494225db45e"), Name = "5d18c51c-5992-4a67-8477-d494225db45e", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("4646bf73-2734-4903-8999-af509b8e376b"), Name = "4646bf73-2734-4903-8999-af509b8e376b", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("0a472542-e4d6-422d-a2c9-f045147a6436"), Name = "0a472542-e4d6-422d-a2c9-f045147a6436", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("0b54a534-e69b-400e-a285-a76eb98e6dd4"), Name = "0b54a534-e69b-400e-a285-a76eb98e6dd4", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("a1904104-f295-4d1b-8661-c9426afb3563"), Name = "a1904104-f295-4d1b-8661-c9426afb3563", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("d7f45854-07ae-4890-9ab6-2d0bac7e8bd0"), Name = "d7f45854-07ae-4890-9ab6-2d0bac7e8bd0", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("e871144e-bce6-4f78-8cc0-c741903977a9"), Name = "e871144e-bce6-4f78-8cc0-c741903977a9", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("9d7afc31-ae66-4e59-b387-cdc40e13a8fa"), Name = "9d7afc31-ae66-4e59-b387-cdc40e13a8fa", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("04872565-0de5-496d-b0ab-33d56bd87291"), Name = "04872565-0de5-496d-b0ab-33d56bd87291", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("8636e481-e271-42c8-8a1a-2d0a7d280d01"), Name = "8636e481-e271-42c8-8a1a-2d0a7d280d01", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("23037027-0869-42d5-9466-c9e61f1a593d"), Name = "23037027-0869-42d5-9466-c9e61f1a593d", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("9bc9837b-18a4-4beb-b15a-4ec0c793207e"), Name = "9bc9837b-18a4-4beb-b15a-4ec0c793207e", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("258afe8e-b2af-4437-a442-a55c160392ab"), Name = "258afe8e-b2af-4437-a442-a55c160392ab", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("3f7d9e6d-9b62-4cb2-9199-9481e4e84653"), Name = "3f7d9e6d-9b62-4cb2-9199-9481e4e84653", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("b298dd52-01b5-4896-98c8-90dec062680f"), Name = "b298dd52-01b5-4896-98c8-90dec062680f", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("d3cf1ecc-7d80-4ea3-a61f-5fc572b87ce9"), Name = "d3cf1ecc-7d80-4ea3-a61f-5fc572b87ce9", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("7bffa868-3890-44f0-b34f-61399546e76e"), Name = "7bffa868-3890-44f0-b34f-61399546e76e", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("d418af32-a77d-40c6-a4f8-df72588ba703"), Name = "d418af32-a77d-40c6-a4f8-df72588ba703", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("1b04dc5a-0a7e-4cbc-93de-b5f6ef7377f2"), Name = "1b04dc5a-0a7e-4cbc-93de-b5f6ef7377f2", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("8b02f63c-0482-437d-a8ae-81e490abe4a7"), Name = "8b02f63c-0482-437d-a8ae-81e490abe4a7", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("31b827ab-aebe-431d-8306-7482f094776c"), Name = "31b827ab-aebe-431d-8306-7482f094776c", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("9129780e-4dcb-4511-9c86-e8b2918cfff6"), Name = "9129780e-4dcb-4511-9c86-e8b2918cfff6", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("4d5a4070-abae-4ec1-b7e5-a5193b4ec62e"), Name = "4d5a4070-abae-4ec1-b7e5-a5193b4ec62e", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("e24e5507-6313-4a5a-80ef-38c3b7c5cf02"), Name = "e24e5507-6313-4a5a-80ef-38c3b7c5cf02", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("0325b5a4-7c18-488b-b9ec-78612294811b"), Name = "0325b5a4-7c18-488b-b9ec-78612294811b", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("7be7fd9f-5d4b-48b7-945e-cd9797f542b7"), Name = "7be7fd9f-5d4b-48b7-945e-cd9797f542b7", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("4767248c-f360-4e94-aaf5-e86ecc312336"), Name = "4767248c-f360-4e94-aaf5-e86ecc312336", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("459d28c6-faae-4bb2-b887-8fc1c6086648"), Name = "459d28c6-faae-4bb2-b887-8fc1c6086648", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("d8c69e41-6154-40f1-839b-37c7ca6c3e0c"), Name = "d8c69e41-6154-40f1-839b-37c7ca6c3e0c", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("91b43249-e24f-4573-bc33-31108062e607"), Name = "91b43249-e24f-4573-bc33-31108062e607", SubcontextID = "E3_5A", Conditions = new string[] { "01beb425-162b-4d25-9edc-f7189325d13f", "c3361d85-5e72-4bfd-acc9-8d82132ee4da",  } },
+            new CinematicObject { GUID = new Guid("59eea48d-31c1-47cb-aac8-eb33aac962e1"), Name = "59eea48d-31c1-47cb-aac8-eb33aac962e1", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("49320f18-d2e7-4695-b053-b9d34de8982a"), Name = "49320f18-d2e7-4695-b053-b9d34de8982a", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("0951bf65-1552-4aca-b909-53566e91f7c8"), Name = "0951bf65-1552-4aca-b909-53566e91f7c8", SubcontextID = "E3_5A", Conditions = new string[] { "ce701591-9a1b-438a-88aa-9b78c812cc07", "f8a5015f-5074-43aa-ab7e-9d48ba3fdb24",  } },
+            new CinematicObject { GUID = new Guid("c631cab0-1ac0-42ae-bd17-f83f8a7d1010"), Name = "c631cab0-1ac0-42ae-bd17-f83f8a7d1010", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("ea0e07ef-f708-42b2-bf92-2d74aa4061e6"), Name = "ea0e07ef-f708-42b2-bf92-2d74aa4061e6", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("ac3f44b1-9297-4681-bb34-3977f21594ac"), Name = "ac3f44b1-9297-4681-bb34-3977f21594ac", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("02a80a84-603b-48d0-8840-758c656f4edb"), Name = "02a80a84-603b-48d0-8840-758c656f4edb", SubcontextID = "E3_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("32754a95-cd46-4eea-9587-e50a71d6535d"), Name = "32754a95-cd46-4eea-9587-e50a71d6535d", SubcontextID = "E3_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("0278beb6-d809-4a60-bc30-1a117d6672c0"), Name = "0278beb6-d809-4a60-bc30-1a117d6672c0", SubcontextID = "E3_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("e4cbd36d-d295-43e4-a3ca-89a7413dda7a"), Name = "e4cbd36d-d295-43e4-a3ca-89a7413dda7a", SubcontextID = "E3_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("a89b1c4b-25d1-463e-be0b-6075f99e48e6"), Name = "a89b1c4b-25d1-463e-be0b-6075f99e48e6", SubcontextID = "E3_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("b3331c98-e894-4846-8299-998cd8eccdfb"), Name = "b3331c98-e894-4846-8299-998cd8eccdfb", SubcontextID = "E3_7A", Conditions = new string[] { "35d24321-5e0e-48c6-90c2-0efb806d60f9", "3cc630bf-2dee-4372-94fb-f277a8451a60", "596b21d7-19d3-4eac-a79b-a439c4f9233e", "a034ea29-2fe0-4eac-bccd-f61f876cb2c2", "a66ebad9-d3cd-4d6b-98b0-dc32476ee37b", "c2bbfdb2-eff0-4894-b3a6-8a3f0b84e3d3",  } },
+            new CinematicObject { GUID = new Guid("d8e4ed74-22fd-48a8-a852-3daf696758bc"), Name = "d8e4ed74-22fd-48a8-a852-3daf696758bc", SubcontextID = "E3_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("ee6010d0-7317-4c34-a713-a8f89884e694"), Name = "ee6010d0-7317-4c34-a713-a8f89884e694", SubcontextID = "E3_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("4c084528-49aa-4067-9c7f-c4c1c5a583bb"), Name = "4c084528-49aa-4067-9c7f-c4c1c5a583bb", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("242cebc4-fb5c-488b-9ceb-c34bb26f4f18"), Name = "242cebc4-fb5c-488b-9ceb-c34bb26f4f18", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("8cc8e532-ea8b-4608-b26f-b7cbdfafc29f"), Name = "8cc8e532-ea8b-4608-b26f-b7cbdfafc29f", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("dcec3f0c-8dfe-4c3e-addc-483fda3768cf"), Name = "dcec3f0c-8dfe-4c3e-addc-483fda3768cf", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("46070fe7-745d-41aa-8d14-1bb99caab9a7"), Name = "46070fe7-745d-41aa-8d14-1bb99caab9a7", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("7e77e6bd-c022-4346-bcb2-f2b2b934e4a4"), Name = "7e77e6bd-c022-4346-bcb2-f2b2b934e4a4", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("abc77192-e401-4f2f-bb79-f8f2df9813ca"), Name = "abc77192-e401-4f2f-bb79-f8f2df9813ca", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("5b7132ed-c60a-4a42-810a-aa862e1fed28"), Name = "5b7132ed-c60a-4a42-810a-aa862e1fed28", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("e473b36a-2556-4704-933e-7311a1ff6877"), Name = "e473b36a-2556-4704-933e-7311a1ff6877", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("a53e1a0c-dbe0-4a05-a770-14c0b5a903ac"), Name = "a53e1a0c-dbe0-4a05-a770-14c0b5a903ac", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("85e13245-9e4c-4ae7-bfd0-931afceca5e0"), Name = "85e13245-9e4c-4ae7-bfd0-931afceca5e0", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("69dfd516-461c-4036-a9f0-3b607c9df636"), Name = "69dfd516-461c-4036-a9f0-3b607c9df636", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("9e9ee271-cd0a-4ea8-beea-0566b44aafa0"), Name = "9e9ee271-cd0a-4ea8-beea-0566b44aafa0", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("9022b967-1e46-49b1-9bdd-82b7d06aaa4b"), Name = "9022b967-1e46-49b1-9bdd-82b7d06aaa4b", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("1c7a106e-da9d-44ab-a8c6-d753ed42530c"), Name = "1c7a106e-da9d-44ab-a8c6-d753ed42530c", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("870315cc-668e-445f-b3e0-fccd80587a09"), Name = "870315cc-668e-445f-b3e0-fccd80587a09", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("c36ab1e4-e0fc-45ff-bd51-12ec961c1c21"), Name = "c36ab1e4-e0fc-45ff-bd51-12ec961c1c21", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("daed6682-5828-41cf-97a9-c5bad600dd56"), Name = "daed6682-5828-41cf-97a9-c5bad600dd56", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("5742de82-055b-4d67-9d15-59c2b0632b73"), Name = "5742de82-055b-4d67-9d15-59c2b0632b73", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("d7e0717e-8fb0-442c-b5dd-8ef8714ee139"), Name = "d7e0717e-8fb0-442c-b5dd-8ef8714ee139", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("e1fe5aa1-f286-452e-9d10-f3dba19a4ff3"), Name = "e1fe5aa1-f286-452e-9d10-f3dba19a4ff3", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("a23193a6-950a-451d-9b71-ba333bef21f8"), Name = "a23193a6-950a-451d-9b71-ba333bef21f8", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("6a1f225a-1dbd-4618-9104-9e5fcc62e066"), Name = "6a1f225a-1dbd-4618-9104-9e5fcc62e066", SubcontextID = "E3_8A", Conditions = new string[] { "c4ab80bf-93eb-4428-af0b-1a2ec129f085",  } },
+            new CinematicObject { GUID = new Guid("936505d3-c088-4ea7-ac44-cd94dd031242"), Name = "936505d3-c088-4ea7-ac44-cd94dd031242", SubcontextID = "E3_8A", Conditions = new string[] { "8585e23c-7023-4534-8961-c7d02ea08faf", "99cb5721-fe0c-4e9e-82a4-2df21cf5908b", "c4ab80bf-93eb-4428-af0b-1a2ec129f085",  } },
+            new CinematicObject { GUID = new Guid("6d9c5edc-12d8-49ff-a9a8-29ec6255e2fb"), Name = "6d9c5edc-12d8-49ff-a9a8-29ec6255e2fb", SubcontextID = "E3_8A", Conditions = new string[] { "99cb5721-fe0c-4e9e-82a4-2df21cf5908b",  } },
+            new CinematicObject { GUID = new Guid("795455b8-31b3-46f5-9615-5eb3e9666176"), Name = "795455b8-31b3-46f5-9615-5eb3e9666176", SubcontextID = "E3_8A", Conditions = new string[] { "99cb5721-fe0c-4e9e-82a4-2df21cf5908b", "c4ab80bf-93eb-4428-af0b-1a2ec129f085",  } },
+            new CinematicObject { GUID = new Guid("9a8109ed-02ad-42c1-9c43-459d56af2ae6"), Name = "9a8109ed-02ad-42c1-9c43-459d56af2ae6", SubcontextID = "E3_8A", Conditions = new string[] { "8585e23c-7023-4534-8961-c7d02ea08faf", "99cb5721-fe0c-4e9e-82a4-2df21cf5908b", "a3b80cd7-3d57-4c96-a46f-58bf00b258b2", "c4ab80bf-93eb-4428-af0b-1a2ec129f085",  } },
+            new CinematicObject { GUID = new Guid("9233ce06-ed74-4026-88b1-77af9642fa64"), Name = "9233ce06-ed74-4026-88b1-77af9642fa64", SubcontextID = "E3_8A", Conditions = new string[] { "99cb5721-fe0c-4e9e-82a4-2df21cf5908b", "c4ab80bf-93eb-4428-af0b-1a2ec129f085",  } },
+            new CinematicObject { GUID = new Guid("cf29d9aa-2820-4bd1-b7e7-bb612ff5b98f"), Name = "cf29d9aa-2820-4bd1-b7e7-bb612ff5b98f", SubcontextID = "E3_8A", Conditions = new string[] { "99cb5721-fe0c-4e9e-82a4-2df21cf5908b", "c4ab80bf-93eb-4428-af0b-1a2ec129f085",  } },
+            new CinematicObject { GUID = new Guid("e9b67f51-3625-4d5a-9019-4ebc85c7ca41"), Name = "e9b67f51-3625-4d5a-9019-4ebc85c7ca41", SubcontextID = "E3_8A", Conditions = new string[] { "99cb5721-fe0c-4e9e-82a4-2df21cf5908b",  } },
+            new CinematicObject { GUID = new Guid("bc4f1b7a-c596-4685-95d2-8c54f55afbaf"), Name = "bc4f1b7a-c596-4685-95d2-8c54f55afbaf", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("fa90ecda-6295-462d-b14b-0aa1fa86ff43"), Name = "fa90ecda-6295-462d-b14b-0aa1fa86ff43", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("79bd3a39-bda3-454a-a2c7-9b67d9d09d49"), Name = "79bd3a39-bda3-454a-a2c7-9b67d9d09d49", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("23232af1-79d5-4ece-a175-f3cd97c4a475"), Name = "23232af1-79d5-4ece-a175-f3cd97c4a475", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("00eaa733-8d6d-498c-8f34-9a71d8430a9f"), Name = "00eaa733-8d6d-498c-8f34-9a71d8430a9f", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("581f767c-fa9f-434a-b255-0e877ae310b2"), Name = "581f767c-fa9f-434a-b255-0e877ae310b2", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("2a3449a3-5123-4cc4-acf4-a73786d18123"), Name = "2a3449a3-5123-4cc4-acf4-a73786d18123", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("26981f59-95a5-40fe-9c01-6d2047f5aa07"), Name = "26981f59-95a5-40fe-9c01-6d2047f5aa07", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("abbd5c92-1e4f-4828-977c-85b2a72d41b3"), Name = "abbd5c92-1e4f-4828-977c-85b2a72d41b3", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("8e23df32-f380-4b87-ae58-d4ab0b7fb0fa"), Name = "8e23df32-f380-4b87-ae58-d4ab0b7fb0fa", SubcontextID = "E3_8A", Conditions = new string[] { "04c6131b-2909-42c4-a71e-5f5198d626f8", "473f37dc-75f7-457a-8651-9318f31af257", "a53ca553-b8c5-4106-9faa-9169b82c7465", "affa2575-e26d-437b-af65-e6b529f8b575", "e7456862-df01-4e67-887a-aa30e8375f6d", "ec809254-6e74-4a2e-8ccb-da39dfa50366",  } },
+            new CinematicObject { GUID = new Guid("8b8b61f7-fa2b-4463-979a-a0be9e612dc5"), Name = "8b8b61f7-fa2b-4463-979a-a0be9e612dc5", SubcontextID = "E3_8A", Conditions = new string[] { "04c6131b-2909-42c4-a71e-5f5198d626f8", "473f37dc-75f7-457a-8651-9318f31af257", "a53ca553-b8c5-4106-9faa-9169b82c7465", "affa2575-e26d-437b-af65-e6b529f8b575", "e7456862-df01-4e67-887a-aa30e8375f6d", "ec809254-6e74-4a2e-8ccb-da39dfa50366",  } },
+            new CinematicObject { GUID = new Guid("886ad66d-5e6f-4d00-ac36-c803e47e78c0"), Name = "886ad66d-5e6f-4d00-ac36-c803e47e78c0", SubcontextID = "E3_8A", Conditions = new string[] { "04c6131b-2909-42c4-a71e-5f5198d626f8", "473f37dc-75f7-457a-8651-9318f31af257", "a53ca553-b8c5-4106-9faa-9169b82c7465", "affa2575-e26d-437b-af65-e6b529f8b575", "e7456862-df01-4e67-887a-aa30e8375f6d", "ec809254-6e74-4a2e-8ccb-da39dfa50366",  } },
+            new CinematicObject { GUID = new Guid("55bdd4ed-cd5a-4054-aeac-18d0516e6863"), Name = "55bdd4ed-cd5a-4054-aeac-18d0516e6863", SubcontextID = "E3_8A", Conditions = new string[] { "04c6131b-2909-42c4-a71e-5f5198d626f8", "473f37dc-75f7-457a-8651-9318f31af257", "a53ca553-b8c5-4106-9faa-9169b82c7465", "affa2575-e26d-437b-af65-e6b529f8b575", "cf28fbbf-f1a5-4d70-8968-0417d4e6888d", "e543fb6e-f63c-4fba-9ce5-a79e32e496ed", "e7456862-df01-4e67-887a-aa30e8375f6d", "ec809254-6e74-4a2e-8ccb-da39dfa50366",  } },
+            new CinematicObject { GUID = new Guid("5c57fcb5-abd1-4c5e-8bad-69b8252ebb66"), Name = "5c57fcb5-abd1-4c5e-8bad-69b8252ebb66", SubcontextID = "E3_8A", Conditions = new string[] { "04c6131b-2909-42c4-a71e-5f5198d626f8", "473f37dc-75f7-457a-8651-9318f31af257", "a53ca553-b8c5-4106-9faa-9169b82c7465", "affa2575-e26d-437b-af65-e6b529f8b575", "e7456862-df01-4e67-887a-aa30e8375f6d", "ec809254-6e74-4a2e-8ccb-da39dfa50366",  } },
+            new CinematicObject { GUID = new Guid("758f80df-495c-4024-a031-e1fa63a13108"), Name = "758f80df-495c-4024-a031-e1fa63a13108", SubcontextID = "E3_8A", Conditions = new string[] { "04c6131b-2909-42c4-a71e-5f5198d626f8", "473f37dc-75f7-457a-8651-9318f31af257", "a53ca553-b8c5-4106-9faa-9169b82c7465", "affa2575-e26d-437b-af65-e6b529f8b575", "e7456862-df01-4e67-887a-aa30e8375f6d", "ec809254-6e74-4a2e-8ccb-da39dfa50366",  } },
+            new CinematicObject { GUID = new Guid("027a3dc9-e5b7-4250-b143-d175c677cd9e"), Name = "027a3dc9-e5b7-4250-b143-d175c677cd9e", SubcontextID = "E3_8A", Conditions = new string[] { "04c6131b-2909-42c4-a71e-5f5198d626f8", "473f37dc-75f7-457a-8651-9318f31af257", "a53ca553-b8c5-4106-9faa-9169b82c7465", "affa2575-e26d-437b-af65-e6b529f8b575", "e7456862-df01-4e67-887a-aa30e8375f6d", "ec809254-6e74-4a2e-8ccb-da39dfa50366",  } },
+            new CinematicObject { GUID = new Guid("aafa10fd-8304-4aa0-9b9a-47a9662c82ba"), Name = "aafa10fd-8304-4aa0-9b9a-47a9662c82ba", SubcontextID = "E3_8A", Conditions = new string[] { "04c6131b-2909-42c4-a71e-5f5198d626f8", "473f37dc-75f7-457a-8651-9318f31af257", "a53ca553-b8c5-4106-9faa-9169b82c7465", "affa2575-e26d-437b-af65-e6b529f8b575", "e7456862-df01-4e67-887a-aa30e8375f6d", "ec809254-6e74-4a2e-8ccb-da39dfa50366",  } },
+            new CinematicObject { GUID = new Guid("ded4390a-2aa5-4265-a9b9-31844c16fd28"), Name = "ded4390a-2aa5-4265-a9b9-31844c16fd28", SubcontextID = "E3_8A", Conditions = new string[] { "04c6131b-2909-42c4-a71e-5f5198d626f8", "473f37dc-75f7-457a-8651-9318f31af257", "a53ca553-b8c5-4106-9faa-9169b82c7465", "affa2575-e26d-437b-af65-e6b529f8b575", "e7456862-df01-4e67-887a-aa30e8375f6d", "ec809254-6e74-4a2e-8ccb-da39dfa50366",  } },
+            new CinematicObject { GUID = new Guid("777c31a3-5009-4cf0-b6da-c5da13382320"), Name = "777c31a3-5009-4cf0-b6da-c5da13382320", SubcontextID = "E3_8A", Conditions = new string[] { "04c6131b-2909-42c4-a71e-5f5198d626f8", "473f37dc-75f7-457a-8651-9318f31af257", "a53ca553-b8c5-4106-9faa-9169b82c7465", "affa2575-e26d-437b-af65-e6b529f8b575", "e7456862-df01-4e67-887a-aa30e8375f6d", "ec809254-6e74-4a2e-8ccb-da39dfa50366",  } },
+            new CinematicObject { GUID = new Guid("96b14c31-e716-4a38-8c91-de0096fcc2e4"), Name = "96b14c31-e716-4a38-8c91-de0096fcc2e4", SubcontextID = "E3_8A", Conditions = new string[] { "04c6131b-2909-42c4-a71e-5f5198d626f8", "473f37dc-75f7-457a-8651-9318f31af257", "a53ca553-b8c5-4106-9faa-9169b82c7465", "affa2575-e26d-437b-af65-e6b529f8b575", "e7456862-df01-4e67-887a-aa30e8375f6d", "ec809254-6e74-4a2e-8ccb-da39dfa50366",  } },
+            new CinematicObject { GUID = new Guid("3b4764ce-eddc-4fc5-82af-fb3234252549"), Name = "3b4764ce-eddc-4fc5-82af-fb3234252549", SubcontextID = "E3_8A", Conditions = new string[] { "04c6131b-2909-42c4-a71e-5f5198d626f8", "473f37dc-75f7-457a-8651-9318f31af257", "a53ca553-b8c5-4106-9faa-9169b82c7465", "affa2575-e26d-437b-af65-e6b529f8b575", "e7456862-df01-4e67-887a-aa30e8375f6d", "ec809254-6e74-4a2e-8ccb-da39dfa50366",  } },
+            new CinematicObject { GUID = new Guid("06cc0159-7a7a-4ec1-a2f4-e0e06a39cd0b"), Name = "06cc0159-7a7a-4ec1-a2f4-e0e06a39cd0b", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("4441bab1-7fd5-40bf-8de1-1b5588c75135"), Name = "4441bab1-7fd5-40bf-8de1-1b5588c75135", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("7a7d968c-21a5-452b-996a-d73d23dd7edf"), Name = "7a7d968c-21a5-452b-996a-d73d23dd7edf", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("0602b09e-a77f-41d8-8a90-1395338fbf1d"), Name = "0602b09e-a77f-41d8-8a90-1395338fbf1d", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("06f2c85c-8fdd-40db-8a75-f05e00bc9b37"), Name = "06f2c85c-8fdd-40db-8a75-f05e00bc9b37", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("f0389848-2dfe-4108-8889-8678627b1cd6"), Name = "f0389848-2dfe-4108-8889-8678627b1cd6", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("28aafacb-3471-4008-a811-12bc19bc9db4"), Name = "28aafacb-3471-4008-a811-12bc19bc9db4", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("c06772e3-00c3-4575-be12-8c3ee7c02880"), Name = "c06772e3-00c3-4575-be12-8c3ee7c02880", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("a5cc346f-997a-42c1-ae66-331969231e25"), Name = "a5cc346f-997a-42c1-ae66-331969231e25", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("fd5097fd-ec52-4d3c-a14a-4d4549f93ee6"), Name = "fd5097fd-ec52-4d3c-a14a-4d4549f93ee6", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("dafb5dfa-d7ee-4ffb-bbd8-f5b4711d1fb0"), Name = "dafb5dfa-d7ee-4ffb-bbd8-f5b4711d1fb0", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("e7f048b3-193b-4e49-b629-7dc6955a498c"), Name = "e7f048b3-193b-4e49-b629-7dc6955a498c", SubcontextID = "E3_8A", Conditions = new string[] { "835dc5f1-3e0a-4a79-bf3e-b8fe868623f9", "c3663a9a-5fe3-40d1-b33c-f8266d73340f",  } },
+            new CinematicObject { GUID = new Guid("3e621e87-1f8a-42cf-bf4c-d2748e6b9c1a"), Name = "3e621e87-1f8a-42cf-bf4c-d2748e6b9c1a", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("a66e4a2b-ee88-460c-bd74-b6e88ec4b485"), Name = "a66e4a2b-ee88-460c-bd74-b6e88ec4b485", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("b9b3873d-1273-4a01-adb3-c5a97b2d33f0"), Name = "b9b3873d-1273-4a01-adb3-c5a97b2d33f0", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("3effb1ef-692b-4373-a55a-16e6e823e09b"), Name = "3effb1ef-692b-4373-a55a-16e6e823e09b", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("c4b56a72-8654-433e-b368-b8d87695d180"), Name = "c4b56a72-8654-433e-b368-b8d87695d180", SubcontextID = "E3_8A", Conditions = new string[] { "01726780-7430-4782-ba08-6766a8c468d0", "2f60b7c8-c9c3-4fd2-843d-d2b58d98b0f9", "579ddd90-f5cd-4536-a17c-c760713c7b90", "7fa62ae4-c662-42ad-b995-306ef6233067", "ed5ce69a-a039-4aa1-84c4-c4298eee7ad8",  } },
+            new CinematicObject { GUID = new Guid("9dfcbcd7-eb27-4850-b9ec-c2aeb28a834e"), Name = "9dfcbcd7-eb27-4850-b9ec-c2aeb28a834e", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("78fd33f9-c628-4a27-b914-ff6e5892a42d"), Name = "78fd33f9-c628-4a27-b914-ff6e5892a42d", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("b0ab2ff0-c67f-446c-ad55-d63113d5b2ef"), Name = "b0ab2ff0-c67f-446c-ad55-d63113d5b2ef", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("1f793475-1ede-471f-925c-f608debaf2dd"), Name = "1f793475-1ede-471f-925c-f608debaf2dd", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("b7b8f5db-b547-439e-95e7-73c73e0f18f9"), Name = "b7b8f5db-b547-439e-95e7-73c73e0f18f9", SubcontextID = "E3_8A", Conditions = new string[] { "00437982-360a-429a-a7a3-ee64276f8187", "64dc3715-aaea-46cd-8283-2596db9b05c3", "83ebd9ed-6528-4f01-998d-ace0e94f92ae",  } },
+            new CinematicObject { GUID = new Guid("fc5e7f2a-5b12-4a21-871c-29d3a604661f"), Name = "fc5e7f2a-5b12-4a21-871c-29d3a604661f", SubcontextID = "E3_8A", Conditions = new string[] { "a9d48155-1108-468e-9067-dcec140f157d", "d19ba7be-4f84-48b3-a2ef-7b30900f82f6", "f849926f-6a18-4c6d-a5bd-7ebccf84f5ef",  } },
+            new CinematicObject { GUID = new Guid("f788713a-7915-446b-ad3e-f07760bb02ba"), Name = "f788713a-7915-446b-ad3e-f07760bb02ba", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("f9c32416-8f09-425f-b263-5528d53fd2ab"), Name = "f9c32416-8f09-425f-b263-5528d53fd2ab", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("ba961529-9532-4dd8-8443-89058133528d"), Name = "ba961529-9532-4dd8-8443-89058133528d", SubcontextID = "E3_8A", Conditions = new string[] { "60ba5a86-57c7-4b2f-9964-973adb62921d", "74e7002d-4eea-41ce-b60a-525fe59944df", "96761662-a251-4b5e-ae34-b65eb7f4a84e",  } },
+            new CinematicObject { GUID = new Guid("1eddb444-e4cd-4f24-86b2-7029d87cd876"), Name = "1eddb444-e4cd-4f24-86b2-7029d87cd876", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("994a5ef9-9c90-4e37-96b1-f2fd90a4fc5b"), Name = "994a5ef9-9c90-4e37-96b1-f2fd90a4fc5b", SubcontextID = "E3_8A", Conditions = new string[] { "5ae7cdda-79fd-454f-b47b-434c89f5637f", "a9b0db59-a022-4b39-a0bb-59365a222478", "d2811cc2-8cfb-402a-b343-d46bd23c580b",  } },
+            new CinematicObject { GUID = new Guid("3009c68c-da07-4030-91f1-a6c8dedc7189"), Name = "3009c68c-da07-4030-91f1-a6c8dedc7189", SubcontextID = "E3_8A", Conditions = new string[] { "1ed6101a-9d71-490d-847d-071843797055", "3ab74840-c913-4f02-a11d-0ccfb6342e23", "efe6e448-5602-4131-851d-b221b935d5d3",  } },
+            new CinematicObject { GUID = new Guid("0d4ac759-fd64-406a-bbbf-3c51751043f1"), Name = "0d4ac759-fd64-406a-bbbf-3c51751043f1", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("567b0b60-7374-4812-8cde-213782694929"), Name = "567b0b60-7374-4812-8cde-213782694929", SubcontextID = "E3_8A", Conditions = new string[] { "4c709b1c-987f-4b31-9bab-5423a378bfe1", "64129eac-d7d5-49b7-8f80-c0c2287f00dc",  } },
+            new CinematicObject { GUID = new Guid("51abee09-c904-443d-9b89-e8a952d1d928"), Name = "51abee09-c904-443d-9b89-e8a952d1d928", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("95e4d6e0-8891-41b6-9c49-59119b89bcd9"), Name = "95e4d6e0-8891-41b6-9c49-59119b89bcd9", SubcontextID = "E3_10A", Conditions = new string[] { "12294121-4de0-43c9-91d2-fb4932fe6282", "542c2c1e-5ae5-452d-8239-d1c39ab1b4b0", "a2b40336-9b59-40b3-b2cf-0dce5b8a348c", "dab10e30-50da-4eef-b7cb-a5d5645be69d",  } },
+            new CinematicObject { GUID = new Guid("2f18bdd8-d6dc-421e-a72b-e4bfee2b14b6"), Name = "2f18bdd8-d6dc-421e-a72b-e4bfee2b14b6", SubcontextID = "E3_10A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("43b6134e-40d0-4a3e-8c76-0def0bf276b7"), Name = "43b6134e-40d0-4a3e-8c76-0def0bf276b7", SubcontextID = "E3_10A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("6709e9cf-d426-45df-9e8b-976e79587143"), Name = "6709e9cf-d426-45df-9e8b-976e79587143", SubcontextID = "E3_10A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("87940ad2-3dfb-4cc6-b1e7-041b27267aba"), Name = "87940ad2-3dfb-4cc6-b1e7-041b27267aba", SubcontextID = "E3_10A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("c329f536-641b-4897-9192-efd747f27d28"), Name = "c329f536-641b-4897-9192-efd747f27d28", SubcontextID = "E3_10A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("4d20e47c-ef6c-4293-8910-da74414623ad"), Name = "4d20e47c-ef6c-4293-8910-da74414623ad", SubcontextID = "E3_10A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("791f596f-0681-41cc-b64c-833efdf62ce6"), Name = "791f596f-0681-41cc-b64c-833efdf62ce6", SubcontextID = "E3_10A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("8840b210-0e99-4ab6-b0c3-0f9acf2e8e58"), Name = "8840b210-0e99-4ab6-b0c3-0f9acf2e8e58", SubcontextID = "E3_10A", Conditions = new string[] { "10cab44c-41e6-4692-b1f3-d591cb582275",  } },
+            new CinematicObject { GUID = new Guid("a84f5e96-54d3-4b33-93d9-576b9e19752d"), Name = "a84f5e96-54d3-4b33-93d9-576b9e19752d", SubcontextID = "E3_10A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("2afa6b27-4a4a-4311-a1ed-878dcb3c1336"), Name = "2afa6b27-4a4a-4311-a1ed-878dcb3c1336", SubcontextID = "E3_10A", Conditions = new string[] { "85b4eb05-1fc3-4241-b1d2-5492b9bd56ca", "f368ec3b-fd7b-4567-9307-7298cc44f052",  } },
+            new CinematicObject { GUID = new Guid("edb0d6e3-89bb-4840-82a5-c3655cfb4cb9"), Name = "edb0d6e3-89bb-4840-82a5-c3655cfb4cb9", SubcontextID = "E3_10A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("3521709e-5fb8-4e85-80b7-cb1a4d7c306b"), Name = "3521709e-5fb8-4e85-80b7-cb1a4d7c306b", SubcontextID = "E3_10A", Conditions = new string[] { "51e3da59-82a0-46c7-a90f-2d46f46b0955", "b064e249-d090-4f62-80f5-ec277fa5410e",  } },
+            new CinematicObject { GUID = new Guid("dc5af344-1ee1-461e-8481-8bff9daec25d"), Name = "dc5af344-1ee1-461e-8481-8bff9daec25d", SubcontextID = "E3_10A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("b680fd95-c1c5-4604-b3f0-c5a3e0789230"), Name = "b680fd95-c1c5-4604-b3f0-c5a3e0789230", SubcontextID = "E3_10A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("1caf8188-67cc-4cbe-a968-4518c9e02b15"), Name = "1caf8188-67cc-4cbe-a968-4518c9e02b15", SubcontextID = "E3_10A", Conditions = new string[] { "906f48ad-05fc-48cb-85a4-c5d46ee5e93b", "a54efdb0-c79a-4fa2-85a8-c27eaf2158fb",  } },
+            new CinematicObject { GUID = new Guid("daa8f89b-211e-41a5-8e4f-a371ec1ef7e9"), Name = "daa8f89b-211e-41a5-8e4f-a371ec1ef7e9", SubcontextID = "E3_10A", Conditions = new string[] { "f541b98a-3258-48be-abe3-8336f30dc98b",  } },
+            new CinematicObject { GUID = new Guid("ff9881cd-b499-47eb-ac79-b7f3b18e1378"), Name = "ff9881cd-b499-47eb-ac79-b7f3b18e1378", SubcontextID = "E3_10A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("4d02d25a-d851-45de-811b-53a4d50d05d0"), Name = "4d02d25a-d851-45de-811b-53a4d50d05d0", SubcontextID = "E3_10A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("32c283af-3542-4066-a81e-28523438d8dd"), Name = "32c283af-3542-4066-a81e-28523438d8dd", SubcontextID = "E3_10A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("dac2e161-4acc-4797-9123-b62f94e869c7"), Name = "dac2e161-4acc-4797-9123-b62f94e869c7", SubcontextID = "E3_10A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("c8c08d05-b818-4556-b12c-ee177b1b4a20"), Name = "c8c08d05-b818-4556-b12c-ee177b1b4a20", SubcontextID = "E3_10A", Conditions = new string[] { "1278a03d-fa7b-415b-8d33-0a4fe9e78db7", "f24b46b0-8c44-4f70-b0f5-6f2976a0b470",  } },
+            new CinematicObject { GUID = new Guid("844d11d7-a61f-4e8e-8ab4-996ec164c7cf"), Name = "844d11d7-a61f-4e8e-8ab4-996ec164c7cf", SubcontextID = "E3_10A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("684506e9-2bf2-470e-a8b2-cfaa43240ac8"), Name = "684506e9-2bf2-470e-a8b2-cfaa43240ac8", SubcontextID = "E3_10A", Conditions = new string[] { "b7e7ad4b-9939-4cbe-a676-58433dbe8e68",  } },
+            new CinematicObject { GUID = new Guid("d176d1e2-28b4-400f-ba17-294037b2363c"), Name = "d176d1e2-28b4-400f-ba17-294037b2363c", SubcontextID = "E3_10A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("c2e4be19-bfe1-47ea-b647-b92efe06c7f9"), Name = "c2e4be19-bfe1-47ea-b647-b92efe06c7f9", SubcontextID = "E3_10A", Conditions = new string[] { "0417eb74-a726-46b8-a2cf-b1bc817c7f91", "4037b708-aa9b-45eb-bf15-92de700ac104", "5307b4b7-272b-46cb-8747-cabed8d32570", "648ed4b1-13f6-4bf7-924f-24929acf5937", "7dfdce66-6c49-4f5c-b1b2-d466614fb4a3", "8a75a36a-284b-4e76-a7c2-f7bb99e1ac46",  } },
+            new CinematicObject { GUID = new Guid("3d648864-5f1d-46d2-9b22-8e0cd99af9e0"), Name = "3d648864-5f1d-46d2-9b22-8e0cd99af9e0", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("a2a13e17-67eb-4ef4-ae41-7d8876491f9d"), Name = "a2a13e17-67eb-4ef4-ae41-7d8876491f9d", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("4ab313e8-425b-42f1-bf68-f9a61de94ff0"), Name = "4ab313e8-425b-42f1-bf68-f9a61de94ff0", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("ccff091e-7512-4a8e-b4ec-62cb6e78ee19"), Name = "ccff091e-7512-4a8e-b4ec-62cb6e78ee19", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("59d394ac-c69f-4b0f-98f9-7f00e2f502d3"), Name = "59d394ac-c69f-4b0f-98f9-7f00e2f502d3", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("4c0410f1-84f1-4a28-ba2c-3131184bb755"), Name = "4c0410f1-84f1-4a28-ba2c-3131184bb755", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("056fd5be-86a6-4b67-b0ba-17dceb987264"), Name = "056fd5be-86a6-4b67-b0ba-17dceb987264", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("fcb9a6b1-80d5-4820-8ce7-d6bc440d8c9e"), Name = "fcb9a6b1-80d5-4820-8ce7-d6bc440d8c9e", SubcontextID = "E4_1A", Conditions = new string[] { "15bb91c3-33d5-4bf5-903d-386b935a5af8", "6d39467c-b6eb-4bfd-a6df-7956ee8da3f9",  } },
+            new CinematicObject { GUID = new Guid("3aa3e3f6-d421-41fa-b4e3-e4758d51ee86"), Name = "3aa3e3f6-d421-41fa-b4e3-e4758d51ee86", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("7044ece8-3081-4fad-b685-3ea049cc04d8"), Name = "7044ece8-3081-4fad-b685-3ea049cc04d8", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("29a24aa5-5357-4872-9f5b-1c373a1835c1"), Name = "29a24aa5-5357-4872-9f5b-1c373a1835c1", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("03e788a7-6552-4fa8-b645-a85c73c4ea51"), Name = "03e788a7-6552-4fa8-b645-a85c73c4ea51", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("8bae5ed0-5ec3-419e-bb0d-7e2de2e73299"), Name = "8bae5ed0-5ec3-419e-bb0d-7e2de2e73299", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("7847d9a7-bba4-4217-8afe-a2d429903117"), Name = "7847d9a7-bba4-4217-8afe-a2d429903117", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("23a3f770-7925-4005-8458-87e545280157"), Name = "23a3f770-7925-4005-8458-87e545280157", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("3501bd8e-9c4f-4ca9-aa26-f220608b9690"), Name = "3501bd8e-9c4f-4ca9-aa26-f220608b9690", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("6c56413a-a188-4198-82d3-7df6e0368326"), Name = "6c56413a-a188-4198-82d3-7df6e0368326", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("b7cf8640-56e3-456a-be03-e4f47514397a"), Name = "b7cf8640-56e3-456a-be03-e4f47514397a", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("2db59c7d-1b9c-48ee-a460-0e23b0572a87"), Name = "2db59c7d-1b9c-48ee-a460-0e23b0572a87", SubcontextID = "E4_1A", Conditions = new string[] { "4f471bac-9097-40d5-95ba-0f36d9049f1b", "8c31edef-bc87-406e-839e-dfed7a90afd4", "c1e2bbd9-ab70-4382-a805-9404d57202e4",  } },
+            new CinematicObject { GUID = new Guid("5310785f-7207-478a-aad0-79462d1d808a"), Name = "5310785f-7207-478a-aad0-79462d1d808a", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("d43735bc-2d37-417c-8e6f-cf4138300eb6"), Name = "d43735bc-2d37-417c-8e6f-cf4138300eb6", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("f4167f4b-80e6-471d-bdef-3b72b2d32a29"), Name = "f4167f4b-80e6-471d-bdef-3b72b2d32a29", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("c3f99ddb-60b1-4e53-8fbd-86c5a6b3c438"), Name = "c3f99ddb-60b1-4e53-8fbd-86c5a6b3c438", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("b8bab806-24b4-46d6-baa1-c9ed6cf84d96"), Name = "b8bab806-24b4-46d6-baa1-c9ed6cf84d96", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("5beb072d-9d21-43c8-8d02-d243b2c98268"), Name = "5beb072d-9d21-43c8-8d02-d243b2c98268", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("cb3f2954-9a5d-429d-844d-93de37a8c79c"), Name = "cb3f2954-9a5d-429d-844d-93de37a8c79c", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("cbc222c3-2a33-4ff5-bbdd-1f4d38ab50a6"), Name = "cbc222c3-2a33-4ff5-bbdd-1f4d38ab50a6", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("19d0502d-bc24-4284-86e4-d86466cd6e1c"), Name = "19d0502d-bc24-4284-86e4-d86466cd6e1c", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("dddd3c05-1d02-42f4-8ec9-6715b07667f3"), Name = "dddd3c05-1d02-42f4-8ec9-6715b07667f3", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("86463ad1-231e-4121-8010-46b8e2a08373"), Name = "86463ad1-231e-4121-8010-46b8e2a08373", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("8a709937-1a3a-43a3-83a1-8fb150b0baa4"), Name = "8a709937-1a3a-43a3-83a1-8fb150b0baa4", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("8fef12fb-9590-4f13-a97f-81d02c0fdfd3"), Name = "8fef12fb-9590-4f13-a97f-81d02c0fdfd3", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("357d2bd1-89d0-4bb1-868e-8f3df48b82c3"), Name = "357d2bd1-89d0-4bb1-868e-8f3df48b82c3", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("1766904d-a943-4f24-9183-1e4a5c3c3ccb"), Name = "1766904d-a943-4f24-9183-1e4a5c3c3ccb", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("2025403d-b49a-469a-ba0b-c1fadaf4fc9a"), Name = "2025403d-b49a-469a-ba0b-c1fadaf4fc9a", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("faa3ba25-d91d-495b-968a-8315d744bab3"), Name = "faa3ba25-d91d-495b-968a-8315d744bab3", SubcontextID = "E4_1A", Conditions = new string[] { "12dd1e9e-3e29-4ec6-bc06-69012fefa1cc", "7fb6c660-657c-460d-9979-5555c6469ead",  } },
+            new CinematicObject { GUID = new Guid("cd969cb4-65ba-471c-9c63-1ddf5392c4e3"), Name = "cd969cb4-65ba-471c-9c63-1ddf5392c4e3", SubcontextID = "E4_1A", Conditions = new string[] { "5db73d0c-27c7-40ba-9cd2-54c52987fc76", "f077afe4-ab81-4aee-931b-ac2e0387aded",  } },
+            new CinematicObject { GUID = new Guid("d65f9ec5-6bca-4df6-bdf3-dd4f95b1be25"), Name = "d65f9ec5-6bca-4df6-bdf3-dd4f95b1be25", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("9a14ab3b-3613-40f3-b610-6d57d9446308"), Name = "9a14ab3b-3613-40f3-b610-6d57d9446308", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("c1ea569d-abea-4896-b5a3-2737d97e99dd"), Name = "c1ea569d-abea-4896-b5a3-2737d97e99dd", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("04a124d8-72b4-4893-a309-16b372591c53"), Name = "04a124d8-72b4-4893-a309-16b372591c53", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("4fb139f3-076d-465e-a55d-3086c32ab0a0"), Name = "4fb139f3-076d-465e-a55d-3086c32ab0a0", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("ea10b15e-d712-4ca9-ba4d-d872e198868d"), Name = "ea10b15e-d712-4ca9-ba4d-d872e198868d", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("0fabece9-7542-4566-969d-cf5e53a925f7"), Name = "0fabece9-7542-4566-969d-cf5e53a925f7", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("d6728d16-d2a7-4ad2-b2ae-59637c68ec75"), Name = "d6728d16-d2a7-4ad2-b2ae-59637c68ec75", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("dff4a39a-867d-411a-b85b-eec048928023"), Name = "dff4a39a-867d-411a-b85b-eec048928023", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("79331e79-96a4-4f0b-b85f-44c7c85cbc71"), Name = "79331e79-96a4-4f0b-b85f-44c7c85cbc71", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("071e6eea-d14d-4268-91af-e278f14e1c3e"), Name = "071e6eea-d14d-4268-91af-e278f14e1c3e", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("cd3fa51d-3277-409e-87a2-61c4481c4313"), Name = "cd3fa51d-3277-409e-87a2-61c4481c4313", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("08b7eaad-5dd9-4abb-818b-68bcd9df668d"), Name = "08b7eaad-5dd9-4abb-818b-68bcd9df668d", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("9cf2f67d-ac8f-4f35-912a-ca8c55252121"), Name = "9cf2f67d-ac8f-4f35-912a-ca8c55252121", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("e4930cc6-dbf1-46de-bdd3-1535df122f26"), Name = "e4930cc6-dbf1-46de-bdd3-1535df122f26", SubcontextID = "E4_1A", Conditions = new string[] { "19c6e46e-7c7e-487e-a0a8-2863fbf7bf5e", "95434d2a-fdf1-4e12-80ac-ae9bfcbc56ca",  } },
+            new CinematicObject { GUID = new Guid("f3aeb890-8d7a-4b4c-8b33-822509772f97"), Name = "f3aeb890-8d7a-4b4c-8b33-822509772f97", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("a771fc7a-64cc-488d-b879-e5437cbca363"), Name = "a771fc7a-64cc-488d-b879-e5437cbca363", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("0353f28d-b24d-41e7-ae4e-9415e773b270"), Name = "0353f28d-b24d-41e7-ae4e-9415e773b270", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("2c6817b7-a406-41fe-8d33-ca26da447540"), Name = "2c6817b7-a406-41fe-8d33-ca26da447540", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("f206b2a5-e0f2-4b79-a325-c4f539bbc4f0"), Name = "f206b2a5-e0f2-4b79-a325-c4f539bbc4f0", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("bcbe52a5-c8ce-4089-b4b4-7b7b4140e6dc"), Name = "bcbe52a5-c8ce-4089-b4b4-7b7b4140e6dc", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("ac07859e-83a9-4e37-9552-376bc1f246eb"), Name = "ac07859e-83a9-4e37-9552-376bc1f246eb", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("8d01aed1-3afd-402d-961e-18875ce79a29"), Name = "8d01aed1-3afd-402d-961e-18875ce79a29", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("322f03c7-a347-4ae1-b47d-bbd2722fa942"), Name = "322f03c7-a347-4ae1-b47d-bbd2722fa942", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("1ba33e30-bd28-4e9a-b16a-01495d6840a6"), Name = "1ba33e30-bd28-4e9a-b16a-01495d6840a6", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("56eff202-7b14-4f7c-aabf-4bbbe8073e29"), Name = "56eff202-7b14-4f7c-aabf-4bbbe8073e29", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("e5d8887d-d19a-4dae-bb22-420ce941a6fb"), Name = "e5d8887d-d19a-4dae-bb22-420ce941a6fb", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("de4df043-83af-4979-9a87-f50793f13191"), Name = "de4df043-83af-4979-9a87-f50793f13191", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("0aedc5c2-aa97-463b-b3c0-123c670c3168"), Name = "0aedc5c2-aa97-463b-b3c0-123c670c3168", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("9c3005e9-701d-4158-b605-862c94f94491"), Name = "9c3005e9-701d-4158-b605-862c94f94491", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("6a406307-6c9c-42d8-8755-2bf06e3e709c"), Name = "6a406307-6c9c-42d8-8755-2bf06e3e709c", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("0b27e618-e7da-42d1-91d9-18ae66096bf0"), Name = "0b27e618-e7da-42d1-91d9-18ae66096bf0", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("f8f86ee8-c3f1-42aa-99ba-a4272a687bce"), Name = "f8f86ee8-c3f1-42aa-99ba-a4272a687bce", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("fd09a733-9989-4077-b537-ab205d831af6"), Name = "fd09a733-9989-4077-b537-ab205d831af6", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("66990e1e-cc02-470a-9341-2ea68ad0412c"), Name = "66990e1e-cc02-470a-9341-2ea68ad0412c", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("f27998d7-163b-419b-a841-89266867efc0"), Name = "f27998d7-163b-419b-a841-89266867efc0", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("5e603b86-8809-443d-844b-5eb7b9c7e467"), Name = "5e603b86-8809-443d-844b-5eb7b9c7e467", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("20edfd91-495f-4605-9efc-6d78671c4bd2"), Name = "20edfd91-495f-4605-9efc-6d78671c4bd2", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("186c0fca-536a-413b-b61a-18099eada4df"), Name = "186c0fca-536a-413b-b61a-18099eada4df", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("c2ec1962-a2ad-45ba-b214-d36ae9c0708e"), Name = "c2ec1962-a2ad-45ba-b214-d36ae9c0708e", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("eb6508e6-eb6d-428a-9779-cf65ded34fbb"), Name = "eb6508e6-eb6d-428a-9779-cf65ded34fbb", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("246ebe5b-6462-4ee4-b567-0123d8f1d6d1"), Name = "246ebe5b-6462-4ee4-b567-0123d8f1d6d1", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("b1736cf5-7bc5-41f1-8029-796bfc9e9668"), Name = "b1736cf5-7bc5-41f1-8029-796bfc9e9668", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("826c61ad-3036-4c3f-982c-cafcb9194cae"), Name = "826c61ad-3036-4c3f-982c-cafcb9194cae", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("12b280bd-2fc3-4429-89b3-43f6115c40f6"), Name = "12b280bd-2fc3-4429-89b3-43f6115c40f6", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("01b6c1d6-0079-44af-9654-caa4cb3532c4"), Name = "01b6c1d6-0079-44af-9654-caa4cb3532c4", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("376e11c2-60a5-453d-84ff-9f7de64dff34"), Name = "376e11c2-60a5-453d-84ff-9f7de64dff34", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("41180452-a090-456a-81c3-7dee54f87a30"), Name = "41180452-a090-456a-81c3-7dee54f87a30", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("0cf92089-51bd-47fd-9798-53f75d4b1916"), Name = "0cf92089-51bd-47fd-9798-53f75d4b1916", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("fbbd3351-256d-4b95-8f1f-adfb5ca62d7e"), Name = "fbbd3351-256d-4b95-8f1f-adfb5ca62d7e", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("310a804c-42c0-433c-becc-723f9111a3eb"), Name = "310a804c-42c0-433c-becc-723f9111a3eb", SubcontextID = "E4_1A", Conditions = new string[] { "ec53b974-899a-435e-ac27-e2fd9751b7d7",  } },
+            new CinematicObject { GUID = new Guid("9e257faf-e2e1-4915-9532-93af7238fdd1"), Name = "9e257faf-e2e1-4915-9532-93af7238fdd1", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("86c81439-06ee-4b0a-9653-051a6c52c2cb"), Name = "86c81439-06ee-4b0a-9653-051a6c52c2cb", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("ac6522a2-d6ae-4b32-ae30-97fb0d158c17"), Name = "ac6522a2-d6ae-4b32-ae30-97fb0d158c17", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("d5fa5acc-575a-49aa-bd9d-87e881935f3b"), Name = "d5fa5acc-575a-49aa-bd9d-87e881935f3b", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("64826fd1-a4d5-479d-bd0b-fa5e4f185ca4"), Name = "64826fd1-a4d5-479d-bd0b-fa5e4f185ca4", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("0f5ad795-f114-4774-b543-df73bbbae528"), Name = "0f5ad795-f114-4774-b543-df73bbbae528", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("03953d4c-a599-4bc2-a672-c317afdcd1e4"), Name = "03953d4c-a599-4bc2-a672-c317afdcd1e4", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("30708fbf-b737-4eca-a5ed-8e744a58df00"), Name = "30708fbf-b737-4eca-a5ed-8e744a58df00", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("ff9d6735-8413-45bb-96c9-a3e8d7d9db5e"), Name = "ff9d6735-8413-45bb-96c9-a3e8d7d9db5e", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("7d712927-abeb-48a0-aa93-9133013a011e"), Name = "7d712927-abeb-48a0-aa93-9133013a011e", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("c99d2b0a-7057-4cad-9a93-2a425b7830d1"), Name = "c99d2b0a-7057-4cad-9a93-2a425b7830d1", SubcontextID = "E4_3A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("ff018d82-9c58-4d0d-afd7-cb9d76180381"), Name = "ff018d82-9c58-4d0d-afd7-cb9d76180381", SubcontextID = "E4_3A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("d4181ef4-1fbb-406a-94cb-a6a852db43be"), Name = "d4181ef4-1fbb-406a-94cb-a6a852db43be", SubcontextID = "E4_3A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("0925452d-11c5-43c8-b760-6532eb489eaa"), Name = "0925452d-11c5-43c8-b760-6532eb489eaa", SubcontextID = "E4_3A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("79432626-77be-4df2-bead-7cb034bb3adf"), Name = "79432626-77be-4df2-bead-7cb034bb3adf", SubcontextID = "E4_3A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("ad969996-5e1f-4368-84da-ba98b011384d"), Name = "ad969996-5e1f-4368-84da-ba98b011384d", SubcontextID = "E4_3A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("32a1b10c-ffe6-4578-ab76-bf974a0f1f1a"), Name = "32a1b10c-ffe6-4578-ab76-bf974a0f1f1a", SubcontextID = "E4_3A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("0a7d71a4-eb13-4793-8c73-cc2b2b07886f"), Name = "0a7d71a4-eb13-4793-8c73-cc2b2b07886f", SubcontextID = "E4_3A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("d66ee6b7-5fc4-44d8-9639-5dcbcfbd64c8"), Name = "d66ee6b7-5fc4-44d8-9639-5dcbcfbd64c8", SubcontextID = "E4_3A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("d6b4fd0e-e8a4-497e-a638-297628dbad67"), Name = "d6b4fd0e-e8a4-497e-a638-297628dbad67", SubcontextID = "E4_3A", Conditions = new string[] { "2328601e-221a-4119-91fa-b3da60aedcb6", "4f743765-664d-4e2a-89ef-5568ee4db668",  } },
+            new CinematicObject { GUID = new Guid("6019de86-2407-42e0-80eb-14f8d50bab8d"), Name = "6019de86-2407-42e0-80eb-14f8d50bab8d", SubcontextID = "E4_3A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("0b11920e-aa04-4cd5-b4fe-2f31bded62b4"), Name = "0b11920e-aa04-4cd5-b4fe-2f31bded62b4", SubcontextID = "E4_3A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("67f1dacd-2564-4dd0-9e46-e95febcb437b"), Name = "67f1dacd-2564-4dd0-9e46-e95febcb437b", SubcontextID = "E4_3A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("cf423dde-db8b-47e3-928e-f39e63461745"), Name = "cf423dde-db8b-47e3-928e-f39e63461745", SubcontextID = "E4_3A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("c54e6d8f-a65d-4262-b8df-13a65e92b76c"), Name = "c54e6d8f-a65d-4262-b8df-13a65e92b76c", SubcontextID = "E4_3A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("c807adcc-21f5-4dd0-8b69-f0d9d336eda5"), Name = "c807adcc-21f5-4dd0-8b69-f0d9d336eda5", SubcontextID = "E4_3A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("f8c9ebab-ada6-45e8-8f6e-f633147a2c8e"), Name = "f8c9ebab-ada6-45e8-8f6e-f633147a2c8e", SubcontextID = "E4_3A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("86f06a59-143c-4bb5-8a0d-c0c7a442ed13"), Name = "86f06a59-143c-4bb5-8a0d-c0c7a442ed13", SubcontextID = "E4_3A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("bc1ee455-32fb-4d68-8e9a-6fbf6a87dba3"), Name = "bc1ee455-32fb-4d68-8e9a-6fbf6a87dba3", SubcontextID = "E4_3A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("53c2d60e-0140-463e-9e96-ad3cc32da63d"), Name = "53c2d60e-0140-463e-9e96-ad3cc32da63d", SubcontextID = "E4_3A", Conditions = new string[] { "072b6897-edda-4f48-8c93-a7bc74111031", "e868453e-bd11-421d-8cb2-54e5eb35271c",  } },
+            new CinematicObject { GUID = new Guid("60a8d605-a701-4d92-aa9b-ca20f082d966"), Name = "60a8d605-a701-4d92-aa9b-ca20f082d966", SubcontextID = "E4_3A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("ab85b3c1-b45e-4275-9ce0-a8bcf1072ae8"), Name = "ab85b3c1-b45e-4275-9ce0-a8bcf1072ae8", SubcontextID = "E4_3A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("8f5f211b-2523-4137-85d7-2d4eb94d9063"), Name = "8f5f211b-2523-4137-85d7-2d4eb94d9063", SubcontextID = "E4_3A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("cc6cc4c9-408f-49c9-8a66-5a06f2139077"), Name = "cc6cc4c9-408f-49c9-8a66-5a06f2139077", SubcontextID = "E4_3A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("44149367-aebe-4cca-951b-064495351202"), Name = "44149367-aebe-4cca-951b-064495351202", SubcontextID = "E4_3A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("bcfcc700-6854-4f69-adbf-7c8a5bb061de"), Name = "bcfcc700-6854-4f69-adbf-7c8a5bb061de", SubcontextID = "E4_3A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("970258e5-f089-4f40-9d60-c1f3b98f851f"), Name = "970258e5-f089-4f40-9d60-c1f3b98f851f", SubcontextID = "E4_3A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("76f2c358-bb1c-4d2a-a0c9-38bd8ae936cd"), Name = "76f2c358-bb1c-4d2a-a0c9-38bd8ae936cd", SubcontextID = "E4_3A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("47898568-15dc-4c92-92f3-b8922b09dbfd"), Name = "47898568-15dc-4c92-92f3-b8922b09dbfd", SubcontextID = "E4_3A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("af5a0776-35e9-4029-964b-b50d6cd08d65"), Name = "af5a0776-35e9-4029-964b-b50d6cd08d65", SubcontextID = "E4_3A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("e2762fe8-1a50-454e-9457-4b52e819d305"), Name = "e2762fe8-1a50-454e-9457-4b52e819d305", SubcontextID = "E4_3A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("c1b1d002-a281-494b-ab11-edac7ddb6d3d"), Name = "c1b1d002-a281-494b-ab11-edac7ddb6d3d", SubcontextID = "E4_3A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("225e0694-ebfb-41a2-af70-9ac527f8294b"), Name = "225e0694-ebfb-41a2-af70-9ac527f8294b", SubcontextID = "E4_3A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("3de1f4c6-7190-4e72-8d4f-33b20bd54061"), Name = "3de1f4c6-7190-4e72-8d4f-33b20bd54061", SubcontextID = "E4_3A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("e3e493ca-bfcf-484c-bd7d-92a0763ec7ec"), Name = "e3e493ca-bfcf-484c-bd7d-92a0763ec7ec", SubcontextID = "E4_3A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("ea9fa558-87cb-4c74-83c9-d34d7b38d129"), Name = "ea9fa558-87cb-4c74-83c9-d34d7b38d129", SubcontextID = "E4_3A", Conditions = new string[] { "03daba98-2666-470e-bc9f-96000980c5d9", "4e22928b-8fdc-492f-b6d4-3d297c547ad0",  } },
+            new CinematicObject { GUID = new Guid("3577ff97-ccfd-40d7-9958-aa52c9ec033d"), Name = "3577ff97-ccfd-40d7-9958-aa52c9ec033d", SubcontextID = "E4_3A", Conditions = new string[] { "2608f598-aaf2-43b5-8584-6981f0691556", "6dadcb4e-3d6f-477a-9e20-5d0d22329d32",  } },
+            new CinematicObject { GUID = new Guid("4e36eaa6-538f-493b-ac54-4ecbce73e717"), Name = "4e36eaa6-538f-493b-ac54-4ecbce73e717", SubcontextID = "E4_3A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("edf07071-04b6-4f9f-b6b5-efb359b10c82"), Name = "edf07071-04b6-4f9f-b6b5-efb359b10c82", SubcontextID = "E4_3A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("54ba37ef-35d2-46cb-88e2-18d6d37c7d1c"), Name = "54ba37ef-35d2-46cb-88e2-18d6d37c7d1c", SubcontextID = "E4_3A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("f690b1e9-78c0-49af-ad06-2688a1ee5524"), Name = "f690b1e9-78c0-49af-ad06-2688a1ee5524", SubcontextID = "E4_3A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("30b6786c-6b70-4bad-8f8a-c95b8dbfbf81"), Name = "30b6786c-6b70-4bad-8f8a-c95b8dbfbf81", SubcontextID = "E4_3A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("a52df9ea-a0d6-49b6-b069-dfa4cd1227bb"), Name = "a52df9ea-a0d6-49b6-b069-dfa4cd1227bb", SubcontextID = "E4_3A", Conditions = new string[] { "4af52ffe-b9f5-4219-9e2e-d977405c7d75",  } },
+            new CinematicObject { GUID = new Guid("bdd31074-44e4-473c-ab81-59aed3c0055f"), Name = "bdd31074-44e4-473c-ab81-59aed3c0055f", SubcontextID = "E4_3A", Conditions = new string[] { "23ab4625-953e-4545-8a0c-84f3be8fa146", "8b09e57e-6d91-4cd9-946d-fa28e1750af0",  } },
+            new CinematicObject { GUID = new Guid("a2ac9a65-897b-4f47-a74e-c8f63b3d084c"), Name = "a2ac9a65-897b-4f47-a74e-c8f63b3d084c", SubcontextID = "E4_3A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("c1007519-7a5a-4da9-8e74-7fd603d1dcd0"), Name = "c1007519-7a5a-4da9-8e74-7fd603d1dcd0", SubcontextID = "E4_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("f2fc6193-e6e6-464f-942b-4515b7330f1f"), Name = "f2fc6193-e6e6-464f-942b-4515b7330f1f", SubcontextID = "E4_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("34c70e10-1317-4d34-a073-bff4e89ee9b3"), Name = "34c70e10-1317-4d34-a073-bff4e89ee9b3", SubcontextID = "E4_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("6b7bbfe6-5880-4cae-ad07-2181b145e726"), Name = "6b7bbfe6-5880-4cae-ad07-2181b145e726", SubcontextID = "E4_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("ea17b333-f5e2-4629-a111-e47dfa7de725"), Name = "ea17b333-f5e2-4629-a111-e47dfa7de725", SubcontextID = "E4_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("d518b280-7c36-4023-8024-3686d0fe8449"), Name = "d518b280-7c36-4023-8024-3686d0fe8449", SubcontextID = "E4_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("a6b44844-56c0-4723-9661-1ad82e0a9375"), Name = "a6b44844-56c0-4723-9661-1ad82e0a9375", SubcontextID = "E4_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("ad55947d-eaec-42ef-a5e5-63882fe83f09"), Name = "ad55947d-eaec-42ef-a5e5-63882fe83f09", SubcontextID = "E4_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("7f490db2-06a6-422e-aed3-2bcc6e56e7f9"), Name = "7f490db2-06a6-422e-aed3-2bcc6e56e7f9", SubcontextID = "E4_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("432a0a1d-8870-40ed-8154-eaf5fd81425e"), Name = "432a0a1d-8870-40ed-8154-eaf5fd81425e", SubcontextID = "E4_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("0c1faae3-3867-442b-aa66-2a35e0187186"), Name = "0c1faae3-3867-442b-aa66-2a35e0187186", SubcontextID = "E4_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("c24ed840-4ed8-4696-b586-cbe85fef57cd"), Name = "c24ed840-4ed8-4696-b586-cbe85fef57cd", SubcontextID = "E4_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("a2a3e90b-1833-4641-9968-c147d5cfd864"), Name = "a2a3e90b-1833-4641-9968-c147d5cfd864", SubcontextID = "E4_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("51cc522b-6330-407f-b2b8-06e7bd61890b"), Name = "51cc522b-6330-407f-b2b8-06e7bd61890b", SubcontextID = "E4_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("39c1967b-18b1-452f-8419-56c1133c2222"), Name = "39c1967b-18b1-452f-8419-56c1133c2222", SubcontextID = "E4_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("70d15eed-67d5-4a27-bcb3-57a16fb11789"), Name = "70d15eed-67d5-4a27-bcb3-57a16fb11789", SubcontextID = "E4_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("b089ff7b-34f0-44f3-934a-1433ed7c65e8"), Name = "b089ff7b-34f0-44f3-934a-1433ed7c65e8", SubcontextID = "E4_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("0eaa07f9-0984-4c20-9cde-68d9533183b9"), Name = "0eaa07f9-0984-4c20-9cde-68d9533183b9", SubcontextID = "E4_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("d16da40a-0c66-4b81-950d-60823a0ca0cd"), Name = "d16da40a-0c66-4b81-950d-60823a0ca0cd", SubcontextID = "E4_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("39013643-c41a-4111-bf16-d59f365a0a72"), Name = "39013643-c41a-4111-bf16-d59f365a0a72", SubcontextID = "E4_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("de1d6bc0-17f2-40bf-aa2c-a2adf11cc24c"), Name = "de1d6bc0-17f2-40bf-aa2c-a2adf11cc24c", SubcontextID = "E4_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("f7ee1f1c-58e7-4b07-a149-1cb72efcbb25"), Name = "f7ee1f1c-58e7-4b07-a149-1cb72efcbb25", SubcontextID = "E4_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("142cb744-26b0-4ca2-a680-36032153d84b"), Name = "142cb744-26b0-4ca2-a680-36032153d84b", SubcontextID = "E4_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("ad13a3d8-4336-4634-9801-e29bc25a9ec5"), Name = "ad13a3d8-4336-4634-9801-e29bc25a9ec5", SubcontextID = "E4_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("64d9c094-9357-4839-ab8b-9e7bb70bc1dd"), Name = "64d9c094-9357-4839-ab8b-9e7bb70bc1dd", SubcontextID = "E4_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("7eaec919-a10c-4383-825f-d5e2265ae0ba"), Name = "7eaec919-a10c-4383-825f-d5e2265ae0ba", SubcontextID = "E4_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("31bb364e-f3a0-417d-b2ac-7b9d2645da35"), Name = "31bb364e-f3a0-417d-b2ac-7b9d2645da35", SubcontextID = "E4_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("7a952e28-6eb1-44da-b722-f19248b8628c"), Name = "7a952e28-6eb1-44da-b722-f19248b8628c", SubcontextID = "E4_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("b0fde0c5-7b65-4d2e-98e0-e6477553adbe"), Name = "b0fde0c5-7b65-4d2e-98e0-e6477553adbe", SubcontextID = "E4_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("cc2ae3fa-7dfe-452a-9767-1e8680f1c31f"), Name = "cc2ae3fa-7dfe-452a-9767-1e8680f1c31f", SubcontextID = "E4_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("cae15182-d553-4eb7-bfb5-134368f3aab0"), Name = "cae15182-d553-4eb7-bfb5-134368f3aab0", SubcontextID = "E4_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("d71514eb-8e20-43ee-9971-3990b6ff38cc"), Name = "d71514eb-8e20-43ee-9971-3990b6ff38cc", SubcontextID = "E4_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("f28550fb-175f-4d0a-9a76-f252cc5aa596"), Name = "f28550fb-175f-4d0a-9a76-f252cc5aa596", SubcontextID = "E4_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("43f4f52e-4fd2-408c-b90c-e218d5a06bed"), Name = "43f4f52e-4fd2-408c-b90c-e218d5a06bed", SubcontextID = "E4_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("c991fc65-d20d-4a1a-b123-aca41d2cf6cc"), Name = "c991fc65-d20d-4a1a-b123-aca41d2cf6cc", SubcontextID = "E4_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("e28e5704-8e39-47ae-aae1-87d13de3cead"), Name = "e28e5704-8e39-47ae-aae1-87d13de3cead", SubcontextID = "E4_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("a24b07b0-f79c-44d4-bffe-0a62bfad4a7a"), Name = "a24b07b0-f79c-44d4-bffe-0a62bfad4a7a", SubcontextID = "E4_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("827ea329-2ca1-4f12-b8e4-797e99c97254"), Name = "827ea329-2ca1-4f12-b8e4-797e99c97254", SubcontextID = "E4_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("c0cbee8f-bcd4-428c-8af0-51e0ea2fe3b7"), Name = "c0cbee8f-bcd4-428c-8af0-51e0ea2fe3b7", SubcontextID = "E4_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("c2511987-5f41-43e5-83bd-d2e4bdc0c0ac"), Name = "c2511987-5f41-43e5-83bd-d2e4bdc0c0ac", SubcontextID = "E4_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("f24abf0f-5675-4f35-8e46-9a9970b4ba31"), Name = "f24abf0f-5675-4f35-8e46-9a9970b4ba31", SubcontextID = "E4_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("d293bb41-ae40-4531-83b5-e2aba7c60a1d"), Name = "d293bb41-ae40-4531-83b5-e2aba7c60a1d", SubcontextID = "E4_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("20ad7085-9cad-4ff9-84b9-89c12a1e487f"), Name = "20ad7085-9cad-4ff9-84b9-89c12a1e487f", SubcontextID = "E4_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("1a92b4c7-fb78-4860-bcf6-1eeae1254205"), Name = "1a92b4c7-fb78-4860-bcf6-1eeae1254205", SubcontextID = "E4_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("0d3facab-b059-4deb-aca5-966bd8a868e8"), Name = "0d3facab-b059-4deb-aca5-966bd8a868e8", SubcontextID = "E4_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("45489543-a031-44d0-9257-be52d47bd1d4"), Name = "45489543-a031-44d0-9257-be52d47bd1d4", SubcontextID = "E4_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("1ba0970c-91b9-4463-8106-2b4b122628df"), Name = "1ba0970c-91b9-4463-8106-2b4b122628df", SubcontextID = "E4_5A", Conditions = new string[] { "4610c502-d485-40da-bf06-51935b9cef54",  } },
+            new CinematicObject { GUID = new Guid("b28c424c-d860-4107-862d-1b44911a7656"), Name = "b28c424c-d860-4107-862d-1b44911a7656", SubcontextID = "E4_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("ccdd86a3-b8e1-40e4-9e43-4d3f6cf5b79f"), Name = "ccdd86a3-b8e1-40e4-9e43-4d3f6cf5b79f", SubcontextID = "E4_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("5d0c3d8f-40e3-484d-acf0-e6aea15353aa"), Name = "5d0c3d8f-40e3-484d-acf0-e6aea15353aa", SubcontextID = "E4_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("af0164d1-895a-4fe2-8e4f-9baf894aa2ca"), Name = "af0164d1-895a-4fe2-8e4f-9baf894aa2ca", SubcontextID = "E4_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("b9266dcf-e683-49a8-8e62-033e7f514eed"), Name = "b9266dcf-e683-49a8-8e62-033e7f514eed", SubcontextID = "E4_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("893b7abc-94a3-44d3-b81d-b96cf68c9062"), Name = "893b7abc-94a3-44d3-b81d-b96cf68c9062", SubcontextID = "E4_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("3fc4b731-145d-45fc-aa59-b0d42054d568"), Name = "3fc4b731-145d-45fc-aa59-b0d42054d568", SubcontextID = "E4_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("ae833a1f-e0e2-4ae8-8082-7b9d1664de1b"), Name = "ae833a1f-e0e2-4ae8-8082-7b9d1664de1b", SubcontextID = "E4_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("567dbef6-481d-48bd-bb8e-2c4bdeefa136"), Name = "567dbef6-481d-48bd-bb8e-2c4bdeefa136", SubcontextID = "E4_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("fd604c6b-d43a-4d52-b685-92d346eb6deb"), Name = "fd604c6b-d43a-4d52-b685-92d346eb6deb", SubcontextID = "E4_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("cdd9fefc-a37e-4f1c-8952-29c22b420fc6"), Name = "cdd9fefc-a37e-4f1c-8952-29c22b420fc6", SubcontextID = "E4_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("160974f3-2297-445c-8cc3-49a8731b8542"), Name = "160974f3-2297-445c-8cc3-49a8731b8542", SubcontextID = "E4_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("03932f6d-67fe-412b-be1d-779aead1e539"), Name = "03932f6d-67fe-412b-be1d-779aead1e539", SubcontextID = "E4_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("52051cf6-b694-4f87-aefe-9f3403629ce3"), Name = "52051cf6-b694-4f87-aefe-9f3403629ce3", SubcontextID = "E4_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("1f5b1a31-60ff-485c-9b7b-cdfa2458d008"), Name = "1f5b1a31-60ff-485c-9b7b-cdfa2458d008", SubcontextID = "E4_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("d50bb26f-72c6-401f-91e1-59371085f11d"), Name = "d50bb26f-72c6-401f-91e1-59371085f11d", SubcontextID = "E4_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("d7ad4b8b-de28-45a4-b40b-9ccd5abbce5e"), Name = "d7ad4b8b-de28-45a4-b40b-9ccd5abbce5e", SubcontextID = "E4_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("9dfca500-dbec-4b67-8499-ab21083043d2"), Name = "9dfca500-dbec-4b67-8499-ab21083043d2", SubcontextID = "E4_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("1cb22ce7-2efa-4e06-afc1-83f34377a517"), Name = "1cb22ce7-2efa-4e06-afc1-83f34377a517", SubcontextID = "E4_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("dabb43ed-12af-474c-95cc-5f7236819b75"), Name = "dabb43ed-12af-474c-95cc-5f7236819b75", SubcontextID = "E4_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("4e3fb6fb-71c3-4c22-9bf2-dd7d5052bc99"), Name = "4e3fb6fb-71c3-4c22-9bf2-dd7d5052bc99", SubcontextID = "E4_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("edcf9f74-4d81-4339-b4a8-a408ed60aad6"), Name = "edcf9f74-4d81-4339-b4a8-a408ed60aad6", SubcontextID = "E4_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("4568306a-f407-40c1-bf73-3de6097859c3"), Name = "4568306a-f407-40c1-bf73-3de6097859c3", SubcontextID = "E4_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("09c19ec1-f66d-454b-958f-82edc6abb72e"), Name = "09c19ec1-f66d-454b-958f-82edc6abb72e", SubcontextID = "E4_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("1301c9e5-1b4f-484d-9b89-b8ce86bbbf16"), Name = "1301c9e5-1b4f-484d-9b89-b8ce86bbbf16", SubcontextID = "E4_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("aac6b4c9-9519-486b-8e2c-9a9e4ab08f2e"), Name = "aac6b4c9-9519-486b-8e2c-9a9e4ab08f2e", SubcontextID = "E4_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("01c5047e-e7cb-458f-92c3-1f70f209d925"), Name = "01c5047e-e7cb-458f-92c3-1f70f209d925", SubcontextID = "E4_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("2ed02e9c-b52f-4f50-8eb3-2a4f9914c757"), Name = "2ed02e9c-b52f-4f50-8eb3-2a4f9914c757", SubcontextID = "E4_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("f86632f3-b87b-4e7a-8cf4-b303fdd713a6"), Name = "f86632f3-b87b-4e7a-8cf4-b303fdd713a6", SubcontextID = "E4_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("3a4310eb-0582-436d-8d44-f5f9e3c73a97"), Name = "3a4310eb-0582-436d-8d44-f5f9e3c73a97", SubcontextID = "E4_7A", Conditions = new string[] { "6016d497-35fc-48ee-8076-79f5aa1427d9", "6204ff2f-db85-42f8-8c85-f75af0b85e70", "74c853ba-e2a6-49a4-b649-ff2afa5993f3", "79c2fa87-c66c-4cc4-a6aa-26d39078b0d0", "ac8a4bfe-a1fb-49e5-8f53-9344ee8347da", "be015722-a83d-4c1e-bda3-1b81ee2679ff",  } },
+            new CinematicObject { GUID = new Guid("c3612e1a-7720-4395-b439-c334703e36c6"), Name = "c3612e1a-7720-4395-b439-c334703e36c6", SubcontextID = "E4_7A", Conditions = new string[] { "d570d959-bd12-4232-bac7-a51b0cfbd00f",  } },
+            new CinematicObject { GUID = new Guid("2f75cc8b-85e9-46c1-9659-2d04f6edf2d2"), Name = "2f75cc8b-85e9-46c1-9659-2d04f6edf2d2", SubcontextID = "E4_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("62b70c00-8a1f-467b-9fbf-5fa74a5b2466"), Name = "62b70c00-8a1f-467b-9fbf-5fa74a5b2466", SubcontextID = "E4_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("3d5a99a7-0734-4ab7-ada1-6e4575a6b685"), Name = "3d5a99a7-0734-4ab7-ada1-6e4575a6b685", SubcontextID = "E4_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("af496278-b14d-4f9a-b472-4fb56cffd859"), Name = "af496278-b14d-4f9a-b472-4fb56cffd859", SubcontextID = "E4_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("3183fc24-c3e2-45e7-b624-4299d7e48878"), Name = "3183fc24-c3e2-45e7-b624-4299d7e48878", SubcontextID = "E4_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("8cc9553e-4012-4f56-ab1d-678d70d5b112"), Name = "8cc9553e-4012-4f56-ab1d-678d70d5b112", SubcontextID = "E4_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("38ba5199-c093-4285-901d-9f196306d8f0"), Name = "38ba5199-c093-4285-901d-9f196306d8f0", SubcontextID = "E4_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("20751f82-24d4-4390-a5c0-79788a75d575"), Name = "20751f82-24d4-4390-a5c0-79788a75d575", SubcontextID = "E4_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("66a4962d-5b59-4d47-9e3a-2accbd77a04c"), Name = "66a4962d-5b59-4d47-9e3a-2accbd77a04c", SubcontextID = "E4_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("24b4f4e8-0176-472e-8747-ba6c0e4ff6fe"), Name = "24b4f4e8-0176-472e-8747-ba6c0e4ff6fe", SubcontextID = "E4_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("1d807bdd-f197-43ce-9540-715988ab8782"), Name = "1d807bdd-f197-43ce-9540-715988ab8782", SubcontextID = "E4_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("7886d962-781c-444b-a8ce-7041d12cded3"), Name = "7886d962-781c-444b-a8ce-7041d12cded3", SubcontextID = "E4_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("527b967d-4a88-4077-89ff-9043420e8413"), Name = "527b967d-4a88-4077-89ff-9043420e8413", SubcontextID = "E4_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("db29ec2e-42fb-4c69-902a-453c41d80dab"), Name = "db29ec2e-42fb-4c69-902a-453c41d80dab", SubcontextID = "E4_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("9948e78c-9e59-4c3f-91e0-ab32c1c34912"), Name = "9948e78c-9e59-4c3f-91e0-ab32c1c34912", SubcontextID = "E4_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("bc1579e3-76ce-4a17-abb2-1b74c46cca99"), Name = "bc1579e3-76ce-4a17-abb2-1b74c46cca99", SubcontextID = "E4_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("21da434d-4985-439c-82dc-a9fdec1ff27e"), Name = "21da434d-4985-439c-82dc-a9fdec1ff27e", SubcontextID = "E4_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("2dca902b-1586-4486-9577-71e6119bd509"), Name = "2dca902b-1586-4486-9577-71e6119bd509", SubcontextID = "E4_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("9475d262-5046-4e2c-b791-b3877da816f6"), Name = "9475d262-5046-4e2c-b791-b3877da816f6", SubcontextID = "E4_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("191931a1-a637-416e-9dbc-2bb7e59d3a89"), Name = "191931a1-a637-416e-9dbc-2bb7e59d3a89", SubcontextID = "E4_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("c91da610-89ee-4ae1-8b5d-d755dd47657d"), Name = "c91da610-89ee-4ae1-8b5d-d755dd47657d", SubcontextID = "E4_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("fca24450-4e97-44bb-8fca-a5c0e0e0a2b0"), Name = "fca24450-4e97-44bb-8fca-a5c0e0e0a2b0", SubcontextID = "E4_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("78397215-4330-477b-88c1-87698921da99"), Name = "78397215-4330-477b-88c1-87698921da99", SubcontextID = "E4_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("48156fae-f473-4444-b7ef-2aa16f375f12"), Name = "48156fae-f473-4444-b7ef-2aa16f375f12", SubcontextID = "E4_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("53b8cdd1-7749-442a-95b7-43d1fb160ecc"), Name = "53b8cdd1-7749-442a-95b7-43d1fb160ecc", SubcontextID = "E4_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("e70dd74c-044e-4ccf-a409-a3df74fd88d1"), Name = "e70dd74c-044e-4ccf-a409-a3df74fd88d1", SubcontextID = "E4_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("bce3a105-9cba-45c6-8566-f854d8dad495"), Name = "bce3a105-9cba-45c6-8566-f854d8dad495", SubcontextID = "E4_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("f176b86d-250a-464d-aed4-3bb90a41c106"), Name = "f176b86d-250a-464d-aed4-3bb90a41c106", SubcontextID = "E4_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("93121cd4-22e7-40c2-8dc5-539478e454b1"), Name = "93121cd4-22e7-40c2-8dc5-539478e454b1", SubcontextID = "E4_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("84dd0e13-a72f-4dcf-bfa5-ca382550041b"), Name = "84dd0e13-a72f-4dcf-bfa5-ca382550041b", SubcontextID = "E4_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("5111bbb9-9df3-4afc-a858-80c3621ae867"), Name = "5111bbb9-9df3-4afc-a858-80c3621ae867", SubcontextID = "E4_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("4d6fe5fb-bc77-472f-b76b-a46b8ac38cdf"), Name = "4d6fe5fb-bc77-472f-b76b-a46b8ac38cdf", SubcontextID = "E4_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("ce4d7d0a-ba51-4a09-9297-dd89abaeb584"), Name = "ce4d7d0a-ba51-4a09-9297-dd89abaeb584", SubcontextID = "E4_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("f8c50137-a70e-4c83-88ed-7f2bf84dc54a"), Name = "f8c50137-a70e-4c83-88ed-7f2bf84dc54a", SubcontextID = "E4_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("335d79e5-f6d5-4458-be35-924c222a58a1"), Name = "335d79e5-f6d5-4458-be35-924c222a58a1", SubcontextID = "E4_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("c051d2f1-7332-4e15-8344-48a0e1873ba0"), Name = "c051d2f1-7332-4e15-8344-48a0e1873ba0", SubcontextID = "E4_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("0d6c7d90-ec4a-4677-9285-801f2a43aee3"), Name = "0d6c7d90-ec4a-4677-9285-801f2a43aee3", SubcontextID = "E4_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("c8fde386-c009-4a80-9237-abe0a4d6cf7a"), Name = "c8fde386-c009-4a80-9237-abe0a4d6cf7a", SubcontextID = "E4_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("525a81ee-f311-4611-861f-f0c3f66e1ed1"), Name = "525a81ee-f311-4611-861f-f0c3f66e1ed1", SubcontextID = "E4_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("76ffb583-73ce-48a1-b23f-ef4417041a6f"), Name = "76ffb583-73ce-48a1-b23f-ef4417041a6f", SubcontextID = "E4_7A", Conditions = new string[] { "5f465f62-0373-4d8c-a61e-00abc4f5f8c6", "a0aefd2a-38b8-4127-83b6-fd2e7d405026", "a6791dc3-a2d6-42e5-b24e-2772fcb5cc21",  } },
+            new CinematicObject { GUID = new Guid("620f5b69-e2e6-4157-aa16-cef012a04611"), Name = "620f5b69-e2e6-4157-aa16-cef012a04611", SubcontextID = "E4_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("06084bb9-d0e0-4f06-902d-7f13628ed6d2"), Name = "06084bb9-d0e0-4f06-902d-7f13628ed6d2", SubcontextID = "E4_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("daec106b-69d7-4ce2-a71d-a9a06e04b742"), Name = "daec106b-69d7-4ce2-a71d-a9a06e04b742", SubcontextID = "E4_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("ac7c889f-489b-4306-b8fb-4c0d9ea1faeb"), Name = "ac7c889f-489b-4306-b8fb-4c0d9ea1faeb", SubcontextID = "E4_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("26d3af8a-7569-499b-a078-32850a71c495"), Name = "26d3af8a-7569-499b-a078-32850a71c495", SubcontextID = "E4_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("6cad15f9-62c5-43e7-b806-5599b0eff43a"), Name = "6cad15f9-62c5-43e7-b806-5599b0eff43a", SubcontextID = "E4_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("b568bd6e-6506-4b75-af1d-aa17eae63e17"), Name = "b568bd6e-6506-4b75-af1d-aa17eae63e17", SubcontextID = "E4_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("66fa238f-431b-41c5-b609-fe6567fca73a"), Name = "66fa238f-431b-41c5-b609-fe6567fca73a", SubcontextID = "E4_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("3229c817-43b6-468b-816f-10a362817d02"), Name = "3229c817-43b6-468b-816f-10a362817d02", SubcontextID = "E4_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("3c874e5b-aa15-49ee-9270-e7aa3d21721a"), Name = "3c874e5b-aa15-49ee-9270-e7aa3d21721a", SubcontextID = "E4_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("903471d0-1b10-4d8a-9c1a-e811d77cf726"), Name = "903471d0-1b10-4d8a-9c1a-e811d77cf726", SubcontextID = "E4_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("5ed85df5-2a97-4f2c-a06d-1772f3e0c7b3"), Name = "5ed85df5-2a97-4f2c-a06d-1772f3e0c7b3", SubcontextID = "E4_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("75e0393e-d7f7-484c-b055-1c5fad808ae7"), Name = "75e0393e-d7f7-484c-b055-1c5fad808ae7", SubcontextID = "E4_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("34956e73-4f13-4646-8f4d-07b62559027a"), Name = "34956e73-4f13-4646-8f4d-07b62559027a", SubcontextID = "E4_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("b1f81b22-d6bc-4e2d-8895-eb77c0d00848"), Name = "b1f81b22-d6bc-4e2d-8895-eb77c0d00848", SubcontextID = "E4_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("d4e9718a-2d53-4be9-b6cd-a79894924e78"), Name = "d4e9718a-2d53-4be9-b6cd-a79894924e78", SubcontextID = "E4_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("56d6b6ee-9832-4a92-be86-87fa04ba3fa0"), Name = "56d6b6ee-9832-4a92-be86-87fa04ba3fa0", SubcontextID = "E4_8A", Conditions = new string[] { "5fbcea4a-946a-46ac-a6fe-e0c79926eca0", "b3d444cb-ca6a-4d14-8749-49ad24a257cf", "f6260f05-6043-4f7c-98dc-81f68b7764ab",  } },
+            new CinematicObject { GUID = new Guid("3d60e237-479c-4558-a83a-01ac61477a18"), Name = "3d60e237-479c-4558-a83a-01ac61477a18", SubcontextID = "E4_8A", Conditions = new string[] { "19d198fd-4d74-4538-8506-4031b4161aaa", "2309b34f-91dc-4b8a-876d-2e36b138d955", "29410829-de4a-4c02-b37d-60281d6bb05a", "40d3197e-78f7-46b5-b262-02364519bf5f", "b7665765-383a-465a-9cd7-dfc7f060b368",  } },
+            new CinematicObject { GUID = new Guid("38ccc6ef-d341-4227-a0c7-d08fd7052645"), Name = "38ccc6ef-d341-4227-a0c7-d08fd7052645", SubcontextID = "E4_8A", Conditions = new string[] { "0d899e6e-31fb-473d-9fdb-7ff8fed39e63", "1290aeb7-124d-41f4-8685-ab304cc04a00", "63dd2506-d782-45f2-8081-e35568d3e464", "d72a1a92-c872-4bac-8b47-7cf9de6a4e8f",  } },
+            new CinematicObject { GUID = new Guid("1926bacd-3451-457a-8bd1-41f691d55b18"), Name = "1926bacd-3451-457a-8bd1-41f691d55b18", SubcontextID = "E4_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("079376ca-8de3-414f-9930-cbe451fafeb5"), Name = "079376ca-8de3-414f-9930-cbe451fafeb5", SubcontextID = "E4_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("66e1bc7b-e74d-4534-915a-74fa71a5b49c"), Name = "66e1bc7b-e74d-4534-915a-74fa71a5b49c", SubcontextID = "E4_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("99e13961-3afc-4765-955a-e328ae188c2e"), Name = "99e13961-3afc-4765-955a-e328ae188c2e", SubcontextID = "E4_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("243ae20a-7b82-4619-9917-d50fc2b5136d"), Name = "243ae20a-7b82-4619-9917-d50fc2b5136d", SubcontextID = "E4_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("2659c133-a2bd-409c-984e-306e30c39b90"), Name = "2659c133-a2bd-409c-984e-306e30c39b90", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("8cebba0b-db91-4a33-93d7-4dd77554f81e"), Name = "8cebba0b-db91-4a33-93d7-4dd77554f81e", SubcontextID = "E4_9A", Conditions = new string[] { "37e1b9a2-3d01-448e-8ee2-5dfd56f008b5", "4b1c1533-9ee2-40e8-8475-373f00a58aec", "93922b94-b8f1-4db1-990a-a9c775df0623", "e8149f6b-0159-4bd6-b373-c700862c4de3",  } },
+            new CinematicObject { GUID = new Guid("8a045ffb-7e8b-4ee5-bede-cd1e0a9bebe9"), Name = "8a045ffb-7e8b-4ee5-bede-cd1e0a9bebe9", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("b2e6a14e-ec73-4b01-8e45-70b333f5657a"), Name = "b2e6a14e-ec73-4b01-8e45-70b333f5657a", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("ab141a82-cf84-49ea-939b-64d2f9271d67"), Name = "ab141a82-cf84-49ea-939b-64d2f9271d67", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("85b8a761-2d0e-4a48-8d9e-dce77f426a48"), Name = "85b8a761-2d0e-4a48-8d9e-dce77f426a48", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("1417201b-4753-43e6-8672-2c868c43043e"), Name = "1417201b-4753-43e6-8672-2c868c43043e", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("8c6869a1-be9a-4382-8979-49f85f752f21"), Name = "8c6869a1-be9a-4382-8979-49f85f752f21", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("daa8371d-94b6-4106-8d6b-71a22bf6702a"), Name = "daa8371d-94b6-4106-8d6b-71a22bf6702a", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("28a0de4e-ba45-47c2-bf3e-3122998df4d8"), Name = "28a0de4e-ba45-47c2-bf3e-3122998df4d8", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("9af478f1-ddb5-4bf2-8935-8b1ba9ac2726"), Name = "9af478f1-ddb5-4bf2-8935-8b1ba9ac2726", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("c05e3b8e-fd51-45dc-ad2c-b189d8506cf9"), Name = "c05e3b8e-fd51-45dc-ad2c-b189d8506cf9", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("310907f4-a0a2-4c7c-8eab-efedbdcef6e2"), Name = "310907f4-a0a2-4c7c-8eab-efedbdcef6e2", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("51b06fbe-ba52-4efe-961f-6354cd0ba1ae"), Name = "51b06fbe-ba52-4efe-961f-6354cd0ba1ae", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("352934ae-b61a-4e88-8d24-d8f374c34c6d"), Name = "352934ae-b61a-4e88-8d24-d8f374c34c6d", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("8476e354-6125-41e7-992f-35ce3f664dbf"), Name = "8476e354-6125-41e7-992f-35ce3f664dbf", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("276c9f70-4cf3-43ac-8a4c-2066bbb20586"), Name = "276c9f70-4cf3-43ac-8a4c-2066bbb20586", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("ae4378a6-0ccc-42ef-ab54-1fdb5456882b"), Name = "ae4378a6-0ccc-42ef-ab54-1fdb5456882b", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("3aec7511-c792-49f1-ade5-3e592938ba66"), Name = "3aec7511-c792-49f1-ade5-3e592938ba66", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("4a81c2cb-0e9d-4e51-80a9-d65fd5241088"), Name = "4a81c2cb-0e9d-4e51-80a9-d65fd5241088", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("432777df-8a8b-4b14-a4f6-efb68e2378cb"), Name = "432777df-8a8b-4b14-a4f6-efb68e2378cb", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("ed2649b7-8628-4020-9bb4-ae9afba32ace"), Name = "ed2649b7-8628-4020-9bb4-ae9afba32ace", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("a17f9b32-42b5-4de4-a34f-2a988ca45a49"), Name = "a17f9b32-42b5-4de4-a34f-2a988ca45a49", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("5f84d596-8f55-48ad-b197-a63fe04c9efc"), Name = "5f84d596-8f55-48ad-b197-a63fe04c9efc", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("10493db8-9bdb-4aee-9d71-320026c6a468"), Name = "10493db8-9bdb-4aee-9d71-320026c6a468", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("89495ab4-3f5c-47d0-9f00-73ddd640a101"), Name = "89495ab4-3f5c-47d0-9f00-73ddd640a101", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("8dea1a56-ec6f-4c59-94e8-5827e75ba4e3"), Name = "8dea1a56-ec6f-4c59-94e8-5827e75ba4e3", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("73ef2f35-b642-4fa7-91fc-1eaf2a6388ad"), Name = "73ef2f35-b642-4fa7-91fc-1eaf2a6388ad", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("8d26e0fd-c717-436f-a11e-d84e9e9a29e4"), Name = "8d26e0fd-c717-436f-a11e-d84e9e9a29e4", SubcontextID = "E4_9A", Conditions = new string[] { "1e7dfda1-2420-4ce3-b4ce-fd381b52086b", "399f721a-3e68-4150-950c-9bf4e753f4cc", "3d63d1ea-33ef-429c-b4d3-c04686131dcf", "9c512baf-cfdd-4083-8606-87d37188054b", "a3bcd43e-c4bb-43f7-b4f9-6fca1d3e83ea", "c693dddd-61b9-4b6f-bd62-c0fa08be46be",  } },
+            new CinematicObject { GUID = new Guid("f6832d47-899e-46a2-91d6-221317d5cccb"), Name = "f6832d47-899e-46a2-91d6-221317d5cccb", SubcontextID = "E4_9A", Conditions = new string[] { "167bbcf4-9e34-48e7-a89e-14c2558b61dd", "492d0746-fc51-40e3-90a8-a43c33aacac8", "766f7b20-9253-4380-a6a9-baa358b4657d",  } },
+            new CinematicObject { GUID = new Guid("88c2469e-fdb0-4344-bb66-bc61f2886fe6"), Name = "88c2469e-fdb0-4344-bb66-bc61f2886fe6", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("9debbdef-7f7c-418b-bafb-b5b717b1f1dd"), Name = "9debbdef-7f7c-418b-bafb-b5b717b1f1dd", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("f1363b32-b5d4-4e54-9a82-a9c214de10aa"), Name = "f1363b32-b5d4-4e54-9a82-a9c214de10aa", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("32863aa2-d61e-4ce9-9a3f-d44b340092bb"), Name = "32863aa2-d61e-4ce9-9a3f-d44b340092bb", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("d109a9b7-a969-4f16-a4ba-dfc8c01d8580"), Name = "d109a9b7-a969-4f16-a4ba-dfc8c01d8580", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("4746896b-fa34-4a48-b0ce-795558e62739"), Name = "4746896b-fa34-4a48-b0ce-795558e62739", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("6ef9fd87-dcab-486c-a158-0921d95527d4"), Name = "6ef9fd87-dcab-486c-a158-0921d95527d4", SubcontextID = "E4_9A", Conditions = new string[] { "0526fcd8-11f8-42ee-9ea6-7da391c5573e", "0911f024-9df0-4bc5-9e9f-db104ff4bcc7",  } },
+            new CinematicObject { GUID = new Guid("2ece7bf7-52c1-4dad-8f2d-1bab6b2b93ca"), Name = "2ece7bf7-52c1-4dad-8f2d-1bab6b2b93ca", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("4aca8792-ce9e-41e0-af87-c322e237dbe2"), Name = "4aca8792-ce9e-41e0-af87-c322e237dbe2", SubcontextID = "E4_9A", Conditions = new string[] { "c34fe71b-42c0-4b62-8144-d0ffa69fe950", "c9ec8653-2770-4c75-9c0b-390b309c06dc",  } },
+            new CinematicObject { GUID = new Guid("22cddf3a-9f47-4830-a863-6d07eebe6ae9"), Name = "22cddf3a-9f47-4830-a863-6d07eebe6ae9", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("6dfc98e0-7a11-4098-8550-fa07c68538e5"), Name = "6dfc98e0-7a11-4098-8550-fa07c68538e5", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("47f63104-8e69-4936-a89e-641844ce6f3b"), Name = "47f63104-8e69-4936-a89e-641844ce6f3b", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("b652b877-670d-4c09-871c-e44ea1036372"), Name = "b652b877-670d-4c09-871c-e44ea1036372", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("713d7e6e-3d81-4cab-a195-7645838ce846"), Name = "713d7e6e-3d81-4cab-a195-7645838ce846", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("21714829-b58f-44cd-b27f-c0f44ba94a99"), Name = "21714829-b58f-44cd-b27f-c0f44ba94a99", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("b1fd224e-1560-4494-904e-cf3c9ee72e6e"), Name = "b1fd224e-1560-4494-904e-cf3c9ee72e6e", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("36d5b40b-7e0d-4b87-9cd0-86be881588c0"), Name = "36d5b40b-7e0d-4b87-9cd0-86be881588c0", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("dfa3a8e4-e95e-4042-a2c6-eb2642297004"), Name = "dfa3a8e4-e95e-4042-a2c6-eb2642297004", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("941bb340-f932-4676-8fa6-9f70dd42a68e"), Name = "941bb340-f932-4676-8fa6-9f70dd42a68e", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("bc7c9b7f-d3d6-40a6-b96b-d10699e2736d"), Name = "bc7c9b7f-d3d6-40a6-b96b-d10699e2736d", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("39e9cead-ee26-4462-87f5-8bf7aac607be"), Name = "39e9cead-ee26-4462-87f5-8bf7aac607be", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("f53fbf00-c868-4ebd-8406-84fa0f183389"), Name = "f53fbf00-c868-4ebd-8406-84fa0f183389", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("ed27fc4e-ce32-4eb0-93a4-ef9085db8e3f"), Name = "ed27fc4e-ce32-4eb0-93a4-ef9085db8e3f", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("b15c4996-b71c-4e1c-84bd-9f37bff71d02"), Name = "b15c4996-b71c-4e1c-84bd-9f37bff71d02", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("475a5636-cc80-427a-a605-1a1ed3ad4c8d"), Name = "475a5636-cc80-427a-a605-1a1ed3ad4c8d", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("85361476-58ef-448e-802d-f953754c77b6"), Name = "85361476-58ef-448e-802d-f953754c77b6", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("1961cad4-d62d-4cd5-9f2b-bd1f2ccf4108"), Name = "1961cad4-d62d-4cd5-9f2b-bd1f2ccf4108", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("b9ca8a5b-dfb3-4af3-be1c-464d1c742b25"), Name = "b9ca8a5b-dfb3-4af3-be1c-464d1c742b25", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("5be4548e-b4e6-42d4-9fb1-4d95666a971e"), Name = "5be4548e-b4e6-42d4-9fb1-4d95666a971e", SubcontextID = "E5_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("1cbe3cb7-5657-4de0-a1bd-eb48f88b6828"), Name = "1cbe3cb7-5657-4de0-a1bd-eb48f88b6828", SubcontextID = "E5_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("29761212-364e-4ca8-9168-bbaa4ee79aa1"), Name = "29761212-364e-4ca8-9168-bbaa4ee79aa1", SubcontextID = "E5_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("e8f4275d-862a-4c08-a831-17fc2027f47c"), Name = "e8f4275d-862a-4c08-a831-17fc2027f47c", SubcontextID = "E5_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("c2ec8ec1-002f-4c11-9919-de37a2f9e4d7"), Name = "c2ec8ec1-002f-4c11-9919-de37a2f9e4d7", SubcontextID = "E5_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("1e2de1d7-5a41-464b-9067-aaa7ce71131c"), Name = "1e2de1d7-5a41-464b-9067-aaa7ce71131c", SubcontextID = "E5_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("d34ac8a7-5ce6-498c-9868-d4b0e14d3ccd"), Name = "d34ac8a7-5ce6-498c-9868-d4b0e14d3ccd", SubcontextID = "E5_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("e36b46e8-6330-456c-bf6f-aa6849483731"), Name = "e36b46e8-6330-456c-bf6f-aa6849483731", SubcontextID = "E5_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("af838a82-67ba-4aa3-8367-a7bd7ea103bb"), Name = "af838a82-67ba-4aa3-8367-a7bd7ea103bb", SubcontextID = "E5_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("c95f1d9a-5c36-45b9-b39f-24c3d0cf0cf1"), Name = "c95f1d9a-5c36-45b9-b39f-24c3d0cf0cf1", SubcontextID = "E5_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("fba4d561-b4cb-4dc7-a999-376394147181"), Name = "fba4d561-b4cb-4dc7-a999-376394147181", SubcontextID = "E5_1A", Conditions = new string[] { "cd9c35bc-11c6-41d2-bce3-4ab35adf2019", "e74a7a10-bba1-48b2-b0e9-676551c9cfa1",  } },
+            new CinematicObject { GUID = new Guid("1fee6248-6008-4a02-a196-4425690f30a9"), Name = "1fee6248-6008-4a02-a196-4425690f30a9", SubcontextID = "E5_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("bcb37827-9844-4f6c-8bd6-1d72f1a59239"), Name = "bcb37827-9844-4f6c-8bd6-1d72f1a59239", SubcontextID = "E5_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("d3ffddc1-2d90-483a-8ee6-f960bf140693"), Name = "d3ffddc1-2d90-483a-8ee6-f960bf140693", SubcontextID = "E5_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("7f446810-8d98-492d-b655-e9da7a2fa025"), Name = "7f446810-8d98-492d-b655-e9da7a2fa025", SubcontextID = "E5_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("5cd839a8-bb03-4ad1-aa25-ebfcebc7ffee"), Name = "5cd839a8-bb03-4ad1-aa25-ebfcebc7ffee", SubcontextID = "E5_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("343b809b-2fec-486a-9377-ba1ca8b8956c"), Name = "343b809b-2fec-486a-9377-ba1ca8b8956c", SubcontextID = "E5_1A", Conditions = new string[] { "09fdc241-5573-40e5-915f-b3bc3938e6e2", "4a664646-0eea-4b7c-8ff9-2213e8574999",  } },
+            new CinematicObject { GUID = new Guid("b5d7edb3-d2b1-4f0f-8936-476c95b80375"), Name = "b5d7edb3-d2b1-4f0f-8936-476c95b80375", SubcontextID = "E5_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("0b611caa-3425-4fa6-a935-780cff3e0bbb"), Name = "0b611caa-3425-4fa6-a935-780cff3e0bbb", SubcontextID = "E5_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("4c291b1c-33de-4179-8d3c-e9e14f523d0f"), Name = "4c291b1c-33de-4179-8d3c-e9e14f523d0f", SubcontextID = "E5_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("cc3f873b-604d-4120-996b-e6972ebd3deb"), Name = "cc3f873b-604d-4120-996b-e6972ebd3deb", SubcontextID = "E5_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("ab12e05d-41fc-4b82-bad5-eab24924370f"), Name = "ab12e05d-41fc-4b82-bad5-eab24924370f", SubcontextID = "E5_1A", Conditions = new string[] { "1fe9c27d-630e-491b-b77c-67657b2105d0", "26b1b3b3-9a68-4aa0-86d3-c94f16e4f7e1", "5683f6ef-27e9-4dd8-8bbf-d4e13c31911c", "5a44a61e-72c8-4171-a5a5-30d95d061505", "c75348e8-40d0-44da-976a-8c14f1f38cf3", "eed2eee3-aa5c-41a9-9757-4253bfbbb64d",  } },
+            new CinematicObject { GUID = new Guid("7b11a3d7-9e55-4e96-bbe4-d62c21c6aec4"), Name = "7b11a3d7-9e55-4e96-bbe4-d62c21c6aec4", SubcontextID = "E5_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("ac06b237-e9f1-4b8c-bbe0-67c15cd74802"), Name = "ac06b237-e9f1-4b8c-bbe0-67c15cd74802", SubcontextID = "E5_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("8e4ec7a9-6d17-4d88-a69d-c22fb7b699ec"), Name = "8e4ec7a9-6d17-4d88-a69d-c22fb7b699ec", SubcontextID = "E5_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("2056c574-2b51-4ae5-90aa-1c3d74e8ecfc"), Name = "2056c574-2b51-4ae5-90aa-1c3d74e8ecfc", SubcontextID = "E5_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("121d1433-e412-42f5-bfc2-2ef5b347551b"), Name = "121d1433-e412-42f5-bfc2-2ef5b347551b", SubcontextID = "E5_1A", Conditions = new string[] { "42bef2c8-587a-422f-a21a-0460d65ca2f0", "698ed75c-3ced-469b-96f6-34db02d25ff0",  } },
+            new CinematicObject { GUID = new Guid("2d96b472-55ca-446a-9496-4ea69d7bb1b5"), Name = "2d96b472-55ca-446a-9496-4ea69d7bb1b5", SubcontextID = "E5_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("6778bc62-e79f-40f3-bd74-ca085671a01d"), Name = "6778bc62-e79f-40f3-bd74-ca085671a01d", SubcontextID = "E5_1A", Conditions = new string[] { "4119c111-bede-4b4e-b11c-b313c86d2633", "818e0cba-1f61-411b-8560-cf338f302023",  } },
+            new CinematicObject { GUID = new Guid("15107c60-df86-4eb5-8b15-0508c9acf3d9"), Name = "15107c60-df86-4eb5-8b15-0508c9acf3d9", SubcontextID = "E5_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("479afb79-a729-434f-acd6-d2a2c15bb494"), Name = "479afb79-a729-434f-acd6-d2a2c15bb494", SubcontextID = "E5_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("841d6b8d-9dda-4a0f-9949-dea3df772324"), Name = "841d6b8d-9dda-4a0f-9949-dea3df772324", SubcontextID = "E5_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("9595750e-be48-4992-854e-4a7c1cf94869"), Name = "9595750e-be48-4992-854e-4a7c1cf94869", SubcontextID = "E5_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("5326442b-c7f2-4615-b8d6-70f6e602c0ed"), Name = "5326442b-c7f2-4615-b8d6-70f6e602c0ed", SubcontextID = "E5_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("55a7e6a9-f76a-4407-9827-93c38123f3ba"), Name = "55a7e6a9-f76a-4407-9827-93c38123f3ba", SubcontextID = "E5_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("16c39a9b-83f6-4816-833a-a26111656da9"), Name = "16c39a9b-83f6-4816-833a-a26111656da9", SubcontextID = "E5_1A", Conditions = new string[] { "dcb3fe36-49cd-47e6-a166-42296523ba59", "eb4f9173-771b-4ef5-98cb-fe74ea8a2164",  } },
+            new CinematicObject { GUID = new Guid("792d3f61-a981-4c63-824d-867dc5354e9a"), Name = "792d3f61-a981-4c63-824d-867dc5354e9a", SubcontextID = "E5_2A", Conditions = new string[] { "033ff387-e88f-408c-972f-edb6d52b2bd1", "0fddd262-9c6c-4c46-a454-346e04132638",  } },
+            new CinematicObject { GUID = new Guid("80b73bce-bbea-4e3a-a671-10c2d2775ccc"), Name = "80b73bce-bbea-4e3a-a671-10c2d2775ccc", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("71d24579-0e43-4c8b-ab8d-7d74382e58f9"), Name = "71d24579-0e43-4c8b-ab8d-7d74382e58f9", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("29db46c2-ff80-45e2-a9d1-9c0f3a99f6db"), Name = "29db46c2-ff80-45e2-a9d1-9c0f3a99f6db", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("3fedebf4-de3f-4aa3-b04a-ccdba40fdfb5"), Name = "3fedebf4-de3f-4aa3-b04a-ccdba40fdfb5", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("d89b41c3-a4b8-4805-a17f-910e1802d613"), Name = "d89b41c3-a4b8-4805-a17f-910e1802d613", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("803209c7-15f2-4309-a5eb-2a8e36da629f"), Name = "803209c7-15f2-4309-a5eb-2a8e36da629f", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("bf273972-2e1e-4065-b8b1-e4b5681985f1"), Name = "bf273972-2e1e-4065-b8b1-e4b5681985f1", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("0c658697-f798-46e2-9e11-614467896045"), Name = "0c658697-f798-46e2-9e11-614467896045", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("f95f4cf5-9551-4551-859a-85be360871ff"), Name = "f95f4cf5-9551-4551-859a-85be360871ff", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("7797a213-d8a2-49ab-b329-b325be4fbc8c"), Name = "7797a213-d8a2-49ab-b329-b325be4fbc8c", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("1869d805-6839-48b3-90fa-d250dda7e0a2"), Name = "1869d805-6839-48b3-90fa-d250dda7e0a2", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("02d5f788-40cb-4471-a53b-f46033f174d1"), Name = "02d5f788-40cb-4471-a53b-f46033f174d1", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("9d1675fc-6567-4be2-87c8-0c78b2ee7ec8"), Name = "9d1675fc-6567-4be2-87c8-0c78b2ee7ec8", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("ee36f692-0d38-4701-9e40-254fd199c597"), Name = "ee36f692-0d38-4701-9e40-254fd199c597", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("e0c8fa5a-0117-41d3-abc0-257cd2bd0dc5"), Name = "e0c8fa5a-0117-41d3-abc0-257cd2bd0dc5", SubcontextID = "E5_2A", Conditions = new string[] { "6c9d01d4-4d94-4b8b-a375-ccad52876560", "dcdfa102-613f-40b4-a109-896ce81d1cf3",  } },
+            new CinematicObject { GUID = new Guid("04095305-620f-4f35-9379-da2457634b55"), Name = "04095305-620f-4f35-9379-da2457634b55", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("849de65e-d5c6-4b44-87de-f2c666791f22"), Name = "849de65e-d5c6-4b44-87de-f2c666791f22", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("2b2b46d1-29f0-42e4-baaa-d96fdb67a36f"), Name = "2b2b46d1-29f0-42e4-baaa-d96fdb67a36f", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("dc4c59d9-a8d9-4ddb-b915-6536c5beaa86"), Name = "dc4c59d9-a8d9-4ddb-b915-6536c5beaa86", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("e9e883cb-5603-48e7-99eb-b6fa4f4e8212"), Name = "e9e883cb-5603-48e7-99eb-b6fa4f4e8212", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("b67e72b7-b022-40c1-878b-7ba5a15a5948"), Name = "b67e72b7-b022-40c1-878b-7ba5a15a5948", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("0d58374e-2a73-4bd7-b5ea-d06c17bbce85"), Name = "0d58374e-2a73-4bd7-b5ea-d06c17bbce85", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("231b0e34-2887-4df9-87e1-4b1c7bfd0236"), Name = "231b0e34-2887-4df9-87e1-4b1c7bfd0236", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("dcbd835e-cda5-4fce-84e8-b75db8b4a184"), Name = "dcbd835e-cda5-4fce-84e8-b75db8b4a184", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("adaff01a-582d-41af-9999-7c62b6d063e3"), Name = "adaff01a-582d-41af-9999-7c62b6d063e3", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("f6551a7c-51fb-4f05-8629-f9f48613e8d5"), Name = "f6551a7c-51fb-4f05-8629-f9f48613e8d5", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("572b26d2-90ea-4baf-a1e1-8d49c337a8a5"), Name = "572b26d2-90ea-4baf-a1e1-8d49c337a8a5", SubcontextID = "E5_2A", Conditions = new string[] { "29fb0e53-0615-4508-bdbd-8aa5e6a2159e", "399d64b2-8629-40e6-bbad-30a881b27a8a", "5cf976e2-5680-4ddc-9b53-ad416ada1a27", "9561790d-8911-43df-8669-289f326e11bc", "b2029d8b-0d1d-4f08-aa45-12725a9db311", "bd73ca21-e7e0-4a56-92bf-dc34112f16ac",  } },
+            new CinematicObject { GUID = new Guid("eac8524a-367c-49ab-8be6-c18399cd3049"), Name = "eac8524a-367c-49ab-8be6-c18399cd3049", SubcontextID = "E5_2A", Conditions = new string[] { "268074fd-6cb3-42df-b84f-ed5e3af037d0", "54d571fb-ae96-4560-94ce-cc9b4657e258", "e6920dc7-a36f-4a58-85fd-317a2e132f34",  } },
+            new CinematicObject { GUID = new Guid("7df84dcd-b99e-407c-a1b5-2add02e13689"), Name = "7df84dcd-b99e-407c-a1b5-2add02e13689", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("20204f2b-56ab-40c6-9031-61a38451df5e"), Name = "20204f2b-56ab-40c6-9031-61a38451df5e", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("148067b4-8a5d-49b3-885f-4682da3f82a8"), Name = "148067b4-8a5d-49b3-885f-4682da3f82a8", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("924505fe-9bb1-430d-af4a-c7638754da92"), Name = "924505fe-9bb1-430d-af4a-c7638754da92", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("7c7c1571-dc3e-4235-82af-a5d6b1d109b1"), Name = "7c7c1571-dc3e-4235-82af-a5d6b1d109b1", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("5c93a446-4d74-4e07-a00b-3f6a39e929e9"), Name = "5c93a446-4d74-4e07-a00b-3f6a39e929e9", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("a387de79-92a0-4cf4-8939-19c11cfaeb82"), Name = "a387de79-92a0-4cf4-8939-19c11cfaeb82", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("6c74c2cc-6b4f-4b60-aba9-e6c766cda9a9"), Name = "6c74c2cc-6b4f-4b60-aba9-e6c766cda9a9", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("b8776387-f213-446b-afca-8e8bf0e7d013"), Name = "b8776387-f213-446b-afca-8e8bf0e7d013", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("6647e2af-b8cb-4327-96b1-66424a35ddd2"), Name = "6647e2af-b8cb-4327-96b1-66424a35ddd2", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("71a5f69f-fcb0-4179-b12d-88984c264343"), Name = "71a5f69f-fcb0-4179-b12d-88984c264343", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("04190cf7-813d-4df3-8708-a1187c2d4417"), Name = "04190cf7-813d-4df3-8708-a1187c2d4417", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("d0e2a6da-eb25-47ea-bed9-e8cddb6df878"), Name = "d0e2a6da-eb25-47ea-bed9-e8cddb6df878", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("d8e8cf51-9b0e-42e8-8d0e-0546d87d9ebf"), Name = "d8e8cf51-9b0e-42e8-8d0e-0546d87d9ebf", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("8aee1c68-2468-40bb-b719-6f9a44a98194"), Name = "8aee1c68-2468-40bb-b719-6f9a44a98194", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("ef0ea6e8-1713-4241-ad87-26d89e82af11"), Name = "ef0ea6e8-1713-4241-ad87-26d89e82af11", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("c5b81fb4-1de0-4244-a2c6-8389c509ee37"), Name = "c5b81fb4-1de0-4244-a2c6-8389c509ee37", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("010bb63e-41c5-42fd-a13d-2111ab8ddc3e"), Name = "010bb63e-41c5-42fd-a13d-2111ab8ddc3e", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("839d81c3-de5d-43ca-873d-5d842ad24ef3"), Name = "839d81c3-de5d-43ca-873d-5d842ad24ef3", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("faab15a4-a557-4585-80c0-ed0ea2fc6a2e"), Name = "faab15a4-a557-4585-80c0-ed0ea2fc6a2e", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("783b3b44-d3ca-4b4f-baa3-a2f79b1284cb"), Name = "783b3b44-d3ca-4b4f-baa3-a2f79b1284cb", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("ace17530-db53-4be3-9250-19d01a24608b"), Name = "ace17530-db53-4be3-9250-19d01a24608b", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("dce7086b-e699-4a6e-a0d6-ea79cff77b24"), Name = "dce7086b-e699-4a6e-a0d6-ea79cff77b24", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("a03b946b-35c3-43ed-877b-4f718fb04bc4"), Name = "a03b946b-35c3-43ed-877b-4f718fb04bc4", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("df086267-e69b-4353-8d37-afd55e88902f"), Name = "df086267-e69b-4353-8d37-afd55e88902f", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("34f0430a-e83b-4fdb-bd0a-8dad35a2ba57"), Name = "34f0430a-e83b-4fdb-bd0a-8dad35a2ba57", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("1cc276aa-248a-46dc-9571-1a9144cbae77"), Name = "1cc276aa-248a-46dc-9571-1a9144cbae77", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("d505578f-5c27-407c-acd1-dc817857eb51"), Name = "d505578f-5c27-407c-acd1-dc817857eb51", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("7874ea54-6730-4205-9e2f-e950adb51a29"), Name = "7874ea54-6730-4205-9e2f-e950adb51a29", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("70168de0-860b-407f-9e1f-22f177ea648d"), Name = "70168de0-860b-407f-9e1f-22f177ea648d", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("05e6b890-38e6-4601-8278-6038f4c0fb5d"), Name = "05e6b890-38e6-4601-8278-6038f4c0fb5d", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("5f02f318-8699-4778-a5ce-41810affb078"), Name = "5f02f318-8699-4778-a5ce-41810affb078", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("1f24de50-5155-44ec-a6bc-7fed0b6dda4a"), Name = "1f24de50-5155-44ec-a6bc-7fed0b6dda4a", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("9d9c2e92-3370-4ecc-abea-52f630e14919"), Name = "9d9c2e92-3370-4ecc-abea-52f630e14919", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("329936c4-3921-4482-9822-be580c9f28c2"), Name = "329936c4-3921-4482-9822-be580c9f28c2", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("0369e1db-9676-4556-8359-41ef3f83c03d"), Name = "0369e1db-9676-4556-8359-41ef3f83c03d", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("eb558c18-30e9-4374-983b-91da86584f8a"), Name = "eb558c18-30e9-4374-983b-91da86584f8a", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("a4d9ffb9-70fc-47d5-ae06-b47957087ab1"), Name = "a4d9ffb9-70fc-47d5-ae06-b47957087ab1", SubcontextID = "E5_2A", Conditions = new string[] { "86eb4c5a-a6b8-4465-8794-82e74d3d03e9", "c1bf6fc0-7d37-4274-8ecd-f1dd9b545fd7",  } },
+            new CinematicObject { GUID = new Guid("0e0a10c8-50c1-45ea-ae90-c73b76484cde"), Name = "0e0a10c8-50c1-45ea-ae90-c73b76484cde", SubcontextID = "E5_3A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("b5984dfc-e261-483a-aa72-587308ec1899"), Name = "b5984dfc-e261-483a-aa72-587308ec1899", SubcontextID = "E5_3A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("3a22e879-a090-4ceb-a707-39fd1599454c"), Name = "3a22e879-a090-4ceb-a707-39fd1599454c", SubcontextID = "E5_3A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("7ce1c07e-16bf-4c27-9cc6-fbbb8e6a26b7"), Name = "7ce1c07e-16bf-4c27-9cc6-fbbb8e6a26b7", SubcontextID = "E5_3A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("d63d2764-354e-48b0-8ac8-c8475346eb01"), Name = "d63d2764-354e-48b0-8ac8-c8475346eb01", SubcontextID = "E5_3A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("e83d23f4-6d29-47aa-ac45-f42cc990a3cb"), Name = "e83d23f4-6d29-47aa-ac45-f42cc990a3cb", SubcontextID = "E5_3A", Conditions = new string[] { "9759dae8-b9b5-45e7-a9ad-f3fe5947306e", "b6107a0f-6275-4f39-9841-b6ff73f21e76",  } },
+            new CinematicObject { GUID = new Guid("ec744992-2ee0-46aa-8597-bce117066eef"), Name = "ec744992-2ee0-46aa-8597-bce117066eef", SubcontextID = "E5_3A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("97945fc3-6f21-49fc-8902-6eb99680908d"), Name = "97945fc3-6f21-49fc-8902-6eb99680908d", SubcontextID = "E5_3A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("1f6b7ba2-0244-429d-9dd7-c48ba49d1a54"), Name = "1f6b7ba2-0244-429d-9dd7-c48ba49d1a54", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("53ad724c-3522-404c-bbd0-c15cddae41ed"), Name = "53ad724c-3522-404c-bbd0-c15cddae41ed", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("40a64eef-3754-4a0a-b75a-f8dabf380508"), Name = "40a64eef-3754-4a0a-b75a-f8dabf380508", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("58ec1e07-9c54-4b72-af1e-3a25243d2404"), Name = "58ec1e07-9c54-4b72-af1e-3a25243d2404", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("d07a80ed-5a82-478c-bc1e-46571b6fa036"), Name = "d07a80ed-5a82-478c-bc1e-46571b6fa036", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("67a88a98-7567-402c-8daa-627106e26280"), Name = "67a88a98-7567-402c-8daa-627106e26280", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("7da3ff3b-af4c-4c5a-9ca6-5b4ceaec89c3"), Name = "7da3ff3b-af4c-4c5a-9ca6-5b4ceaec89c3", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("507b378a-44da-4b59-9b8c-a7c499acf6d0"), Name = "507b378a-44da-4b59-9b8c-a7c499acf6d0", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("23bc9969-5107-4461-af27-8c74b45db26b"), Name = "23bc9969-5107-4461-af27-8c74b45db26b", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("217cdd74-c33f-43b4-8aea-9d897bea065c"), Name = "217cdd74-c33f-43b4-8aea-9d897bea065c", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("71c3bb71-4a1c-4045-8e90-6d492fe77274"), Name = "71c3bb71-4a1c-4045-8e90-6d492fe77274", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("0a56dbd6-f655-4502-8a95-514339a91280"), Name = "0a56dbd6-f655-4502-8a95-514339a91280", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("42a8dba9-e26f-44d7-be34-0ad41de2bb8a"), Name = "42a8dba9-e26f-44d7-be34-0ad41de2bb8a", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("74c2bb5b-c4d5-4767-8eaa-129afd6df9ce"), Name = "74c2bb5b-c4d5-4767-8eaa-129afd6df9ce", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("a51488e0-a836-4103-bce3-8fb2ec440ee0"), Name = "a51488e0-a836-4103-bce3-8fb2ec440ee0", SubcontextID = "E5_4A", Conditions = new string[] { "2ae9f1d5-567b-4f55-95cb-d06f63440cfe", "3ac4fd09-b167-40ef-9c83-5f4853415c4c",  } },
+            new CinematicObject { GUID = new Guid("48f84f3d-93f7-4eee-8df7-d9eff51b6011"), Name = "48f84f3d-93f7-4eee-8df7-d9eff51b6011", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("229e6cea-f13d-4eee-b752-4d93a989ad5a"), Name = "229e6cea-f13d-4eee-b752-4d93a989ad5a", SubcontextID = "E5_4A", Conditions = new string[] { "24102324-6df2-47aa-8bdf-edbb3f11c662", "824e9f6c-009d-47a9-b184-ab23508b9bf4", "8fb893b7-8824-41eb-a52d-6a985b7c0f0e", "a4ff6829-fe99-4b48-b8f6-f9b05e56b7fd",  } },
+            new CinematicObject { GUID = new Guid("affee1e0-76ba-4f00-af3e-8deae10b43de"), Name = "affee1e0-76ba-4f00-af3e-8deae10b43de", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("8169fc0f-c875-42d3-919e-794502beae63"), Name = "8169fc0f-c875-42d3-919e-794502beae63", SubcontextID = "E5_4A", Conditions = new string[] { "0636bec7-1b2c-4c03-a897-878d0dc05782", "2e5660b1-96af-45a6-8789-c5b09cb0fdaa", "31de700d-85f3-4148-b39e-88c347983ea8", "6f0add52-c7b0-407c-b77f-f32a7973b8fa", "de9d4e90-f263-42b2-b96a-17f97dafa47a", "fe13a09d-1ee5-467f-bd06-f6ad5ac3a2d0",  } },
+            new CinematicObject { GUID = new Guid("6834a265-a606-4259-bbe0-b850c03ace92"), Name = "6834a265-a606-4259-bbe0-b850c03ace92", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("ea1f1025-2619-41b1-bb43-ff6d6f9c887b"), Name = "ea1f1025-2619-41b1-bb43-ff6d6f9c887b", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("e1e16ab8-7b03-4aa1-bbca-1a21b5e0e087"), Name = "e1e16ab8-7b03-4aa1-bbca-1a21b5e0e087", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("88a2c386-bd00-48a7-8ef0-26d5b50d3d30"), Name = "88a2c386-bd00-48a7-8ef0-26d5b50d3d30", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("509c933b-d798-4451-995e-1552c081581b"), Name = "509c933b-d798-4451-995e-1552c081581b", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("b7eaa6c1-552e-4d79-badb-faecf8532ae1"), Name = "b7eaa6c1-552e-4d79-badb-faecf8532ae1", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("419fdb4f-55cc-436d-a79f-3a6533760c36"), Name = "419fdb4f-55cc-436d-a79f-3a6533760c36", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("cb4ff32c-f4b3-492d-9cde-804e8760910f"), Name = "cb4ff32c-f4b3-492d-9cde-804e8760910f", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("b936bc7f-0d02-4d62-9407-2a33b881bf15"), Name = "b936bc7f-0d02-4d62-9407-2a33b881bf15", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("a456f4b0-e6b1-44d9-aea8-a56abf0af3b0"), Name = "a456f4b0-e6b1-44d9-aea8-a56abf0af3b0", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("59c40197-fc54-4001-ac6f-ff63309beb54"), Name = "59c40197-fc54-4001-ac6f-ff63309beb54", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("0d46fdaf-561b-437c-b126-b0ef6ae2243a"), Name = "0d46fdaf-561b-437c-b126-b0ef6ae2243a", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("077d87d3-9de0-43c9-947c-6966a9e429d8"), Name = "077d87d3-9de0-43c9-947c-6966a9e429d8", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("a3eaff2e-92e0-4ab2-8fc5-a28aacc837f4"), Name = "a3eaff2e-92e0-4ab2-8fc5-a28aacc837f4", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("3c6bfd4d-21bb-4038-a53e-a21a888ea21c"), Name = "3c6bfd4d-21bb-4038-a53e-a21a888ea21c", SubcontextID = "E5_4A", Conditions = new string[] { "ccc30b2d-6c2d-402a-8fe6-13c1705d260d",  } },
+            new CinematicObject { GUID = new Guid("b24ddcee-37ff-47a9-af0a-455466f88011"), Name = "b24ddcee-37ff-47a9-af0a-455466f88011", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("ae76eb40-44bc-4834-8b87-9c2dd191f50a"), Name = "ae76eb40-44bc-4834-8b87-9c2dd191f50a", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("485cb415-ed86-4ae6-91b6-bed8ff294e1d"), Name = "485cb415-ed86-4ae6-91b6-bed8ff294e1d", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("d5ac4897-25c0-467a-b89b-bb7a7f095b2f"), Name = "d5ac4897-25c0-467a-b89b-bb7a7f095b2f", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("1e7340d0-2bf2-4fba-b27b-4ed4c013dc87"), Name = "1e7340d0-2bf2-4fba-b27b-4ed4c013dc87", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("ff8d3b6a-1123-49b5-9728-c1adc9462335"), Name = "ff8d3b6a-1123-49b5-9728-c1adc9462335", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("6cb43749-a1a6-497b-90c1-73bbf5712ab2"), Name = "6cb43749-a1a6-497b-90c1-73bbf5712ab2", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("ab240b50-829d-43a9-9135-25b93f196da6"), Name = "ab240b50-829d-43a9-9135-25b93f196da6", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("228e6cd1-9079-4fef-841b-d105ca575496"), Name = "228e6cd1-9079-4fef-841b-d105ca575496", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("390cce4b-23c1-416b-bd41-6d8a33e6fa8d"), Name = "390cce4b-23c1-416b-bd41-6d8a33e6fa8d", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("c187a7f7-defb-4fb6-bee1-cdab8859557d"), Name = "c187a7f7-defb-4fb6-bee1-cdab8859557d", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("6757832a-86ba-4e38-85e4-d893b9d0e399"), Name = "6757832a-86ba-4e38-85e4-d893b9d0e399", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("81a7f0dd-eca8-4fdd-a808-522b7f946775"), Name = "81a7f0dd-eca8-4fdd-a808-522b7f946775", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("3929b7b7-b6ce-4413-a2b2-2d42bbdf0cbb"), Name = "3929b7b7-b6ce-4413-a2b2-2d42bbdf0cbb", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("03004893-f0a3-4140-a2c5-311d4c5801a7"), Name = "03004893-f0a3-4140-a2c5-311d4c5801a7", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("1918bc4b-b7d4-4f87-b7f6-34155d0cf9b0"), Name = "1918bc4b-b7d4-4f87-b7f6-34155d0cf9b0", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("3c3276c0-a1c2-4985-8abc-234d9ef85922"), Name = "3c3276c0-a1c2-4985-8abc-234d9ef85922", SubcontextID = "E5_4A", Conditions = new string[] { "110a51ca-6664-4513-9fbd-17a391903571", "a7dc4331-b3ee-4005-af50-3d66b8608622",  } },
+            new CinematicObject { GUID = new Guid("ff23fac5-cbf7-4487-bed4-fadab5c6349e"), Name = "ff23fac5-cbf7-4487-bed4-fadab5c6349e", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("bb823544-e491-4a2a-89fb-85959211b221"), Name = "bb823544-e491-4a2a-89fb-85959211b221", SubcontextID = "E5_4A", Conditions = new string[] { "0a499fc1-92f5-4fe6-a356-03920e132c8a", "8187573b-6266-4064-ac04-d21db253b14e",  } },
+            new CinematicObject { GUID = new Guid("7e31273f-7fb7-43b0-9c2d-aeb85cda40d2"), Name = "7e31273f-7fb7-43b0-9c2d-aeb85cda40d2", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("fcd0db9f-9384-4b00-bd66-f75ff955d0cd"), Name = "fcd0db9f-9384-4b00-bd66-f75ff955d0cd", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("9872a9a4-47f5-44e4-86f3-786a01e68bff"), Name = "9872a9a4-47f5-44e4-86f3-786a01e68bff", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("8d446321-69cc-41ea-9324-66284d472081"), Name = "8d446321-69cc-41ea-9324-66284d472081", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("e026d998-2033-45e5-a40b-a97cd2af7876"), Name = "e026d998-2033-45e5-a40b-a97cd2af7876", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("c0f2a019-91db-42a2-a81c-7ef46c5135bf"), Name = "c0f2a019-91db-42a2-a81c-7ef46c5135bf", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("b5ed7132-008a-4d82-a5a3-f25c15135883"), Name = "b5ed7132-008a-4d82-a5a3-f25c15135883", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("935e1f96-dc24-48a8-8f9b-ee2f85b1634c"), Name = "935e1f96-dc24-48a8-8f9b-ee2f85b1634c", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("87b60de3-c9cd-46fe-9a04-0a64125588d2"), Name = "87b60de3-c9cd-46fe-9a04-0a64125588d2", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("876ee697-5b00-4835-a8e3-9f35661430f8"), Name = "876ee697-5b00-4835-a8e3-9f35661430f8", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("c0c71602-78ed-4bb0-bb12-8fa990a53b6b"), Name = "c0c71602-78ed-4bb0-bb12-8fa990a53b6b", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("79fb263b-9f83-4fe6-9644-4069eb54d65e"), Name = "79fb263b-9f83-4fe6-9644-4069eb54d65e", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("ae00a1ad-6da6-4b78-92fc-ddaee6299c84"), Name = "ae00a1ad-6da6-4b78-92fc-ddaee6299c84", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("9c0cb07f-495c-429a-8a02-428292df5cad"), Name = "9c0cb07f-495c-429a-8a02-428292df5cad", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("6b32a0da-fd8a-4715-89eb-3f43b039fb09"), Name = "6b32a0da-fd8a-4715-89eb-3f43b039fb09", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("2bac707a-9a5d-4971-970a-a104474b5fdc"), Name = "2bac707a-9a5d-4971-970a-a104474b5fdc", SubcontextID = "E5_4A", Conditions = new string[] { "75d24778-7c2e-401c-a229-dbc7c5cbc22d",  } },
+            new CinematicObject { GUID = new Guid("ea47a1e3-3ce3-4eff-8716-a3b3ec7695aa"), Name = "ea47a1e3-3ce3-4eff-8716-a3b3ec7695aa", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("1cdf7cdb-e13c-47b0-bb62-5de7014d932a"), Name = "1cdf7cdb-e13c-47b0-bb62-5de7014d932a", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("3d62b896-fc99-497b-a4a3-b7cbf3f27230"), Name = "3d62b896-fc99-497b-a4a3-b7cbf3f27230", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("f28d3bde-f513-4da4-b1b7-4b8c795d15db"), Name = "f28d3bde-f513-4da4-b1b7-4b8c795d15db", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("d6ca72cc-9cc0-4574-a72c-9c970fbf7cd5"), Name = "d6ca72cc-9cc0-4574-a72c-9c970fbf7cd5", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("35a4215d-632e-4644-8853-5ef7b5ba5a1c"), Name = "35a4215d-632e-4644-8853-5ef7b5ba5a1c", SubcontextID = "E5_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("f7c98a4b-131e-4efc-aadc-1359711d2874"), Name = "f7c98a4b-131e-4efc-aadc-1359711d2874", SubcontextID = "E5_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("26416244-6ce3-4f01-940f-2aa3db8669e6"), Name = "26416244-6ce3-4f01-940f-2aa3db8669e6", SubcontextID = "E5_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("b2f530a2-7e24-436e-972e-d8c07abc2273"), Name = "b2f530a2-7e24-436e-972e-d8c07abc2273", SubcontextID = "E5_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("04ec1397-b14d-40df-8e9e-0ea209886e30"), Name = "04ec1397-b14d-40df-8e9e-0ea209886e30", SubcontextID = "E5_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("d42ac1ff-0ade-4849-a08b-85ddfcc48f6d"), Name = "d42ac1ff-0ade-4849-a08b-85ddfcc48f6d", SubcontextID = "E5_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("97c5f679-257d-44ff-bd48-a47d2982b49e"), Name = "97c5f679-257d-44ff-bd48-a47d2982b49e", SubcontextID = "E5_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("ccf5612a-a713-4a43-8b88-44e275d66b93"), Name = "ccf5612a-a713-4a43-8b88-44e275d66b93", SubcontextID = "E5_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("761e76c6-7059-4812-85fa-bbaeeb7b457a"), Name = "761e76c6-7059-4812-85fa-bbaeeb7b457a", SubcontextID = "E5_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("d3abec56-d0ce-41ad-b513-d42e97c5d5d7"), Name = "d3abec56-d0ce-41ad-b513-d42e97c5d5d7", SubcontextID = "E5_5A", Conditions = new string[] { "17e393d1-5704-4fc7-9b14-a90d33cb6c41", "542da0d2-7af7-4b6e-a532-793e8fea6fc0",  } },
+            new CinematicObject { GUID = new Guid("31e23019-a888-4207-92b6-881312529f7d"), Name = "31e23019-a888-4207-92b6-881312529f7d", SubcontextID = "E5_6A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("4c612f5c-9751-4f6f-b4ab-adb81cb8343c"), Name = "4c612f5c-9751-4f6f-b4ab-adb81cb8343c", SubcontextID = "E5_6A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("08a3a05f-2ce0-4f72-9254-510a91f7d9ff"), Name = "08a3a05f-2ce0-4f72-9254-510a91f7d9ff", SubcontextID = "E5_6A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("c18f684d-e562-4670-96c7-3124b24b440a"), Name = "c18f684d-e562-4670-96c7-3124b24b440a", SubcontextID = "E5_6A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("40dc5609-a7b8-4b46-aef5-ea3c82dd02cf"), Name = "40dc5609-a7b8-4b46-aef5-ea3c82dd02cf", SubcontextID = "E5_6A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("ae326d16-4ad1-4579-b951-a385a2dea1f3"), Name = "ae326d16-4ad1-4579-b951-a385a2dea1f3", SubcontextID = "E5_6A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("549286d6-a4ed-4462-abf1-f96553c113b0"), Name = "549286d6-a4ed-4462-abf1-f96553c113b0", SubcontextID = "E5_6A", Conditions = new string[] { "733cb47b-7692-40ce-adc4-6cf0ca807df8",  } },
+            new CinematicObject { GUID = new Guid("a5a941fb-5115-4146-a6b5-789099f46ab5"), Name = "a5a941fb-5115-4146-a6b5-789099f46ab5", SubcontextID = "E5_6A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("1563b89f-e6cc-425a-95c0-4e5640718f63"), Name = "1563b89f-e6cc-425a-95c0-4e5640718f63", SubcontextID = "E5_6A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("2f4286c4-4db5-41ae-9680-7c634bfb9c25"), Name = "2f4286c4-4db5-41ae-9680-7c634bfb9c25", SubcontextID = "E5_6A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("422214d2-a5a6-421f-9b37-ddd75b57ba8b"), Name = "422214d2-a5a6-421f-9b37-ddd75b57ba8b", SubcontextID = "E5_6A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("06860c4a-03e7-46d5-9053-0296e6816706"), Name = "06860c4a-03e7-46d5-9053-0296e6816706", SubcontextID = "E5_6A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("4cd2fc88-ab05-45fe-bbdb-b75f1d1e1ee5"), Name = "4cd2fc88-ab05-45fe-bbdb-b75f1d1e1ee5", SubcontextID = "E5_6A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("bb76e7ca-0316-439b-a479-8aeb64e2f60b"), Name = "bb76e7ca-0316-439b-a479-8aeb64e2f60b", SubcontextID = "E5_6A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("7286c62c-792b-4263-8868-6d75b66e1eb0"), Name = "7286c62c-792b-4263-8868-6d75b66e1eb0", SubcontextID = "E5_6A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("13959b5a-8642-4a4c-9b15-aed1f3b3753f"), Name = "13959b5a-8642-4a4c-9b15-aed1f3b3753f", SubcontextID = "E5_7A", Conditions = new string[] { "8d9181e2-9358-4999-9580-aec7cbf2fbbd",  } },
+            new CinematicObject { GUID = new Guid("6bf8f317-6265-4484-ae11-45cc99a55f20"), Name = "6bf8f317-6265-4484-ae11-45cc99a55f20", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("914bcf8f-104b-4bf2-a138-71d0d8b2d810"), Name = "914bcf8f-104b-4bf2-a138-71d0d8b2d810", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("b6bcb80d-1962-4dd5-98c7-04178bc750a3"), Name = "b6bcb80d-1962-4dd5-98c7-04178bc750a3", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("e9336172-62a8-4edf-91f9-f49b09c5f381"), Name = "e9336172-62a8-4edf-91f9-f49b09c5f381", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("d04784c0-534f-4953-aa97-5e2a253bdf4c"), Name = "d04784c0-534f-4953-aa97-5e2a253bdf4c", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("bc18f768-e706-480f-811b-cd03de9254e8"), Name = "bc18f768-e706-480f-811b-cd03de9254e8", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("1deba26c-ece8-45db-90b5-be06af37fd38"), Name = "1deba26c-ece8-45db-90b5-be06af37fd38", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("2abded8a-c685-4fee-ba51-1ba2fb676ddc"), Name = "2abded8a-c685-4fee-ba51-1ba2fb676ddc", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("018a280a-5e7a-42d1-9bd6-231e6896b8f0"), Name = "018a280a-5e7a-42d1-9bd6-231e6896b8f0", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("5452fa84-c37e-4ff6-8f42-5c75c2d9408a"), Name = "5452fa84-c37e-4ff6-8f42-5c75c2d9408a", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("d7c70237-aaf1-434c-8232-8d0a9c78b4b7"), Name = "d7c70237-aaf1-434c-8232-8d0a9c78b4b7", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("9ac11e09-f4b7-4cc6-8e7f-ee6de2d02980"), Name = "9ac11e09-f4b7-4cc6-8e7f-ee6de2d02980", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("41f5ff7b-f565-450f-aa42-9c59d5d6586a"), Name = "41f5ff7b-f565-450f-aa42-9c59d5d6586a", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("5e5da4fa-6e98-4199-bd9f-03d0cc788511"), Name = "5e5da4fa-6e98-4199-bd9f-03d0cc788511", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("ca21316e-96cf-4561-989d-03b7d9ad85d5"), Name = "ca21316e-96cf-4561-989d-03b7d9ad85d5", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("b3b02d97-ecdb-45a7-8373-0e656776b0bf"), Name = "b3b02d97-ecdb-45a7-8373-0e656776b0bf", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("295ba27e-a717-471f-b8a4-4545505bcf5f"), Name = "295ba27e-a717-471f-b8a4-4545505bcf5f", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("26252aba-44b9-4968-a7c0-15dcd0ae6316"), Name = "26252aba-44b9-4968-a7c0-15dcd0ae6316", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("fff2d7d8-8e16-4e96-9840-5347b41485a1"), Name = "fff2d7d8-8e16-4e96-9840-5347b41485a1", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("dddffd3b-1ad6-4241-90e2-6a283d68637d"), Name = "dddffd3b-1ad6-4241-90e2-6a283d68637d", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("a93ab74c-a0d1-417a-aac4-780e2136f5c7"), Name = "a93ab74c-a0d1-417a-aac4-780e2136f5c7", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("1a27d3ee-12a1-4cd8-9acc-b016eeb1653e"), Name = "1a27d3ee-12a1-4cd8-9acc-b016eeb1653e", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("bb227721-eb1f-4ed2-ad3f-9e3107a73b5e"), Name = "bb227721-eb1f-4ed2-ad3f-9e3107a73b5e", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("0f327bf9-6b8e-4c8e-a939-ac6b43f061d3"), Name = "0f327bf9-6b8e-4c8e-a939-ac6b43f061d3", SubcontextID = "E5_7A", Conditions = new string[] { "4dd177ec-cc01-4ebb-93eb-ae68014e5f7a",  } },
+            new CinematicObject { GUID = new Guid("0de58737-1ec3-4424-982c-a11149ea8f23"), Name = "0de58737-1ec3-4424-982c-a11149ea8f23", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("64178bdb-58d5-4f78-9722-99b85d820338"), Name = "64178bdb-58d5-4f78-9722-99b85d820338", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("ceb9d736-7f22-4e56-8f79-d2e02297fdf0"), Name = "ceb9d736-7f22-4e56-8f79-d2e02297fdf0", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("e0836020-8f8f-4814-9ab8-74f77b40a609"), Name = "e0836020-8f8f-4814-9ab8-74f77b40a609", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("0cf5f9c6-67a4-4aeb-b9a2-1ef6fa42bd8e"), Name = "0cf5f9c6-67a4-4aeb-b9a2-1ef6fa42bd8e", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("17ca3669-2e93-47d3-8527-70e91e9d68ce"), Name = "17ca3669-2e93-47d3-8527-70e91e9d68ce", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("01bf8da9-aba8-4344-9a22-77cfd6d30876"), Name = "01bf8da9-aba8-4344-9a22-77cfd6d30876", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("7dc706d3-335e-417b-a079-2839ec56a440"), Name = "7dc706d3-335e-417b-a079-2839ec56a440", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("afe403d3-d837-4a2f-9a2d-3dbcd21c4edd"), Name = "afe403d3-d837-4a2f-9a2d-3dbcd21c4edd", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("83556ba1-f358-4c26-aef6-d0936a9d6fca"), Name = "83556ba1-f358-4c26-aef6-d0936a9d6fca", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("a91be2d7-d975-4511-99da-7ab63d97b08c"), Name = "a91be2d7-d975-4511-99da-7ab63d97b08c", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("0c275ee7-bbdb-4e5d-a110-0b1844d3dc43"), Name = "0c275ee7-bbdb-4e5d-a110-0b1844d3dc43", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("01f5e829-0f0a-4dcf-bb1e-2be111ad7a6c"), Name = "01f5e829-0f0a-4dcf-bb1e-2be111ad7a6c", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("6ec4a57d-ed5b-4944-a9cf-3b8f09969e1e"), Name = "6ec4a57d-ed5b-4944-a9cf-3b8f09969e1e", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("29dd48fe-6cd7-4fc7-8f25-cda5aa7793dd"), Name = "29dd48fe-6cd7-4fc7-8f25-cda5aa7793dd", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("1b1ab3cd-720e-43d4-b4c6-518b397b0a6c"), Name = "1b1ab3cd-720e-43d4-b4c6-518b397b0a6c", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("187dd695-6407-418b-b849-dc7099c1f107"), Name = "187dd695-6407-418b-b849-dc7099c1f107", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("7ac12843-3895-4aaa-8533-329101aae546"), Name = "7ac12843-3895-4aaa-8533-329101aae546", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("8ab91229-f8d8-4a8e-a13d-680d95335c76"), Name = "8ab91229-f8d8-4a8e-a13d-680d95335c76", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("e23a473d-8daa-4c79-bbed-9f94c77b94ee"), Name = "e23a473d-8daa-4c79-bbed-9f94c77b94ee", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("31cf6907-aa60-45bf-9734-db2bef00bf12"), Name = "31cf6907-aa60-45bf-9734-db2bef00bf12", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("c291a763-ae14-4096-a220-8a9ffae8aedd"), Name = "c291a763-ae14-4096-a220-8a9ffae8aedd", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("def058ad-ae1e-4e4b-85ae-69da4e784109"), Name = "def058ad-ae1e-4e4b-85ae-69da4e784109", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("80e88b2c-be00-40e8-b213-c942db719d68"), Name = "80e88b2c-be00-40e8-b213-c942db719d68", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("894e6917-aefa-4d22-a2f5-4934adf2bf48"), Name = "894e6917-aefa-4d22-a2f5-4934adf2bf48", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("747f2336-1c9b-48b5-b579-540615ccc02a"), Name = "747f2336-1c9b-48b5-b579-540615ccc02a", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("2cc91be7-567f-44a2-8cfa-c01344bb3dd2"), Name = "2cc91be7-567f-44a2-8cfa-c01344bb3dd2", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("d9f9d535-9875-421c-959a-96588a8c59ba"), Name = "d9f9d535-9875-421c-959a-96588a8c59ba", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("5c1a3a5a-e5f1-40f5-90c2-80178466d043"), Name = "5c1a3a5a-e5f1-40f5-90c2-80178466d043", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("bec4d90d-e5d1-40bf-9312-9989baa526c9"), Name = "bec4d90d-e5d1-40bf-9312-9989baa526c9", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("da3f9f4c-a706-4954-b51a-74dfa51fa52a"), Name = "da3f9f4c-a706-4954-b51a-74dfa51fa52a", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("fbe76eaa-c6b3-45ee-b9ac-4c8c2647b8e0"), Name = "fbe76eaa-c6b3-45ee-b9ac-4c8c2647b8e0", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("ec46d3e9-6175-4734-b169-ced5d810c1e2"), Name = "ec46d3e9-6175-4734-b169-ced5d810c1e2", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("5a60fef3-f5cd-4198-9052-1125468c1092"), Name = "5a60fef3-f5cd-4198-9052-1125468c1092", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("bdc1f8d1-64c5-4481-8e03-ae0d5e738b17"), Name = "bdc1f8d1-64c5-4481-8e03-ae0d5e738b17", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("71c41fc1-b37f-4e91-9159-59ac0a29c949"), Name = "71c41fc1-b37f-4e91-9159-59ac0a29c949", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("af36df9b-ea4d-49a2-8236-3331981bf033"), Name = "af36df9b-ea4d-49a2-8236-3331981bf033", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("57033661-ab0c-4319-8a04-3708fbe88bd1"), Name = "57033661-ab0c-4319-8a04-3708fbe88bd1", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("323b4bf4-ff80-47f0-af97-4d45eccba26f"), Name = "323b4bf4-ff80-47f0-af97-4d45eccba26f", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("536153c0-8807-47eb-81f4-6f5ab092a315"), Name = "536153c0-8807-47eb-81f4-6f5ab092a315", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("f8cd2ebc-207c-452d-ae2b-3fc0aeec6ec3"), Name = "f8cd2ebc-207c-452d-ae2b-3fc0aeec6ec3", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("14d9c16f-0e23-4a43-b3d8-2a2567084ec3"), Name = "14d9c16f-0e23-4a43-b3d8-2a2567084ec3", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("4b30a8a8-5bc9-421e-9276-ab914f5364ff"), Name = "4b30a8a8-5bc9-421e-9276-ab914f5364ff", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("b56612b1-660a-4c26-b1dc-2d0aa1d47611"), Name = "b56612b1-660a-4c26-b1dc-2d0aa1d47611", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("a916d436-8830-4e64-8e95-83b1a6cfefca"), Name = "a916d436-8830-4e64-8e95-83b1a6cfefca", SubcontextID = "E5_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("d9806ecd-e221-4141-b519-53cd11234c9d"), Name = "d9806ecd-e221-4141-b519-53cd11234c9d", SubcontextID = "E5_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("3bd02251-b04f-4047-a0ec-f912143a173e"), Name = "3bd02251-b04f-4047-a0ec-f912143a173e", SubcontextID = "E5_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("190adcd3-3391-466a-8e3e-d3cb144ef805"), Name = "190adcd3-3391-466a-8e3e-d3cb144ef805", SubcontextID = "E3_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("23bf16d8-45cb-4fe2-9f98-82137bb7d4d9"), Name = "23bf16d8-45cb-4fe2-9f98-82137bb7d4d9", SubcontextID = "E3_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("4b5979f9-e33c-41cf-8f57-8653e0078ab5"), Name = "4b5979f9-e33c-41cf-8f57-8653e0078ab5", SubcontextID = "E3_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("3c0460bd-7c16-49b4-ae84-42e5c8c5542d"), Name = "3c0460bd-7c16-49b4-ae84-42e5c8c5542d", SubcontextID = "E3_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("848919b2-fcd9-4814-b0cd-e163e4574429"), Name = "848919b2-fcd9-4814-b0cd-e163e4574429", SubcontextID = "E3_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("af5e57f6-7327-4ada-8eb9-55ca7284cf01"), Name = "af5e57f6-7327-4ada-8eb9-55ca7284cf01", SubcontextID = "E3_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("115742a9-55f0-489f-b8be-eca2570567b1"), Name = "115742a9-55f0-489f-b8be-eca2570567b1", SubcontextID = "E3_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("a99de753-d34e-4088-84bc-82729c0f657c"), Name = "a99de753-d34e-4088-84bc-82729c0f657c", SubcontextID = "E3_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("0ab69d65-047d-41d9-b9d1-6ddcace0f93e"), Name = "0ab69d65-047d-41d9-b9d1-6ddcace0f93e", SubcontextID = "E3_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("91ba65e3-fce5-40f5-9fd4-359f48a525f2"), Name = "91ba65e3-fce5-40f5-9fd4-359f48a525f2", SubcontextID = "E3_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("a50f5886-23ca-4c5a-8ae5-2471288bc86a"), Name = "a50f5886-23ca-4c5a-8ae5-2471288bc86a", SubcontextID = "E3_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("d2893f72-cdb8-4ed3-bc53-57f9c31ca88f"), Name = "d2893f72-cdb8-4ed3-bc53-57f9c31ca88f", SubcontextID = "E3_1A", Conditions = new string[] { "4c098cc4-99b9-49b7-aef1-5555d4b2b4c5", "7c2d1e96-c0f5-4295-abf6-cb04819fb963", "86400bb6-3126-4e2f-bc4b-048b5b6255a8", "a6640e36-64b5-4cdf-af3b-4ae68db8a9f2", "dfe3f732-ef00-4f00-8ba5-446d9723b7e5",  } },
+            new CinematicObject { GUID = new Guid("8aa25850-232e-46a0-9f37-c685c6d8335a"), Name = "8aa25850-232e-46a0-9f37-c685c6d8335a", SubcontextID = "E3_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("6364fd2e-7304-43ce-aa36-d327305cf0fa"), Name = "6364fd2e-7304-43ce-aa36-d327305cf0fa", SubcontextID = "E3_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("6afbe59a-6335-40fd-9a1a-aa25449fed72"), Name = "6afbe59a-6335-40fd-9a1a-aa25449fed72", SubcontextID = "E3_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("4f9ba121-8078-47cd-90b2-7eafb976d0b4"), Name = "4f9ba121-8078-47cd-90b2-7eafb976d0b4", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("56bd979b-a519-469c-8af6-766ce61e290f"), Name = "56bd979b-a519-469c-8af6-766ce61e290f", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("f5a4b824-19dc-482f-843e-cdec46487859"), Name = "f5a4b824-19dc-482f-843e-cdec46487859", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("3f2ddac4-851b-457e-b0b9-f93c76c77355"), Name = "3f2ddac4-851b-457e-b0b9-f93c76c77355", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("d2e14f3c-ed97-41e9-bba4-3bdcc77e66fe"), Name = "d2e14f3c-ed97-41e9-bba4-3bdcc77e66fe", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("85bd1ef2-68d5-499c-934b-655ff9fed791"), Name = "85bd1ef2-68d5-499c-934b-655ff9fed791", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("47f9f802-ad4d-41f6-a385-98afd496d966"), Name = "47f9f802-ad4d-41f6-a385-98afd496d966", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("1477b845-ad89-480d-a8f6-e91c755471b7"), Name = "1477b845-ad89-480d-a8f6-e91c755471b7", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("74d315ee-5a06-4372-982c-80f072f25af5"), Name = "74d315ee-5a06-4372-982c-80f072f25af5", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("08b7612b-da37-4270-b43b-719d87542b61"), Name = "08b7612b-da37-4270-b43b-719d87542b61", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("76081992-879f-4b5b-b365-f486c267fe49"), Name = "76081992-879f-4b5b-b365-f486c267fe49", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("16b6d11f-b8b5-46d6-815b-929c9e8f8f93"), Name = "16b6d11f-b8b5-46d6-815b-929c9e8f8f93", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("74ea9ea5-2086-410e-ba6a-24db975d2d2c"), Name = "74ea9ea5-2086-410e-ba6a-24db975d2d2c", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("0ad48fa9-06f5-4727-bfcf-2d5d71ae8797"), Name = "0ad48fa9-06f5-4727-bfcf-2d5d71ae8797", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("36c2827a-cd6d-4d34-a055-3e1756c352b8"), Name = "36c2827a-cd6d-4d34-a055-3e1756c352b8", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("d48ddc28-f02d-4d8b-87ad-5a668091c6e7"), Name = "d48ddc28-f02d-4d8b-87ad-5a668091c6e7", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("cc93c1b8-e87b-498e-b55d-50018a9d95b7"), Name = "cc93c1b8-e87b-498e-b55d-50018a9d95b7", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("502eb9fa-7e81-4831-ae77-c0b5704eac4a"), Name = "502eb9fa-7e81-4831-ae77-c0b5704eac4a", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("298c7c0e-39f3-402d-9ced-af7fe4256666"), Name = "298c7c0e-39f3-402d-9ced-af7fe4256666", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("4f52cd96-2fce-46ca-886c-cf64273cc052"), Name = "4f52cd96-2fce-46ca-886c-cf64273cc052", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("904785d9-e1c9-4107-a43a-b777d6073f13"), Name = "904785d9-e1c9-4107-a43a-b777d6073f13", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("b2af2285-2d76-48fa-8c63-82fe1ee20cbc"), Name = "b2af2285-2d76-48fa-8c63-82fe1ee20cbc", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("3d5b05d6-18d1-4fbf-b1b9-069ba02dc044"), Name = "3d5b05d6-18d1-4fbf-b1b9-069ba02dc044", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("c4c3de43-f4da-4b90-b112-66f34c86a440"), Name = "c4c3de43-f4da-4b90-b112-66f34c86a440", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("07bfc8b3-74ec-411a-aa93-5d8f3caddb6b"), Name = "07bfc8b3-74ec-411a-aa93-5d8f3caddb6b", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("8da2d2c0-1f2e-421b-8fb7-1a9f84a9a640"), Name = "8da2d2c0-1f2e-421b-8fb7-1a9f84a9a640", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("b632271d-151e-4217-8938-4834fb8c9f01"), Name = "b632271d-151e-4217-8938-4834fb8c9f01", SubcontextID = "E3_2A", Conditions = new string[] { "ba5a61e4-9273-45ec-8814-488b9f71d58a", "d617af3a-5387-40f3-845a-d9f001a4634e",  } },
+            new CinematicObject { GUID = new Guid("360c812b-db2a-464b-bc27-8d17f2de6a2d"), Name = "360c812b-db2a-464b-bc27-8d17f2de6a2d", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("63fde5b3-dafb-4d37-8176-329720b2492e"), Name = "63fde5b3-dafb-4d37-8176-329720b2492e", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("81b1bfd9-45ba-4a27-806e-d08ea3d0e98f"), Name = "81b1bfd9-45ba-4a27-806e-d08ea3d0e98f", SubcontextID = "E3_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("d2125fd7-4955-451d-8fad-c81f3e40788f"), Name = "d2125fd7-4955-451d-8fad-c81f3e40788f", SubcontextID = "E3_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("afa1a6e3-4a6c-42d4-993f-c8f93ff82e40"), Name = "afa1a6e3-4a6c-42d4-993f-c8f93ff82e40", SubcontextID = "E3_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("6df26d79-5626-431e-9a39-23f1dde6bed7"), Name = "6df26d79-5626-431e-9a39-23f1dde6bed7", SubcontextID = "E3_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("dc3fb1df-fcf9-43a9-ab5e-6eec929b7ace"), Name = "dc3fb1df-fcf9-43a9-ab5e-6eec929b7ace", SubcontextID = "E3_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("33636974-28e9-41ff-b929-7b5c2cfb0ac8"), Name = "33636974-28e9-41ff-b929-7b5c2cfb0ac8", SubcontextID = "E3_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("e08cda03-2741-469b-96ba-f65cda53f984"), Name = "e08cda03-2741-469b-96ba-f65cda53f984", SubcontextID = "E3_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("c690deb7-7076-465a-9f18-d07d1ab2acce"), Name = "c690deb7-7076-465a-9f18-d07d1ab2acce", SubcontextID = "E3_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("e47eb2a5-61ae-4f73-801a-844e8a60a8c2"), Name = "e47eb2a5-61ae-4f73-801a-844e8a60a8c2", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("b3e13fa0-3606-4852-9702-eb59c4be041f"), Name = "b3e13fa0-3606-4852-9702-eb59c4be041f", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("7dc4ead7-f150-4a42-a145-4404ad38edc1"), Name = "7dc4ead7-f150-4a42-a145-4404ad38edc1", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("7878af0f-6f84-4f11-8d9f-59af7d2633e7"), Name = "7878af0f-6f84-4f11-8d9f-59af7d2633e7", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("bc385c88-141d-41f2-bd26-a25492b887b5"), Name = "bc385c88-141d-41f2-bd26-a25492b887b5", SubcontextID = "E3_5A", Conditions = new string[] { "8c163d1f-f1e4-4854-83c3-3d9675c789a3", "e732081d-3401-4091-ae9a-05f8caab7ead",  } },
+            new CinematicObject { GUID = new Guid("06e98e34-4613-4dd5-9a18-3fba13b78a0d"), Name = "06e98e34-4613-4dd5-9a18-3fba13b78a0d", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("5ec0597f-9167-498f-82db-4294fdec9d1e"), Name = "5ec0597f-9167-498f-82db-4294fdec9d1e", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("cd210e21-05a6-4bc5-a833-0cf8c6d9c4d6"), Name = "cd210e21-05a6-4bc5-a833-0cf8c6d9c4d6", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("b5b0b627-37da-4eee-99d9-4f4a6b9dba2b"), Name = "b5b0b627-37da-4eee-99d9-4f4a6b9dba2b", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("e377d14b-71d6-4941-a8dd-b8189ba0ac64"), Name = "e377d14b-71d6-4941-a8dd-b8189ba0ac64", SubcontextID = "E3_5A", Conditions = new string[] { "91dbbc56-9bfb-4147-87e6-e0ae2c962078", "c7778ffd-34c2-418a-94e7-168caca99216",  } },
+            new CinematicObject { GUID = new Guid("87461688-4599-4f7f-9f6d-6669ffac8088"), Name = "87461688-4599-4f7f-9f6d-6669ffac8088", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("6f2a4970-1735-4a2f-808c-550abfd15d9f"), Name = "6f2a4970-1735-4a2f-808c-550abfd15d9f", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("38e0ed2c-ac83-4220-a5ca-113b5517e2a9"), Name = "38e0ed2c-ac83-4220-a5ca-113b5517e2a9", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("093dd6d3-4872-420d-8ec2-f80f9633a820"), Name = "093dd6d3-4872-420d-8ec2-f80f9633a820", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("6cc7911e-c762-4666-b5c3-371d8cf1ef97"), Name = "6cc7911e-c762-4666-b5c3-371d8cf1ef97", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("a293ffd2-2904-4b10-8561-d03880afacfa"), Name = "a293ffd2-2904-4b10-8561-d03880afacfa", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("792dcd16-c97b-45a4-bebf-28a25c36cbf6"), Name = "792dcd16-c97b-45a4-bebf-28a25c36cbf6", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("80b4ff84-fa65-4f21-86ad-901893ca9f4d"), Name = "80b4ff84-fa65-4f21-86ad-901893ca9f4d", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("37dd8d00-c6ff-4b7e-a64d-6b01df149a98"), Name = "37dd8d00-c6ff-4b7e-a64d-6b01df149a98", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("1027eb66-a691-4b18-8400-a3144e6d1456"), Name = "1027eb66-a691-4b18-8400-a3144e6d1456", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("010a5c0b-31b3-439c-a229-95ae37095ec0"), Name = "010a5c0b-31b3-439c-a229-95ae37095ec0", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("e80cc14a-d547-4f00-b018-f6c521678d94"), Name = "e80cc14a-d547-4f00-b018-f6c521678d94", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("17f465ab-25c2-4138-8bb4-dc6ca723a14c"), Name = "17f465ab-25c2-4138-8bb4-dc6ca723a14c", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("52e88ab9-4928-41ac-bd60-c7d8c31c2a07"), Name = "52e88ab9-4928-41ac-bd60-c7d8c31c2a07", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("e2d1dab4-c08e-48a0-a3e5-95b38bc029c5"), Name = "e2d1dab4-c08e-48a0-a3e5-95b38bc029c5", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("c09c3b95-621f-41f6-9f16-26124a478b30"), Name = "c09c3b95-621f-41f6-9f16-26124a478b30", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("ddb0733f-07b8-4af9-aa8a-d6e180f3e84b"), Name = "ddb0733f-07b8-4af9-aa8a-d6e180f3e84b", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("d222d392-d882-4721-b427-9ba774dff4f1"), Name = "d222d392-d882-4721-b427-9ba774dff4f1", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("0d3268d0-c050-427c-a83f-06924cd542f6"), Name = "0d3268d0-c050-427c-a83f-06924cd542f6", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("c5909760-6fb4-4b54-858c-a34d366e0227"), Name = "c5909760-6fb4-4b54-858c-a34d366e0227", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("0d57e929-eb62-470b-a78c-d11f594787c7"), Name = "0d57e929-eb62-470b-a78c-d11f594787c7", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("3b6a104b-37fe-4944-af32-4d707e216f97"), Name = "3b6a104b-37fe-4944-af32-4d707e216f97", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("c67235c8-fa00-4962-a409-5621d8ebb194"), Name = "c67235c8-fa00-4962-a409-5621d8ebb194", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("baebcc61-5a8e-4f44-b918-66c924689013"), Name = "baebcc61-5a8e-4f44-b918-66c924689013", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("0438647c-5645-4cc8-ab6e-dd6c9e417aef"), Name = "0438647c-5645-4cc8-ab6e-dd6c9e417aef", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("42965e87-4fa9-4b45-add8-f08c2228f98d"), Name = "42965e87-4fa9-4b45-add8-f08c2228f98d", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("8404d7b6-a65e-4d8e-808d-cdf2a48787b1"), Name = "8404d7b6-a65e-4d8e-808d-cdf2a48787b1", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("0fd19314-b916-49a7-a0cb-cb2791f00cf1"), Name = "0fd19314-b916-49a7-a0cb-cb2791f00cf1", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("06ae67d3-3bb8-4e69-94b8-614e3552cf9d"), Name = "06ae67d3-3bb8-4e69-94b8-614e3552cf9d", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("268db7ba-a079-473e-89e6-371eba321070"), Name = "268db7ba-a079-473e-89e6-371eba321070", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("915c90c5-b7ca-4921-b470-e6b2dbbf6770"), Name = "915c90c5-b7ca-4921-b470-e6b2dbbf6770", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("4debef84-1d05-4831-ab52-4d4d9abcfea9"), Name = "4debef84-1d05-4831-ab52-4d4d9abcfea9", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("d9fffba9-30a0-47f6-91da-6da5e897f8bf"), Name = "d9fffba9-30a0-47f6-91da-6da5e897f8bf", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("70e08255-6b02-4914-8463-4858a4d8a584"), Name = "70e08255-6b02-4914-8463-4858a4d8a584", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("9fc24f09-5632-47b3-a45a-ed35dde931bb"), Name = "9fc24f09-5632-47b3-a45a-ed35dde931bb", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("744ba77c-fbc0-437f-8bec-ee2b60817e33"), Name = "744ba77c-fbc0-437f-8bec-ee2b60817e33", SubcontextID = "E3_5A", Conditions = new string[] { "74cc0883-d3a4-4b15-b8d9-947d1374bcde",  } },
+            new CinematicObject { GUID = new Guid("0c9bf4eb-7d71-459d-b625-49a9af6e2020"), Name = "0c9bf4eb-7d71-459d-b625-49a9af6e2020", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("d166cc84-9585-43bb-9420-ada1e28eee1c"), Name = "d166cc84-9585-43bb-9420-ada1e28eee1c", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("c54c3ed4-907a-47ae-a123-7d0d3b018c36"), Name = "c54c3ed4-907a-47ae-a123-7d0d3b018c36", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("d3617262-8bd7-44d5-870d-9b8c604f6be7"), Name = "d3617262-8bd7-44d5-870d-9b8c604f6be7", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("a478fbcb-d252-4118-bf99-8b5c9a7b5721"), Name = "a478fbcb-d252-4118-bf99-8b5c9a7b5721", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("6d4e9401-d936-4376-b0ca-14978aaa1a0b"), Name = "6d4e9401-d936-4376-b0ca-14978aaa1a0b", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("8f255c20-23fc-480f-a555-1fd416f9d7ad"), Name = "8f255c20-23fc-480f-a555-1fd416f9d7ad", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("97cd41c0-2843-4799-b297-f47fd83e48d9"), Name = "97cd41c0-2843-4799-b297-f47fd83e48d9", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("80df92b6-fc26-4d79-b111-124a20089680"), Name = "80df92b6-fc26-4d79-b111-124a20089680", SubcontextID = "E3_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("e13be0cc-4c36-46cc-81f6-14e16317cd42"), Name = "e13be0cc-4c36-46cc-81f6-14e16317cd42", SubcontextID = "E3_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("b429285d-61db-4df6-9c8b-70633dead205"), Name = "b429285d-61db-4df6-9c8b-70633dead205", SubcontextID = "E3_8A", Conditions = new string[] { "99cb5721-fe0c-4e9e-82a4-2df21cf5908b", "c4ab80bf-93eb-4428-af0b-1a2ec129f085",  } },
+            new CinematicObject { GUID = new Guid("c319a0d4-d1f3-413c-9044-24cca77db8fb"), Name = "c319a0d4-d1f3-413c-9044-24cca77db8fb", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("7b2c8e22-a9f2-4751-be1e-78069b889473"), Name = "7b2c8e22-a9f2-4751-be1e-78069b889473", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("affe754f-ebc0-416e-920e-36607a334036"), Name = "affe754f-ebc0-416e-920e-36607a334036", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("16d36105-4903-4c71-ab82-1405b4fc3a48"), Name = "16d36105-4903-4c71-ab82-1405b4fc3a48", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("143f192a-8cba-4fd6-a4b3-a7f380f4ada0"), Name = "143f192a-8cba-4fd6-a4b3-a7f380f4ada0", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("dd2e09b5-9407-4d8c-8399-2679a1f508ab"), Name = "dd2e09b5-9407-4d8c-8399-2679a1f508ab", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("5bd619d6-d833-44bd-9bef-8411f122f6f7"), Name = "5bd619d6-d833-44bd-9bef-8411f122f6f7", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("8c210fe8-3b4d-49e2-8322-b8ac2c26ba1b"), Name = "8c210fe8-3b4d-49e2-8322-b8ac2c26ba1b", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("b24a0686-1d5e-4852-842d-f43a2e381236"), Name = "b24a0686-1d5e-4852-842d-f43a2e381236", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("896d425b-ab6b-44ca-939a-5a998f446095"), Name = "896d425b-ab6b-44ca-939a-5a998f446095", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("0dcf2dde-8c89-402f-9927-a1f13203f2f5"), Name = "0dcf2dde-8c89-402f-9927-a1f13203f2f5", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("00dcdbe7-0a24-4dc3-b93a-47e9d38a7f8d"), Name = "00dcdbe7-0a24-4dc3-b93a-47e9d38a7f8d", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("fa665adb-b53f-43eb-994b-a90b66bcb2f6"), Name = "fa665adb-b53f-43eb-994b-a90b66bcb2f6", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("3ddfb45c-2031-482e-a29a-8113543f69bd"), Name = "3ddfb45c-2031-482e-a29a-8113543f69bd", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("0c5cc414-1941-4957-bda9-f3b692505f12"), Name = "0c5cc414-1941-4957-bda9-f3b692505f12", SubcontextID = "E3_8A", Conditions = new string[] { "158e014a-56bc-4875-be4a-af61c7924b8f", "24c20583-22f5-4fd9-83ab-f0d5aac3c95d", "2fe411ef-6be8-4ea7-9134-aa52203fdcdb", "5b26bb99-3679-465c-9ca9-b0cd50a82571", "62298aa7-bba9-4178-8df3-afab5cf6df51", "ebf6f887-10d5-488f-86dd-16ce530dc178", "f0168e49-607a-4e35-8f06-303ee4b4829d",  } },
+            new CinematicObject { GUID = new Guid("72f8e2be-068c-4955-bfba-dc04e20ee952"), Name = "72f8e2be-068c-4955-bfba-dc04e20ee952", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("c3dbe3fa-6a14-401a-9d83-18025d024efd"), Name = "c3dbe3fa-6a14-401a-9d83-18025d024efd", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("1a0df752-eed4-4474-8d46-505d0e732f52"), Name = "1a0df752-eed4-4474-8d46-505d0e732f52", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("7fbbf26d-5540-48d9-8554-daa039870171"), Name = "7fbbf26d-5540-48d9-8554-daa039870171", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("515170e5-71aa-4e49-b10a-72ce6e8adafe"), Name = "515170e5-71aa-4e49-b10a-72ce6e8adafe", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("41353952-42aa-48fa-87c8-6c592c1849e5"), Name = "41353952-42aa-48fa-87c8-6c592c1849e5", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("d05318bd-5ccc-49cb-b865-f0a7fd3ce81d"), Name = "d05318bd-5ccc-49cb-b865-f0a7fd3ce81d", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("81666a07-c22a-4bf1-abd4-48eaf7a8208c"), Name = "81666a07-c22a-4bf1-abd4-48eaf7a8208c", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("f4a78dab-e877-4555-85b7-7c59b3ea4c36"), Name = "f4a78dab-e877-4555-85b7-7c59b3ea4c36", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("457fcae0-773e-46f7-99b7-9c4f1332c34c"), Name = "457fcae0-773e-46f7-99b7-9c4f1332c34c", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("49457f21-02cd-4fd8-a028-e6dea90aa9e2"), Name = "49457f21-02cd-4fd8-a028-e6dea90aa9e2", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("c94547d0-c6ca-44c1-927b-02864a73640c"), Name = "c94547d0-c6ca-44c1-927b-02864a73640c", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("963d37b1-3607-4a24-96a4-c2f6191561ca"), Name = "963d37b1-3607-4a24-96a4-c2f6191561ca", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("d1667027-321f-4fab-aa13-89c6fdaefb7a"), Name = "d1667027-321f-4fab-aa13-89c6fdaefb7a", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("56255539-1cdc-41a2-8d21-3202f80bca8c"), Name = "56255539-1cdc-41a2-8d21-3202f80bca8c", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("7a7d6c41-d2d9-4787-8f54-ca8333fd1609"), Name = "7a7d6c41-d2d9-4787-8f54-ca8333fd1609", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("6b592f04-f0d7-4efb-957a-639dccb07e34"), Name = "6b592f04-f0d7-4efb-957a-639dccb07e34", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("3fac0263-3250-451f-83b2-047454459e61"), Name = "3fac0263-3250-451f-83b2-047454459e61", SubcontextID = "E3_8A", Conditions = new string[] { "99cb5721-fe0c-4e9e-82a4-2df21cf5908b", "c4ab80bf-93eb-4428-af0b-1a2ec129f085",  } },
+            new CinematicObject { GUID = new Guid("7a98e336-ad5b-4097-aa00-f1d73c0c2f12"), Name = "7a98e336-ad5b-4097-aa00-f1d73c0c2f12", SubcontextID = "E3_8A", Conditions = new string[] { "99cb5721-fe0c-4e9e-82a4-2df21cf5908b", "c4ab80bf-93eb-4428-af0b-1a2ec129f085",  } },
+            new CinematicObject { GUID = new Guid("4d7162dd-6150-4d31-9bcf-db14671d0851"), Name = "4d7162dd-6150-4d31-9bcf-db14671d0851", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("b2e27e88-4dd5-4203-a21c-3bbf4a466d27"), Name = "b2e27e88-4dd5-4203-a21c-3bbf4a466d27", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("1971cf91-5952-47c6-888d-82b3fd30becb"), Name = "1971cf91-5952-47c6-888d-82b3fd30becb", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("254ef9c2-7590-4c0c-888d-04570936271e"), Name = "254ef9c2-7590-4c0c-888d-04570936271e", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("6bdaf902-d912-4c8d-b2b5-e29716a22d64"), Name = "6bdaf902-d912-4c8d-b2b5-e29716a22d64", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("c86a6a2f-bd7d-4e9c-9154-048cc5669d7e"), Name = "c86a6a2f-bd7d-4e9c-9154-048cc5669d7e", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("efb22806-4724-403f-badb-32d4010ae760"), Name = "efb22806-4724-403f-badb-32d4010ae760", SubcontextID = "E3_8A", Conditions = new string[] { "02862484-3eb8-46b1-874b-c4f48e840f0a", "413ed058-9efc-41ec-94f4-4a86d4d127ec", "c543e29f-b3d0-4063-ac18-c5666ae2efda", "ee6e7eca-f72d-47ed-bea2-d3128bcc0ee5",  } },
+            new CinematicObject { GUID = new Guid("47090e7e-bfa6-4453-9671-f0e1380a8557"), Name = "47090e7e-bfa6-4453-9671-f0e1380a8557", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("29d9d14b-2637-4c08-9004-81b92e46ed90"), Name = "29d9d14b-2637-4c08-9004-81b92e46ed90", SubcontextID = "E3_8A", Conditions = new string[] { "0aca7a6f-ba2e-4a28-afed-d36ffe7c8ca3", "3bfb441e-7de3-4d93-a0cd-b967818d7411", "52d45442-4a95-4130-acf8-c7df02755c96", "76a433ad-6a7f-461a-94ed-12116fef7dcd",  } },
+            new CinematicObject { GUID = new Guid("52345ca3-9e4e-4339-a74d-b510d9a86662"), Name = "52345ca3-9e4e-4339-a74d-b510d9a86662", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("1773b82b-10aa-4fab-8d3f-0c1f9cbe19db"), Name = "1773b82b-10aa-4fab-8d3f-0c1f9cbe19db", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("8ecadedb-42c2-4114-9281-c982b68509f1"), Name = "8ecadedb-42c2-4114-9281-c982b68509f1", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("62fd0222-78db-4bf4-94a0-2ae274408082"), Name = "62fd0222-78db-4bf4-94a0-2ae274408082", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("c11cf2de-2980-452c-983e-a096f6ce85bf"), Name = "c11cf2de-2980-452c-983e-a096f6ce85bf", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("10a2b776-80c2-4563-a084-cfc2b5ad6d34"), Name = "10a2b776-80c2-4563-a084-cfc2b5ad6d34", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("454df808-7374-4ad2-8c16-6f84070a3e29"), Name = "454df808-7374-4ad2-8c16-6f84070a3e29", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("59a14528-10f1-4f77-8342-aa0167f3a714"), Name = "59a14528-10f1-4f77-8342-aa0167f3a714", SubcontextID = "E3_8A", Conditions = new string[] { "1348cd77-3fbc-4293-83fc-fe0c18696df8", "65bff2e1-5a87-4e3d-be43-197ae4ee7763", "9d9c1bdd-69e8-4918-beda-fe9e6c2d487e", "a524f305-45b3-4882-9436-5195d204a9ae", "b6db0a28-3859-499f-a98f-e5ade430b801", "e2d87f1f-08ea-4f43-bfc4-a8e18dac7b70",  } },
+            new CinematicObject { GUID = new Guid("1174cea3-8d41-4253-9359-f3898e7b487a"), Name = "1174cea3-8d41-4253-9359-f3898e7b487a", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("8d25ac2a-5ed9-4513-a1e8-8afdc9e90fe3"), Name = "8d25ac2a-5ed9-4513-a1e8-8afdc9e90fe3", SubcontextID = "E3_8A", Conditions = new string[] { "2573a265-554f-4c0d-a18a-18f77acad816", "29e94878-8652-42f5-a75b-f95873442a8a",  } },
+            new CinematicObject { GUID = new Guid("c2d59b46-72cb-4e94-b4f3-289e70f22db3"), Name = "c2d59b46-72cb-4e94-b4f3-289e70f22db3", SubcontextID = "E3_10A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("a7576b30-fa38-462b-a3b3-d3d594aecaef"), Name = "a7576b30-fa38-462b-a3b3-d3d594aecaef", SubcontextID = "E3_10A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("d1694dbc-d919-4ed7-b9e7-e81bcdb04853"), Name = "d1694dbc-d919-4ed7-b9e7-e81bcdb04853", SubcontextID = "E3_10A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("aa437bae-20d1-4014-abdb-c84fcebb35a2"), Name = "aa437bae-20d1-4014-abdb-c84fcebb35a2", SubcontextID = "E3_10A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("ad394fa3-28fe-470e-8951-933649dc1efb"), Name = "ad394fa3-28fe-470e-8951-933649dc1efb", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("805b7615-bc6c-4ce8-8904-c882309f632a"), Name = "805b7615-bc6c-4ce8-8904-c882309f632a", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("b07383d9-5417-40f4-b054-b6f61f6fd07c"), Name = "b07383d9-5417-40f4-b054-b6f61f6fd07c", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("f76cdd78-b0d3-4dc3-8620-d5eaaff1a99c"), Name = "f76cdd78-b0d3-4dc3-8620-d5eaaff1a99c", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("8822d2eb-b5d9-4769-89c6-7b29f658aade"), Name = "8822d2eb-b5d9-4769-89c6-7b29f658aade", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("581986b1-f45f-4b8c-bfd3-fa4fa02b938c"), Name = "581986b1-f45f-4b8c-bfd3-fa4fa02b938c", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("b4000d64-0f15-46e2-9a2a-975a1815f178"), Name = "b4000d64-0f15-46e2-9a2a-975a1815f178", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("18805b3b-4e07-41be-af23-cc3754345798"), Name = "18805b3b-4e07-41be-af23-cc3754345798", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("e49a00ca-eeb4-41f5-8bf4-73b2f5d6a4de"), Name = "e49a00ca-eeb4-41f5-8bf4-73b2f5d6a4de", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("f609525c-fdf7-47ec-8271-f37c44fd4144"), Name = "f609525c-fdf7-47ec-8271-f37c44fd4144", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("619e3aa9-5d1a-4d6f-ac57-76012b8e564f"), Name = "619e3aa9-5d1a-4d6f-ac57-76012b8e564f", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("5bf2c97c-f9aa-405d-9d6f-5b61f69a8000"), Name = "5bf2c97c-f9aa-405d-9d6f-5b61f69a8000", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("2d242f70-2770-44ad-b570-bd88faa3ca97"), Name = "2d242f70-2770-44ad-b570-bd88faa3ca97", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("8b340f2e-b713-48c1-a994-838e5d93abbf"), Name = "8b340f2e-b713-48c1-a994-838e5d93abbf", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("8c9e1be2-8e97-49fb-81b3-419fe0eb60e3"), Name = "8c9e1be2-8e97-49fb-81b3-419fe0eb60e3", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("6a52b6f8-6aac-47dd-989c-1e2f429293fd"), Name = "6a52b6f8-6aac-47dd-989c-1e2f429293fd", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("6ffa4168-7dbb-4a78-adc1-b72ef98a6bd8"), Name = "6ffa4168-7dbb-4a78-adc1-b72ef98a6bd8", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("fe38f1eb-5e8f-413a-8412-a8dc0ab1189a"), Name = "fe38f1eb-5e8f-413a-8412-a8dc0ab1189a", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("85fc0dc8-315f-4033-bcdf-3a5c8fdec645"), Name = "85fc0dc8-315f-4033-bcdf-3a5c8fdec645", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("56ef8ad4-608d-435f-ab00-d9481faebb7c"), Name = "56ef8ad4-608d-435f-ab00-d9481faebb7c", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("a47976d7-e85d-4214-b56e-c308d7d757ad"), Name = "a47976d7-e85d-4214-b56e-c308d7d757ad", SubcontextID = "E4_1A", Conditions = new string[] { "f515ecf6-1631-4d57-a2c7-082d59dabad7",  } },
+            new CinematicObject { GUID = new Guid("0859f727-bf4b-418a-b656-978d52d97f83"), Name = "0859f727-bf4b-418a-b656-978d52d97f83", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("7af606b7-5855-43b0-a079-ec38bdf62670"), Name = "7af606b7-5855-43b0-a079-ec38bdf62670", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("451f14cf-df1e-4a3a-9e03-69a422474eb8"), Name = "451f14cf-df1e-4a3a-9e03-69a422474eb8", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("fa268b18-032a-4b1e-9116-ede7fc80359f"), Name = "fa268b18-032a-4b1e-9116-ede7fc80359f", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("9a4af77f-9616-4ae6-908b-d29e184dba5b"), Name = "9a4af77f-9616-4ae6-908b-d29e184dba5b", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("4561f9c6-e692-4b27-b682-db241da601ee"), Name = "4561f9c6-e692-4b27-b682-db241da601ee", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("762363f5-8f9f-42a3-9020-1018d6dd2080"), Name = "762363f5-8f9f-42a3-9020-1018d6dd2080", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("18149801-18ce-4808-9ce3-ed7fc8ecd0b4"), Name = "18149801-18ce-4808-9ce3-ed7fc8ecd0b4", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("21a61625-90f6-4dfb-a04e-b85e1901e9a0"), Name = "21a61625-90f6-4dfb-a04e-b85e1901e9a0", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("f6f4c8fc-872d-4ac0-8610-77ea2ea4fa0c"), Name = "f6f4c8fc-872d-4ac0-8610-77ea2ea4fa0c", SubcontextID = "E4_1A", Conditions = new string[] { "7727dd65-a0b8-41ff-888a-7eaae1bc0c86",  } },
+            new CinematicObject { GUID = new Guid("187889dc-cd1e-483b-b60d-ab333a63f7e4"), Name = "187889dc-cd1e-483b-b60d-ab333a63f7e4", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("abfdd83e-a435-40d7-91f4-b444829b69bc"), Name = "abfdd83e-a435-40d7-91f4-b444829b69bc", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("07230e59-d33a-4849-9639-a5cc0fc39e18"), Name = "07230e59-d33a-4849-9639-a5cc0fc39e18", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("264f47bb-ce8f-44aa-8127-1ff7f033f66d"), Name = "264f47bb-ce8f-44aa-8127-1ff7f033f66d", SubcontextID = "E4_3A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("d3878a79-1651-467a-a23a-428209e069fe"), Name = "d3878a79-1651-467a-a23a-428209e069fe", SubcontextID = "E4_3A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("6dfc97b3-0853-4a05-9c02-11f3ff4b4d8a"), Name = "6dfc97b3-0853-4a05-9c02-11f3ff4b4d8a", SubcontextID = "E4_3A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("54fee3aa-6fb0-4a39-8fc5-8b64fdc1e0b1"), Name = "54fee3aa-6fb0-4a39-8fc5-8b64fdc1e0b1", SubcontextID = "E4_3A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("665951dc-f296-4104-adc0-626e5e396be6"), Name = "665951dc-f296-4104-adc0-626e5e396be6", SubcontextID = "E4_3A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("0737d77b-f46e-49e9-b736-8cb33d2a0869"), Name = "0737d77b-f46e-49e9-b736-8cb33d2a0869", SubcontextID = "E4_3A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("4f33980c-e573-4b39-b9ba-8831f658d422"), Name = "4f33980c-e573-4b39-b9ba-8831f658d422", SubcontextID = "E4_3A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("61022773-9261-4a35-8765-1211e5f72bc1"), Name = "61022773-9261-4a35-8765-1211e5f72bc1", SubcontextID = "E4_3A", Conditions = new string[] { "89204837-7c42-4c15-8f26-2be1d80e2f64",  } },
+            new CinematicObject { GUID = new Guid("07c5b2a2-f90f-4ff1-ac7e-04541847185b"), Name = "07c5b2a2-f90f-4ff1-ac7e-04541847185b", SubcontextID = "E4_3A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("7884d2d9-703e-49e2-90b1-106e57c5bf6b"), Name = "7884d2d9-703e-49e2-90b1-106e57c5bf6b", SubcontextID = "E4_3A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("c0b5fe72-afe0-4175-92ae-631edb69ced6"), Name = "c0b5fe72-afe0-4175-92ae-631edb69ced6", SubcontextID = "E4_3A", Conditions = new string[] { "1a84e102-d0e5-496a-afaa-62532c7fedb9", "d19e6add-2a43-4a9b-8fd0-d9308bb5c561",  } },
+            new CinematicObject { GUID = new Guid("79987edb-01e4-4b82-a4e5-132e73fb0bd2"), Name = "79987edb-01e4-4b82-a4e5-132e73fb0bd2", SubcontextID = "E4_3A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("2a37c532-b73a-4690-ae3b-133d7f468da0"), Name = "2a37c532-b73a-4690-ae3b-133d7f468da0", SubcontextID = "E4_3A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("35ba9d2e-9e7e-4dfe-8cf7-8f3df27769d0"), Name = "35ba9d2e-9e7e-4dfe-8cf7-8f3df27769d0", SubcontextID = "E4_3A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("4eecca31-1aed-40ae-823e-af3ecc8cba1d"), Name = "4eecca31-1aed-40ae-823e-af3ecc8cba1d", SubcontextID = "E4_3A", Conditions = new string[] { "28a30808-984b-460d-bedf-f68da52f73c2",  } },
+            new CinematicObject { GUID = new Guid("22039bf8-c4e2-4bfc-a5f7-b260784e81fb"), Name = "22039bf8-c4e2-4bfc-a5f7-b260784e81fb", SubcontextID = "E4_3A", Conditions = new string[] { "c91f4ff6-e550-4487-a847-44631d40dac9", "d1ebd399-d607-401d-b330-0280e477371e",  } },
+            new CinematicObject { GUID = new Guid("3415bf04-1c31-4da9-aea6-523f7a872a14"), Name = "3415bf04-1c31-4da9-aea6-523f7a872a14", SubcontextID = "E4_3A", Conditions = new string[] { "e654cf29-f953-4e58-af02-7f67722e114d",  } },
+            new CinematicObject { GUID = new Guid("cb7d41da-a625-469a-8a2a-40b662e60269"), Name = "cb7d41da-a625-469a-8a2a-40b662e60269", SubcontextID = "E4_3A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("4b6c47c4-40e3-4edc-bccb-95a1fdd8e04a"), Name = "4b6c47c4-40e3-4edc-bccb-95a1fdd8e04a", SubcontextID = "E4_3A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("0a38b83e-cab4-4ba7-a1f5-11b74c8b2175"), Name = "0a38b83e-cab4-4ba7-a1f5-11b74c8b2175", SubcontextID = "E4_3A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("259a83e3-34d4-478e-a57a-13f23b8fd864"), Name = "259a83e3-34d4-478e-a57a-13f23b8fd864", SubcontextID = "E4_3A", Conditions = new string[] { "8171c155-2d0a-4e2b-a10e-89c6af906603",  } },
+            new CinematicObject { GUID = new Guid("3f007663-ee49-470b-9e0a-ade209849562"), Name = "3f007663-ee49-470b-9e0a-ade209849562", SubcontextID = "E4_3A", Conditions = new string[] { "7151bf8b-c7af-4c4c-ae31-5aacd9c30187", "fa2605b7-43e1-4c9b-975e-ee904eb5951d",  } },
+            new CinematicObject { GUID = new Guid("d7a32deb-ca2b-42b6-8a80-d44572443282"), Name = "d7a32deb-ca2b-42b6-8a80-d44572443282", SubcontextID = "E4_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("8cb64be2-3828-401e-99c8-3a8f08e36470"), Name = "8cb64be2-3828-401e-99c8-3a8f08e36470", SubcontextID = "E4_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("b22939bd-aae9-4241-b9cf-ffcd5b032345"), Name = "b22939bd-aae9-4241-b9cf-ffcd5b032345", SubcontextID = "E4_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("f582f254-6966-4326-a7b9-f053bdbbeedb"), Name = "f582f254-6966-4326-a7b9-f053bdbbeedb", SubcontextID = "E4_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("aa1f2cf6-d956-4ca6-a18b-7d89ac4bd458"), Name = "aa1f2cf6-d956-4ca6-a18b-7d89ac4bd458", SubcontextID = "E4_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("fb052faa-460c-4efc-abea-916db28e3c23"), Name = "fb052faa-460c-4efc-abea-916db28e3c23", SubcontextID = "E4_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("d8aab557-2ff3-4233-ac8d-6fdd1872b396"), Name = "d8aab557-2ff3-4233-ac8d-6fdd1872b396", SubcontextID = "E4_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("41faaf8d-36eb-4ddc-9c96-68cfeb47666b"), Name = "41faaf8d-36eb-4ddc-9c96-68cfeb47666b", SubcontextID = "E4_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("e0bf3a46-977f-4870-a483-92bc38354e39"), Name = "e0bf3a46-977f-4870-a483-92bc38354e39", SubcontextID = "E4_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("70a1392d-81f9-4618-a0ee-68370564cbca"), Name = "70a1392d-81f9-4618-a0ee-68370564cbca", SubcontextID = "E4_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("3523f629-66cf-4060-a63d-8786905f4b44"), Name = "3523f629-66cf-4060-a63d-8786905f4b44", SubcontextID = "E4_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("2b33bd11-d69f-4342-a8a6-6169176416cf"), Name = "2b33bd11-d69f-4342-a8a6-6169176416cf", SubcontextID = "E4_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("7aecab0c-cbd1-4906-8a26-2b98578dd7fc"), Name = "7aecab0c-cbd1-4906-8a26-2b98578dd7fc", SubcontextID = "E4_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("4734b95a-d750-4d22-8160-d386a736d880"), Name = "4734b95a-d750-4d22-8160-d386a736d880", SubcontextID = "E4_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("2d8afcf4-355a-48e3-93af-5b1c431444c0"), Name = "2d8afcf4-355a-48e3-93af-5b1c431444c0", SubcontextID = "E4_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("98d99303-3d45-4b21-b8c8-723f695d482d"), Name = "98d99303-3d45-4b21-b8c8-723f695d482d", SubcontextID = "E4_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("c2c2e538-2d62-4c1f-9b1c-6e0b84be1eda"), Name = "c2c2e538-2d62-4c1f-9b1c-6e0b84be1eda", SubcontextID = "E4_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("68ff1306-7696-45da-9070-c3a07a4ba1b1"), Name = "68ff1306-7696-45da-9070-c3a07a4ba1b1", SubcontextID = "E4_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("f3a8fc5e-68f3-4403-9467-3b25a4692057"), Name = "f3a8fc5e-68f3-4403-9467-3b25a4692057", SubcontextID = "E4_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("af492a79-fd1b-47c9-a0ef-5ac7a162bd8c"), Name = "af492a79-fd1b-47c9-a0ef-5ac7a162bd8c", SubcontextID = "E4_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("b89da85b-02ab-426b-834d-23111d33f92e"), Name = "b89da85b-02ab-426b-834d-23111d33f92e", SubcontextID = "E4_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("afbf9807-8f6e-46a7-8191-ce8bdea6c879"), Name = "afbf9807-8f6e-46a7-8191-ce8bdea6c879", SubcontextID = "E4_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("7192dcf7-a70c-4634-9ba0-7475ecccd0cf"), Name = "7192dcf7-a70c-4634-9ba0-7475ecccd0cf", SubcontextID = "E4_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("100f14c9-a8c2-463b-af1d-9e799b6245bb"), Name = "100f14c9-a8c2-463b-af1d-9e799b6245bb", SubcontextID = "E4_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("d544b317-e61f-4d4d-b2e2-4070ca43f9a5"), Name = "d544b317-e61f-4d4d-b2e2-4070ca43f9a5", SubcontextID = "E4_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("c8495b50-1493-43c7-b669-bf7235f23a5b"), Name = "c8495b50-1493-43c7-b669-bf7235f23a5b", SubcontextID = "E4_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("72ed0d66-a6c1-42fe-bb99-f3adde8eb6cd"), Name = "72ed0d66-a6c1-42fe-bb99-f3adde8eb6cd", SubcontextID = "E4_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("ab9630a4-e0f2-4fdb-aeb3-099a9c8ea498"), Name = "ab9630a4-e0f2-4fdb-aeb3-099a9c8ea498", SubcontextID = "E4_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("ba30ca3b-91a9-4b53-9f40-3b2e0819e012"), Name = "ba30ca3b-91a9-4b53-9f40-3b2e0819e012", SubcontextID = "E4_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("dbb039bc-975a-42fa-9dce-f7f066d46474"), Name = "dbb039bc-975a-42fa-9dce-f7f066d46474", SubcontextID = "E4_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("8bbafc00-bcea-49b4-99ea-30c1a23cfadd"), Name = "8bbafc00-bcea-49b4-99ea-30c1a23cfadd", SubcontextID = "E4_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("d5367c63-47b3-4e5d-bf78-37bd1a27285c"), Name = "d5367c63-47b3-4e5d-bf78-37bd1a27285c", SubcontextID = "E4_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("8dd9b6c4-8597-475d-8893-38bb7e1affb6"), Name = "8dd9b6c4-8597-475d-8893-38bb7e1affb6", SubcontextID = "E4_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("8a07770c-3635-4898-b2ca-f437ace4a903"), Name = "8a07770c-3635-4898-b2ca-f437ace4a903", SubcontextID = "E4_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("5f4af6d8-b6b7-4f7e-8e3b-1c1a429c43fa"), Name = "5f4af6d8-b6b7-4f7e-8e3b-1c1a429c43fa", SubcontextID = "E4_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("f14227e0-b80f-48e1-8cee-f46a89c8c976"), Name = "f14227e0-b80f-48e1-8cee-f46a89c8c976", SubcontextID = "E4_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("6e518483-7271-4453-a9de-d6f766ebe5fb"), Name = "6e518483-7271-4453-a9de-d6f766ebe5fb", SubcontextID = "E4_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("49290239-8036-4e4d-b501-12af85933551"), Name = "49290239-8036-4e4d-b501-12af85933551", SubcontextID = "E4_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("482f227d-bbcf-41f4-8d9a-58087a0e4ed8"), Name = "482f227d-bbcf-41f4-8d9a-58087a0e4ed8", SubcontextID = "E4_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("30d46d3a-ff1e-47db-8966-c6b41eec9673"), Name = "30d46d3a-ff1e-47db-8966-c6b41eec9673", SubcontextID = "E4_7A", Conditions = new string[] { "a2f5b300-9106-4d14-96be-cc5aad896cbc", "d50b0482-ad71-420c-8a27-58b52ad8a9d8",  } },
+            new CinematicObject { GUID = new Guid("e96dc5e7-d8be-4f73-b53f-69bf278fe026"), Name = "e96dc5e7-d8be-4f73-b53f-69bf278fe026", SubcontextID = "E4_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("6c84fa22-b63f-4e3c-b81d-6028a22c616f"), Name = "6c84fa22-b63f-4e3c-b81d-6028a22c616f", SubcontextID = "E4_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("bc8f7f28-7270-44f6-a922-7f89d8ead683"), Name = "bc8f7f28-7270-44f6-a922-7f89d8ead683", SubcontextID = "E4_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("dba5a089-9953-4073-8bc5-59ead5d4871a"), Name = "dba5a089-9953-4073-8bc5-59ead5d4871a", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("bd8753f6-d19b-4079-a3b1-7a7b34480165"), Name = "bd8753f6-d19b-4079-a3b1-7a7b34480165", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("85ffa180-64fa-46c5-9d3c-737d61099187"), Name = "85ffa180-64fa-46c5-9d3c-737d61099187", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("d24a4503-c22e-450d-a667-9d87e6cfbcbd"), Name = "d24a4503-c22e-450d-a667-9d87e6cfbcbd", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("eafac497-2df2-4b33-a65c-18f32887a30f"), Name = "eafac497-2df2-4b33-a65c-18f32887a30f", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("97029586-4105-4d63-b6d6-8be2943a4985"), Name = "97029586-4105-4d63-b6d6-8be2943a4985", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("a4403873-dbcb-4c18-bf5b-f4f4aaab6d69"), Name = "a4403873-dbcb-4c18-bf5b-f4f4aaab6d69", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("2fa431e2-f5ad-4dba-94c1-850229f70b17"), Name = "2fa431e2-f5ad-4dba-94c1-850229f70b17", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("6b32faca-a3d7-4242-9bf7-3188493626c4"), Name = "6b32faca-a3d7-4242-9bf7-3188493626c4", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("5ca0e0b1-a5e0-47ca-badf-949376db6950"), Name = "5ca0e0b1-a5e0-47ca-badf-949376db6950", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("342cc59c-10e9-4391-ac97-c3a7aa745c01"), Name = "342cc59c-10e9-4391-ac97-c3a7aa745c01", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("7b38da24-9dcc-49a6-adf3-9abcb7712922"), Name = "7b38da24-9dcc-49a6-adf3-9abcb7712922", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("5f5e0c6c-999a-4df2-94bf-970632eb068f"), Name = "5f5e0c6c-999a-4df2-94bf-970632eb068f", SubcontextID = "E4_9A", Conditions = new string[] { "3898a01f-74b0-4ae3-a2f6-fc4ed3ccfe3b", "ace4ad62-ed15-4994-8abe-0668f9a21f71",  } },
+            new CinematicObject { GUID = new Guid("c15cd9dc-ced5-4ea3-a892-ccf97b99ab29"), Name = "c15cd9dc-ced5-4ea3-a892-ccf97b99ab29", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("66f8e5f3-0952-40d9-9201-69dc77235fca"), Name = "66f8e5f3-0952-40d9-9201-69dc77235fca", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("9bd97d3c-1c39-4996-9772-713dfdb40fe6"), Name = "9bd97d3c-1c39-4996-9772-713dfdb40fe6", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("84f88b0b-994f-4faf-b055-40487d5593ca"), Name = "84f88b0b-994f-4faf-b055-40487d5593ca", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("0a3a5572-e3cc-4614-bdbc-c7623a263079"), Name = "0a3a5572-e3cc-4614-bdbc-c7623a263079", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("adbfe810-1bca-44b1-ad14-df43f5f28610"), Name = "adbfe810-1bca-44b1-ad14-df43f5f28610", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("452ac0be-7ad4-4fdb-b8ac-ed6b1605ba54"), Name = "452ac0be-7ad4-4fdb-b8ac-ed6b1605ba54", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("adcaf6e1-3eea-4e7f-94b5-7fd9768fe551"), Name = "adcaf6e1-3eea-4e7f-94b5-7fd9768fe551", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("c894d515-d4d5-4d74-8af4-ad194aa03648"), Name = "c894d515-d4d5-4d74-8af4-ad194aa03648", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("fbc41bb5-2088-47fe-9fea-75b9c1e448f6"), Name = "fbc41bb5-2088-47fe-9fea-75b9c1e448f6", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("a4a8aeb3-4cd0-4a87-8bb9-c136b88a4905"), Name = "a4a8aeb3-4cd0-4a87-8bb9-c136b88a4905", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("54e884be-e8cf-4a1c-abe8-bf38f8a43782"), Name = "54e884be-e8cf-4a1c-abe8-bf38f8a43782", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("abfea3fa-8637-4907-8f42-e8f51d213a3a"), Name = "abfea3fa-8637-4907-8f42-e8f51d213a3a", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("1e4d3bc2-d395-4841-b565-f8ae244f73f4"), Name = "1e4d3bc2-d395-4841-b565-f8ae244f73f4", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("b69d577f-85ef-4d86-8416-ba16b9c8a2e6"), Name = "b69d577f-85ef-4d86-8416-ba16b9c8a2e6", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("daf56f06-85d5-47f9-bfcf-ddea74b0544e"), Name = "daf56f06-85d5-47f9-bfcf-ddea74b0544e", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("5a7ba035-1978-4b10-b86f-20badae9bb84"), Name = "5a7ba035-1978-4b10-b86f-20badae9bb84", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("386fcc24-1e66-47e7-a576-c70b9af8564c"), Name = "386fcc24-1e66-47e7-a576-c70b9af8564c", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("91a9180f-7011-4613-9746-be3f583e654b"), Name = "91a9180f-7011-4613-9746-be3f583e654b", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("3890a08d-41cb-42ce-a200-a363f75f6c96"), Name = "3890a08d-41cb-42ce-a200-a363f75f6c96", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("0e1c7e02-8e23-495e-96f1-ea1d40ecc0a5"), Name = "0e1c7e02-8e23-495e-96f1-ea1d40ecc0a5", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("2d3df003-c06c-4f65-90c2-9da747f41552"), Name = "2d3df003-c06c-4f65-90c2-9da747f41552", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("89a4cbc8-ceb1-44b0-ad05-ec21b4baf66e"), Name = "89a4cbc8-ceb1-44b0-ad05-ec21b4baf66e", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("e24e3532-42a9-4b87-9f28-620417096881"), Name = "e24e3532-42a9-4b87-9f28-620417096881", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("749fc26c-76d9-4cbd-8473-72f986053a12"), Name = "749fc26c-76d9-4cbd-8473-72f986053a12", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("4b8611f8-032f-4abb-bb55-a3215eba1fbb"), Name = "4b8611f8-032f-4abb-bb55-a3215eba1fbb", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("9b3c1f7b-0912-441b-ad3e-b211a49615c7"), Name = "9b3c1f7b-0912-441b-ad3e-b211a49615c7", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("a0a7a04d-8dba-4d2c-bc62-073aa023e1b7"), Name = "a0a7a04d-8dba-4d2c-bc62-073aa023e1b7", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("78a4642c-1c7e-476d-a06a-27755cd383a1"), Name = "78a4642c-1c7e-476d-a06a-27755cd383a1", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("773a9c14-f3c7-49b0-b4b9-d863ca0a9a1c"), Name = "773a9c14-f3c7-49b0-b4b9-d863ca0a9a1c", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("7d62a59d-0cbe-4cdc-9065-86e419b39cc9"), Name = "7d62a59d-0cbe-4cdc-9065-86e419b39cc9", SubcontextID = "E4_9A", Conditions = new string[] { "31473a94-3567-482d-aca5-fdd48f26cd4e", "37baeaff-991f-44ab-95a8-41d47e25ddcd",  } },
+            new CinematicObject { GUID = new Guid("3fc23ffb-cd8c-436d-a50e-58b3a44f2d3b"), Name = "3fc23ffb-cd8c-436d-a50e-58b3a44f2d3b", SubcontextID = "E5_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("7aacd517-392e-4334-a478-f5f274f481e1"), Name = "7aacd517-392e-4334-a478-f5f274f481e1", SubcontextID = "E5_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("f42139ea-3748-432c-8156-89123fb41416"), Name = "f42139ea-3748-432c-8156-89123fb41416", SubcontextID = "E5_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("487937a5-a3bf-49b1-bf52-de272e0cf009"), Name = "487937a5-a3bf-49b1-bf52-de272e0cf009", SubcontextID = "E5_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("b1bb56af-b3f8-4727-bf9f-722f15fc7546"), Name = "b1bb56af-b3f8-4727-bf9f-722f15fc7546", SubcontextID = "E5_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("d8584418-eb94-407f-9882-59dd86fd7ee1"), Name = "d8584418-eb94-407f-9882-59dd86fd7ee1", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("01116705-93b6-4456-88ea-0d573c85f322"), Name = "01116705-93b6-4456-88ea-0d573c85f322", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("ee8f08d2-a34e-40e8-94a7-b20d1a4b3cb9"), Name = "ee8f08d2-a34e-40e8-94a7-b20d1a4b3cb9", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("0f4e52d3-cbf1-437e-b403-949bd2608ce8"), Name = "0f4e52d3-cbf1-437e-b403-949bd2608ce8", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("79eb90f2-f8d5-4799-9fc0-9aeed4c64e89"), Name = "79eb90f2-f8d5-4799-9fc0-9aeed4c64e89", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("1e6fe9ce-8ef3-4875-bfce-d40a5bb8579e"), Name = "1e6fe9ce-8ef3-4875-bfce-d40a5bb8579e", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("5a74c194-45bf-4948-8142-def345c6d90f"), Name = "5a74c194-45bf-4948-8142-def345c6d90f", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("62c17be4-2792-4f31-a2d7-f6fb2084e16d"), Name = "62c17be4-2792-4f31-a2d7-f6fb2084e16d", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("a31c806e-016a-4bec-8640-71ffceb1719b"), Name = "a31c806e-016a-4bec-8640-71ffceb1719b", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("62c4145f-227a-416b-bea6-a2d0e507a683"), Name = "62c4145f-227a-416b-bea6-a2d0e507a683", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("0eabba6d-7ca3-4d1c-9ea6-775a4e6f80c9"), Name = "0eabba6d-7ca3-4d1c-9ea6-775a4e6f80c9", SubcontextID = "E5_3A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("615eba96-3939-4809-9348-1591ce9745e2"), Name = "615eba96-3939-4809-9348-1591ce9745e2", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("8cbeedaa-c629-43d8-8c5c-2efe20de752d"), Name = "8cbeedaa-c629-43d8-8c5c-2efe20de752d", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("ca406013-f197-4215-beda-2aad171ed18f"), Name = "ca406013-f197-4215-beda-2aad171ed18f", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("090b25e1-15e0-4d7d-9c24-fdfdb2a992a7"), Name = "090b25e1-15e0-4d7d-9c24-fdfdb2a992a7", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("04f24273-f2a9-4a50-b8bb-6334c78ece32"), Name = "04f24273-f2a9-4a50-b8bb-6334c78ece32", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("d1977bdb-0ccd-449a-8513-ec0c27cc11b6"), Name = "d1977bdb-0ccd-449a-8513-ec0c27cc11b6", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("be614e43-a35a-4e18-89a3-defe0122ebac"), Name = "be614e43-a35a-4e18-89a3-defe0122ebac", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("300a3065-d013-441a-a112-256d90ee7a39"), Name = "300a3065-d013-441a-a112-256d90ee7a39", SubcontextID = "E5_4A", Conditions = new string[] { "b2ea5c68-8a68-4442-aa22-54defdb389f0",  } },
+            new CinematicObject { GUID = new Guid("bd1c6cf3-db79-49b9-845b-5e7e1aecc2ee"), Name = "bd1c6cf3-db79-49b9-845b-5e7e1aecc2ee", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("b10d9f92-6d27-44f0-920b-5fcafedfc904"), Name = "b10d9f92-6d27-44f0-920b-5fcafedfc904", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("0758ff4d-5a77-4223-93d4-00f574a15102"), Name = "0758ff4d-5a77-4223-93d4-00f574a15102", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("32f03900-0919-4188-973b-bb74c5a7dbe1"), Name = "32f03900-0919-4188-973b-bb74c5a7dbe1", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("40c55a0b-da8e-4ab6-b314-a87557b3778a"), Name = "40c55a0b-da8e-4ab6-b314-a87557b3778a", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("d4cf383e-b2e5-447f-9ed5-5983e8cfe6ef"), Name = "d4cf383e-b2e5-447f-9ed5-5983e8cfe6ef", SubcontextID = "E5_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("4f41cab8-f43b-4db2-8fbf-7f336f170237"), Name = "4f41cab8-f43b-4db2-8fbf-7f336f170237", SubcontextID = "E5_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("1060c3af-7d40-407b-8578-4bd6f0de2738"), Name = "1060c3af-7d40-407b-8578-4bd6f0de2738", SubcontextID = "E5_6A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("c6eda011-8260-470a-9b07-f7f2dea29590"), Name = "c6eda011-8260-470a-9b07-f7f2dea29590", SubcontextID = "E5_6A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("1a6445cf-dc19-4d47-9a10-bb5fd2fb1e92"), Name = "1a6445cf-dc19-4d47-9a10-bb5fd2fb1e92", SubcontextID = "E5_6A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("36ab8a5d-7e0f-41bc-8086-aa4151f5e942"), Name = "36ab8a5d-7e0f-41bc-8086-aa4151f5e942", SubcontextID = "E5_6A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("11c8e8f4-4521-4dc7-99bb-7eedafb07420"), Name = "11c8e8f4-4521-4dc7-99bb-7eedafb07420", SubcontextID = "E5_6A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("054229bc-40fb-47b5-bd1d-7a1dacd46a84"), Name = "054229bc-40fb-47b5-bd1d-7a1dacd46a84", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("2b991ad3-1d01-4f84-a921-8955421a24f9"), Name = "2b991ad3-1d01-4f84-a921-8955421a24f9", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("8d08d3df-a8e9-4223-8c87-b10bf60086de"), Name = "8d08d3df-a8e9-4223-8c87-b10bf60086de", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("3ba20577-e016-415b-b942-6ca6cea19b6a"), Name = "3ba20577-e016-415b-b942-6ca6cea19b6a", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("2b32c728-afd5-475c-81ef-3928bc9883fe"), Name = "2b32c728-afd5-475c-81ef-3928bc9883fe", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("e9a2b103-f8e6-4eb1-aadf-7ce4340cc14d"), Name = "e9a2b103-f8e6-4eb1-aadf-7ce4340cc14d", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("dc0949e4-36d2-4615-8095-9396148ae1b1"), Name = "dc0949e4-36d2-4615-8095-9396148ae1b1", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("5fa74df1-df4a-49b8-a7e6-915ecb5f4cb5"), Name = "5fa74df1-df4a-49b8-a7e6-915ecb5f4cb5", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("afb4da6f-e626-448d-bcae-508fa04efdc3"), Name = "afb4da6f-e626-448d-bcae-508fa04efdc3", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("40f58216-8038-494b-a2ca-256d3327030e"), Name = "40f58216-8038-494b-a2ca-256d3327030e", SubcontextID = "E3_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("3f6cddca-789f-429f-875a-5ad7da11fe7a"), Name = "3f6cddca-789f-429f-875a-5ad7da11fe7a", SubcontextID = "E3_1A", Conditions = new string[] { "7a14153a-c18b-44a4-94d4-43278e883b6e", "9eb589bf-35b3-4814-a915-668f00ae76e1", "f368113e-f425-4c76-aec3-a67d04e95248", "f7eb77a5-f6d5-4cd8-9d37-3cc08ff2ff06",  } },
+            new CinematicObject { GUID = new Guid("6bcf91c4-8d29-430d-b301-53aff4bd6e47"), Name = "6bcf91c4-8d29-430d-b301-53aff4bd6e47", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("77230cef-1559-402e-a202-4907361e19ac"), Name = "77230cef-1559-402e-a202-4907361e19ac", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("8ea7ca73-0db8-4144-bea3-6ba001141812"), Name = "8ea7ca73-0db8-4144-bea3-6ba001141812", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("c602161b-72ad-4d38-ab41-b1b2226e84c0"), Name = "c602161b-72ad-4d38-ab41-b1b2226e84c0", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("884689b8-e13a-4a2b-bd3a-7a88beebbd9b"), Name = "884689b8-e13a-4a2b-bd3a-7a88beebbd9b", SubcontextID = "E3_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("7960a4ce-bb6e-48e6-bcd1-b3c21bd2fef0"), Name = "7960a4ce-bb6e-48e6-bcd1-b3c21bd2fef0", SubcontextID = "E3_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("c7f4b289-353b-44be-a440-96ff96b0e2f3"), Name = "c7f4b289-353b-44be-a440-96ff96b0e2f3", SubcontextID = "E3_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("3829c3f3-54be-4159-91c6-6db396a64231"), Name = "3829c3f3-54be-4159-91c6-6db396a64231", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("7bfcc803-9dd3-4db7-8a4e-eeaa106463b5"), Name = "7bfcc803-9dd3-4db7-8a4e-eeaa106463b5", SubcontextID = "E3_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("87150339-1754-4c9f-b7c9-79e86079b399"), Name = "87150339-1754-4c9f-b7c9-79e86079b399", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("9a4018d5-2c75-4752-8fd9-7881d08fd7b9"), Name = "9a4018d5-2c75-4752-8fd9-7881d08fd7b9", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("40240117-df70-49d6-a4c0-4546abca9caf"), Name = "40240117-df70-49d6-a4c0-4546abca9caf", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("60c373c0-9f4f-4c38-a3cf-f631b1f51507"), Name = "60c373c0-9f4f-4c38-a3cf-f631b1f51507", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("c70357c7-802f-4d21-8a34-a6f8944f6158"), Name = "c70357c7-802f-4d21-8a34-a6f8944f6158", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("e618a57f-2e85-4d7b-96a2-5efe41d14a60"), Name = "e618a57f-2e85-4d7b-96a2-5efe41d14a60", SubcontextID = "E3_8A", Conditions = new string[] { "04c6131b-2909-42c4-a71e-5f5198d626f8", "473f37dc-75f7-457a-8651-9318f31af257", "a53ca553-b8c5-4106-9faa-9169b82c7465", "affa2575-e26d-437b-af65-e6b529f8b575", "e7456862-df01-4e67-887a-aa30e8375f6d", "ec809254-6e74-4a2e-8ccb-da39dfa50366",  } },
+            new CinematicObject { GUID = new Guid("d916d5c4-ae63-4547-b4f3-9c4838d01724"), Name = "d916d5c4-ae63-4547-b4f3-9c4838d01724", SubcontextID = "E3_8A", Conditions = new string[] { "04c6131b-2909-42c4-a71e-5f5198d626f8", "473f37dc-75f7-457a-8651-9318f31af257", "a53ca553-b8c5-4106-9faa-9169b82c7465", "affa2575-e26d-437b-af65-e6b529f8b575", "e7456862-df01-4e67-887a-aa30e8375f6d", "ec809254-6e74-4a2e-8ccb-da39dfa50366",  } },
+            new CinematicObject { GUID = new Guid("0d8ba948-a307-40ee-b6ff-605e38f7f85b"), Name = "0d8ba948-a307-40ee-b6ff-605e38f7f85b", SubcontextID = "E3_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("7db1802d-f49d-481e-a867-88ba100245fa"), Name = "7db1802d-f49d-481e-a867-88ba100245fa", SubcontextID = "E3_8A", Conditions = new string[] { "1132d54d-9467-454e-b93c-9594d4915b6c", "8fb619e4-730d-4be9-a242-96f6c2237248",  } },
+            new CinematicObject { GUID = new Guid("39c80dcf-8159-4e21-b790-8441fb64eca6"), Name = "39c80dcf-8159-4e21-b790-8441fb64eca6", SubcontextID = "E3_10A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("a754a9e7-43b1-42b7-a92f-cb7535aaef41"), Name = "a754a9e7-43b1-42b7-a92f-cb7535aaef41", SubcontextID = "E3_10A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("5bace907-f011-459f-b514-71d543235f91"), Name = "5bace907-f011-459f-b514-71d543235f91", SubcontextID = "E3_10A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("2b3eea78-3078-4d8a-98be-c44ba96fedc6"), Name = "2b3eea78-3078-4d8a-98be-c44ba96fedc6", SubcontextID = "E3_10A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("c2133c39-8ae8-4c22-92fa-de0132fde7aa"), Name = "c2133c39-8ae8-4c22-92fa-de0132fde7aa", SubcontextID = "E3_10A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("6fab963a-a5ce-499a-98c0-6b2f745b6527"), Name = "6fab963a-a5ce-499a-98c0-6b2f745b6527", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("9dcf9a05-0ca0-4133-93dd-ed3d0be3dfb0"), Name = "9dcf9a05-0ca0-4133-93dd-ed3d0be3dfb0", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("9cce7cf1-659e-400d-a762-6818bd2b9c6a"), Name = "9cce7cf1-659e-400d-a762-6818bd2b9c6a", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("d628bf9d-feb2-4719-a9b5-4ee36128f397"), Name = "d628bf9d-feb2-4719-a9b5-4ee36128f397", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("ed914538-588b-4748-8db0-b8cadd3cf40c"), Name = "ed914538-588b-4748-8db0-b8cadd3cf40c", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("70078914-1d4a-4848-b027-7aba8e6cf1c6"), Name = "70078914-1d4a-4848-b027-7aba8e6cf1c6", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("e858ba6e-12c7-4b2f-88cf-b6ca0d9edde8"), Name = "e858ba6e-12c7-4b2f-88cf-b6ca0d9edde8", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("6913ba0b-9d9d-4ff1-82c1-0a58224bd550"), Name = "6913ba0b-9d9d-4ff1-82c1-0a58224bd550", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("fad896b4-019d-4328-8f26-877315625c68"), Name = "fad896b4-019d-4328-8f26-877315625c68", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("92170b9a-d13e-459c-aa5c-0847550486d1"), Name = "92170b9a-d13e-459c-aa5c-0847550486d1", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("835638f2-6b98-42af-b0ee-d034e0cb2c33"), Name = "835638f2-6b98-42af-b0ee-d034e0cb2c33", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("1136088d-e2b1-48c7-bf14-8faed9029cde"), Name = "1136088d-e2b1-48c7-bf14-8faed9029cde", SubcontextID = "E4_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("b64a5d4e-2b4d-4bf2-8671-64dc51671abb"), Name = "b64a5d4e-2b4d-4bf2-8671-64dc51671abb", SubcontextID = "E4_3A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("06fde1fa-2d47-4471-95b6-a4bbe084c6aa"), Name = "06fde1fa-2d47-4471-95b6-a4bbe084c6aa", SubcontextID = "E4_5A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("b345010a-f3aa-42a6-8b8e-02f26dcc04c2"), Name = "b345010a-f3aa-42a6-8b8e-02f26dcc04c2", SubcontextID = "E4_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("5651fe4e-d7d1-49d8-8afd-c6ba15db2fac"), Name = "5651fe4e-d7d1-49d8-8afd-c6ba15db2fac", SubcontextID = "E4_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("9c92766c-ea36-4795-b6db-775fd77a21a5"), Name = "9c92766c-ea36-4795-b6db-775fd77a21a5", SubcontextID = "E4_8A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("f34f2620-7303-47a2-a8a0-644528f8ea58"), Name = "f34f2620-7303-47a2-a8a0-644528f8ea58", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("464c6ac4-21fb-4c96-a578-d1a24f68c280"), Name = "464c6ac4-21fb-4c96-a578-d1a24f68c280", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("cabc0999-7986-41bf-bf8a-331329833bb8"), Name = "cabc0999-7986-41bf-bf8a-331329833bb8", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("ca7c0cc8-7403-4a99-ae29-6754f58dee7f"), Name = "ca7c0cc8-7403-4a99-ae29-6754f58dee7f", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("a0ee44de-0e97-484d-9a9b-e47d3b491616"), Name = "a0ee44de-0e97-484d-9a9b-e47d3b491616", SubcontextID = "E4_9A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("38b725d5-c102-4748-a139-34a3c63ad295"), Name = "38b725d5-c102-4748-a139-34a3c63ad295", SubcontextID = "E5_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("889e3b82-32d9-4cb0-9707-269cf2f46871"), Name = "889e3b82-32d9-4cb0-9707-269cf2f46871", SubcontextID = "E5_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("a23f119c-8476-4104-a657-8a4c92d0875a"), Name = "a23f119c-8476-4104-a657-8a4c92d0875a", SubcontextID = "E5_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("211f6979-59da-4fa4-996c-376b72bdd5aa"), Name = "211f6979-59da-4fa4-996c-376b72bdd5aa", SubcontextID = "E5_1A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("b4a2493a-933b-4ae7-86d0-66a6bb97ca65"), Name = "b4a2493a-933b-4ae7-86d0-66a6bb97ca65", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("f6aee636-7156-4388-b76e-6699a291e47a"), Name = "f6aee636-7156-4388-b76e-6699a291e47a", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("9059465c-304e-4e29-8b6c-6ff6df34ce9a"), Name = "9059465c-304e-4e29-8b6c-6ff6df34ce9a", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("b4d3d7b1-c40d-4444-866a-ffd1fb24ff72"), Name = "b4d3d7b1-c40d-4444-866a-ffd1fb24ff72", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("d95e6c0f-9a97-4bf1-83f9-7e2f2155702e"), Name = "d95e6c0f-9a97-4bf1-83f9-7e2f2155702e", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("9adc5886-9864-45de-af8b-53d7f44d9dd9"), Name = "9adc5886-9864-45de-af8b-53d7f44d9dd9", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("0018c5a4-d8e9-4050-9559-654e06c32e8d"), Name = "0018c5a4-d8e9-4050-9559-654e06c32e8d", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("2e5f2268-28e1-44f7-80f8-35716640e054"), Name = "2e5f2268-28e1-44f7-80f8-35716640e054", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("a88d4b35-3bc5-467e-8d3e-04fd6e7bd878"), Name = "a88d4b35-3bc5-467e-8d3e-04fd6e7bd878", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("0f5b49eb-612f-482a-ad37-db465ad2a37a"), Name = "0f5b49eb-612f-482a-ad37-db465ad2a37a", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("fb3ad9e8-46f9-4c00-9b92-bb52c088f510"), Name = "fb3ad9e8-46f9-4c00-9b92-bb52c088f510", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("002e54c0-7124-437b-b1c5-2d1d1a7748cd"), Name = "002e54c0-7124-437b-b1c5-2d1d1a7748cd", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("ef5f7b60-8f56-4c8f-8a0c-577088a91e10"), Name = "ef5f7b60-8f56-4c8f-8a0c-577088a91e10", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("70ceef8f-565d-4326-a227-85dcf5f6091e"), Name = "70ceef8f-565d-4326-a227-85dcf5f6091e", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("e0054ba5-f73b-4a05-ad34-b8c6de954220"), Name = "e0054ba5-f73b-4a05-ad34-b8c6de954220", SubcontextID = "E5_2A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("53fbd9bd-cfe7-4939-bd66-f0e7cd98304a"), Name = "53fbd9bd-cfe7-4939-bd66-f0e7cd98304a", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("346ecc95-1fb7-4ae0-9659-a21a2700820a"), Name = "346ecc95-1fb7-4ae0-9659-a21a2700820a", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("91ae0b04-f021-4ebd-a624-2fb6bd55f2ed"), Name = "91ae0b04-f021-4ebd-a624-2fb6bd55f2ed", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("7e85b79a-ce5e-4a9d-abcf-38f213f79986"), Name = "7e85b79a-ce5e-4a9d-abcf-38f213f79986", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("44a46fb9-b449-43a1-a2ba-b9e0c21329ce"), Name = "44a46fb9-b449-43a1-a2ba-b9e0c21329ce", SubcontextID = "E5_4A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("7e7fc7af-4099-4d83-b801-d6282b33d4ec"), Name = "7e7fc7af-4099-4d83-b801-d6282b33d4ec", SubcontextID = "E5_5A", Conditions = new string[] { "196ce1e8-7ac2-4a99-94cc-cc4d0b426efb", "ef4a47cb-7c68-4f52-83bf-d207dd889d9f",  } },
+            new CinematicObject { GUID = new Guid("4b2dc18c-7797-4266-be09-95e15cc078b3"), Name = "4b2dc18c-7797-4266-be09-95e15cc078b3", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("6a24efa5-c86f-41a9-823d-2e26fbde24c9"), Name = "6a24efa5-c86f-41a9-823d-2e26fbde24c9", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("22b26dd8-c114-4fe7-9b86-516100ea9266"), Name = "22b26dd8-c114-4fe7-9b86-516100ea9266", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("0ada5769-ae80-4be4-abfa-78ae95cd254d"), Name = "0ada5769-ae80-4be4-abfa-78ae95cd254d", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("0866f692-ac25-444e-a482-07db88a3b708"), Name = "0866f692-ac25-444e-a482-07db88a3b708", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("db40158a-149b-45e9-b78a-78d680ad7c1d"), Name = "db40158a-149b-45e9-b78a-78d680ad7c1d", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("9ae326ca-358d-48d0-90b3-8b632e7c3c48"), Name = "9ae326ca-358d-48d0-90b3-8b632e7c3c48", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("6b94dc15-db0e-42ed-b59c-579d56d56ebe"), Name = "6b94dc15-db0e-42ed-b59c-579d56d56ebe", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("b14874e8-87f4-421d-9a37-ca989eb68b5f"), Name = "b14874e8-87f4-421d-9a37-ca989eb68b5f", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("60bf3a30-e1fd-49a2-8ecd-349c4800af83"), Name = "60bf3a30-e1fd-49a2-8ecd-349c4800af83", SubcontextID = "E5_7A", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("1082bb37-7915-4ef2-8d9c-dfb12eb681a3"), Name = "1082bb37-7915-4ef2-8d9c-dfb12eb681a3", SubcontextID = "E5_9C", Conditions = new string[] {  } },
+            new CinematicObject { GUID = new Guid("c607558c-5646-4849-a1e2-87103d12aef6"), Name = "c607558c-5646-4849-a1e2-87103d12aef6", SubcontextID = "E5_9C", Conditions = new string[] { "51617dc1-e511-4ca0-a4e5-1d8bf0820974", "dbc56dbd-93f4-42de-a2b8-9b63d233dafc", "f995423d-673e-4f94-bb52-3f0c0b636e66",  } },
+};
 
         public static Dictionary<string, FactAsset> CS_FactAssets = new Dictionary<string, FactAsset>()
         {

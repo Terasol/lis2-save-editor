@@ -88,17 +88,19 @@ sit in the `.resx` with the rest.
   quietly rather than at compile time. Accepted deliberately; replacing it is a declared non-goal in
   [lis2-save-editor](goal-and-requirements.md).
 - **Reference tables are compiled into the source** as ~2.4 MB of static collections. Confirmed with the user as
-  a generated dump: do not hand-edit rows. The extraction procedure is not recorded anywhere in the repo and
-  **has to be researched** — from the shipped game files, or from a fully completed save (the user will supply
-  one). The commented-out `Generate*SQL()` helpers in `GameSave.cs` are the surviving trace of that pipeline:
-  they dump a decoded save into SQL rows shaped exactly like the `GameInfo` tables.
+  a generated dump: do not hand-edit rows. The extraction pipeline from completed saves lives in **`tools/refgen`**
+  (`generate`/`verify` over a saves folder, idempotent splicing into `GameInfo.cs`). Extracting the cooked game files
+  (real names for GUID-only families + post-E3 fact assets) remains open — requirement **R5** in
+  [lis2-save-editor](goal-and-requirements.md). The commented-out `Generate*SQL()` helpers in `GameSave.cs` are the
+  surviving trace of the original, pre-repo pipeline.
 - **Modern .NET on Framework-era bones.** `Newtonsoft.Json` and `System.Configuration.ConfigurationManager`
   replace assemblies that used to ship with .NET Framework; self-contained single-file publish replaced the old
   ILMerge step; `EnableWindowsTargeting` lets the Windows-only UI build from Linux/WSL/CI. Runtime stays
   Windows-only — shell-outs to `explorer.exe` and `cmd /c start` assume it.
 - **Update checking points at the abandoned upstream repo.** A fork's own releases are invisible to the running
   app. The user marked this a later concern, not relevant while upstream is dead.
-- **Doc drift to expect:** the README still announces post-May-2019 (Episode 3+) compressed saves as unsupported
-  because the original author stopped work. Adding that format is precisely this fork's purpose — requirement
-  **R2** in [lis2-save-editor](goal-and-requirements.md), worked on in
-  [post-e3-save-format](specs/post-e3-save-format/SPEC.md); the README has not been updated to reflect that intent.
+- **Doc drift to expect:** the README's "not supported" caveat predates this fork's work — the post-Episode-3
+  container (flag 3: int32 length + zlib stream, save version 21) is now read and re-written (requirement **R2** in
+  [lis2-save-editor](goal-and-requirements.md), completed in
+  [post-e3-save-format](specs/post-e3-save-format/SPEC.md)); the README itself still carries the old upstream
+  warning.

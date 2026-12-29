@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <RootNamespace>lis2_save_editor</RootNamespace>
+    <AssemblyName>refgen</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- the real editor sources, compiled unmodified: the generator sees the same tree the editor does -->
+    <Compile Include="..\..\lis2-save-editor\GameSave.cs" />
+    <Compile Include="..\..\lis2-save-editor\GVASProperties.cs" />
+    <Compile Include="..\..\lis2-save-editor\BinaryReaderExtension.cs" />
+    <Compile Include="..\..\lis2-save-editor\BinaryWriterExtension.cs" />
+    <Compile Include="..\..\lis2-save-editor\DictionaryExtensions.cs" />
+    <Compile Include="..\..\lis2-save-editor\ListExtensions.cs" />
+    <Compile Include="..\..\lis2-save-editor\StringExtension.cs" />
+    <Compile Include="..\..\lis2-save-editor\GameInfo.cs" />
+    <Compile Include="..\..\lis2-save-editor\Properties\Resources.Designer.cs" />
+  </ItemGroup>
+</Project>

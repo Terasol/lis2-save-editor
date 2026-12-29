@@ -3,7 +3,7 @@ Save file viewer and editor for *Life is Strange 2* and *The Awesome Adventures 
 
 The editor targets **.NET 10 (LTS)** and uses Windows Forms; build it with the .NET 10 SDK.
 
-**Note that the save files generated after the release of Life is Strange 2 Episode 3 (i.e save files created after May 2019) have a new type of compression/encryption, and therefore are not supported by the editor. Due to a busy work schedule I can not update it, but everyone else is welcome to fork and continue working on it.** 
+**Note that the save files generated after the release of Life is Strange 2 Episode 3 (i.e save files created after May 2019) have a new type of compression/encryption, and therefore were not supported by the original editor. This fork reads and edits them too: the newer container (flag 3 in the header) is an int32 length followed by a zlib stream, and saves written in it are re-written in it.** 
 
 [Discussion post on Reddit](https://www.reddit.com/r/lifeisstrange/comments/9pbjk5/no_spoilers_lis2_savegame_editor/)
 
