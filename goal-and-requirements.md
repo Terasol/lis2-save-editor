@@ -2,7 +2,7 @@
 id: lis2-save-editor
 type: goal-and-requirements
 title: Life is Strange 2 / Captain Spirit savegame editor
-status: draft
+status: active
 tags: ["goal"]
 ---
 
@@ -45,7 +45,7 @@ What the product does today:
 ## Requirements
 
 - **R1 — The file survives the round trip.** What the editor writes must be readable by the game: unchanged bytes stay unchanged, property lengths and unknown fixed bytes stay consistent, section order and the trailing terminator are preserved. Unconfirmed: this is held by construction and by hand-testing against real saves, not by any test (tests are a non-goal).
-- **R2 — Both save generations are in scope.** Saves written after *Life is Strange 2* Episode 3 (post-May-2019) use a compressed/encrypted variant. The upstream project declared those unsupported and stopped; **this fork exists to extend save-format support to them** (confirmed with the user; a newer sample save will be provided to work from). Current code still only reads the uncompressed generations — version bytes 8 (Captain Spirit), 11 and 13 (LIS2) — so this requirement is not yet met, and the exact scheme of the new variant is unresearched.
+- **R2 — Both save generations are in scope.** Saves written after *Life is Strange 2* Episode 3 (post-May-2019) use a compressed/encrypted variant. The upstream project declared those unsupported and stopped; **this fork exists to extend save-format support to them** (confirmed with the user; a newer sample save will be provided to work from). Current code still only reads the uncompressed generations — version bytes 8 (Captain Spirit), 11 and 13 (LIS2) — so this requirement is not yet met, and the exact scheme of the new variant is unresearched. The work is tracked in [post-e3-save-format](specs/post-e3-save-format/SPEC.md).
 - **R3 — Reference data completeness decides what can be edited.** Every GUID-keyed section lists its choices from the shipped-content tables; where those tables lack an entry, the UI offers fewer options or none (confirmed as a real limitation). The tables are generated from game data — see [architecture](architecture.md); their extraction procedure is not recorded in the repo and must be researched (game files, or a fully completed save).
 - **R4 — The UI shows only what the loaded save's version has.** Captain Spirit saves disable the LIS2-only sections; LIS2 builds from Episode 2 onward add the checkpoint and Captain-Spirit-import controls. Enabling is derived from the save, never assumed.
 
