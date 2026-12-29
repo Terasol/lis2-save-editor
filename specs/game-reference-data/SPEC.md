@@ -33,9 +33,8 @@ Confirmed with the user: this is a **generated dump** — regenerate or extend i
 never by hand-editing rows. The pipeline itself is not in the repo: **how the data is extracted from the game still
 has to be researched**, from the shipped game files or from a fully completed save (the user will supply one).
 `Generate*SQL` in [save-document](../save-document/SPEC.md) is the trace of what that pipeline emitted, with its
-output shaped to match the tables here. Supporting the post-Episode 3 saves in
-[post-e3-save-format](../post-e3-save-format/SPEC.md) will need the same regeneration for the newer episodes —
-the newer fully completed save the user can provide is the source for that pass.
+output shaped to match the tables here. Regenerating for the post-Episode 3 saves in
+[post-e3-save-format](../post-e3-save-format/SPEC.md) is the same problem with a newer source file.
 
 ## Known limitation (confirmed)
 

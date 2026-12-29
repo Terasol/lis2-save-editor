@@ -37,11 +37,10 @@ save-document        → save-codec, game-reference-data   # Edit* resolve a typ
 ui-edit-forms        → save-document, game-reference-data
 ui-save-selection    → save-document                    # previews each candidate slot's header
 ui-search            → ui-main-form                    # operates on the main form's TabControl
-ui-main-form, ui-edit-forms, AboutForm, save-document
-                 → Properties/Resources                # message strings + icons
+ui-main-form, ui-edit-forms, save-document  → Properties/Resources   # message strings + icons
 ```
 
-Only those four read embedded resources — [ui-search](specs/ui-search/SPEC.md) and
+Only those three modules and `AboutForm` read embedded resources — [ui-search](specs/ui-search/SPEC.md) and
 [ui-save-selection](specs/ui-save-selection/SPEC.md) hard-code their own wording, which is why their strings do not
 sit in the `.resx` with the rest.
 
